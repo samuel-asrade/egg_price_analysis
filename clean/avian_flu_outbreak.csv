@@ -1,0 +1,2333 @@
+confirmed,state,county,production,special_id,birds_affected
+2022-02-08,Indiana,Dubois,Commercial Turkey Meat Bird,Dubois 01,29000
+2022-02-12,Kentucky,Fulton,Commercial Broiler Production,Fulton 01,231400
+2022-02-12,Virginia,Fauquier,WOAH Non-Poultry,Fauquier 01,90
+2022-02-15,Kentucky,Webster,Commercial Turkey Meat Bird,Webster 01,53300
+2022-02-16,Indiana,Dubois,Commercial Turkey Meat Bird,Dubois 02,26600
+2022-02-18,New York,Suffolk,WOAH Non-Poultry,Suffolk 01,8
+2022-02-19,Maine,Knox,WOAH Non-Poultry,Knox 01,30
+2022-02-22,Delaware,New Castle,Commercial Table Egg Layer,New Castle 01,1046900
+2022-02-23,Indiana,Greene,Commercial Turkey Meat Bird,Greene 01,48200
+2022-02-23,Indiana,Greene,Commercial Turkey Meat Bird,Greene 02,15400
+2022-02-23,Maine,Knox,WOAH Non-Poultry,Knox 02,100
+2022-02-23,Michigan,Kalamazoo,WOAH Non-Poultry,Kalamazoo 01,30
+2022-02-24,Indiana,Dubois,Commercial Turkey Meat Bird,Dubois 03,36000
+2022-02-24,New York,Ulster,WOAH Non-Poultry,Ulster 01,70
+2022-02-24,New York,Dutchess,WOAH Non-Poultry,Dutchess 01,200
+2022-03-01,Iowa,Pottawattamie,WOAH Non-Poultry,Pottawattamie 01,40
+2022-03-01,Connecticut,New London,WOAH Non-Poultry,New London 01,160
+2022-03-02,Indiana,Dubois,Commercial Turkey Meat Bird,Dubois 04,16500
+2022-03-04,Missouri,Stoddard,Commercial Broiler Production,Stoddard 01,294800
+2022-03-04,Maryland,Cecil,Commercial Table Egg Layer,Cecil 01,644000
+2022-03-04,Missouri,Bates,WOAH Non-Poultry,Bates 01,50
+2022-03-05,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 01,44100
+2022-03-06,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 01,49800
+2022-03-08,Maryland,Queen Anne's,Commercial Broiler Production,Queen Anne's 01,139300
+2022-03-08,Delaware,New Castle,Commercial Table Egg Pullets,New Castle 02,243900
+2022-03-08,Missouri,Jasper,Commercial Turkey Meat Bird,Jasper 01,25000
+2022-03-09,Missouri,Lawrence,Commercial Turkey Breeder Replacement Hens,Lawrence 01,37800
+2022-03-10,Maryland,Cecil,Commercial Table Egg Layer,Cecil 02,663400
+2022-03-10,Iowa,Taylor,Commercial Table Egg Layer,Taylor 01,915900
+2022-03-11,Illinois,Mclean,WOAH Non-Poultry,McLean 01,40
+2022-03-11,Kansas,Franklin,WOAH Poultry,Franklin 01,260
+2022-03-12,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 02,37500
+2022-03-12,Maine,Lincoln,WOAH Non-Poultry,Lincoln 01,100
+2022-03-14,Wisconsin,Jefferson,Commercial Table Egg Layer,Jefferson 01,2750700
+2022-03-14,Maine,York,WOAH Non-Poultry,York 01,180
+2022-03-15,Missouri,Ralls,WOAH Non-Poultry,Ralls 01,100
+2022-03-15,Nebraska,Merrick,WOAH Non-Poultry,Merrick 01,90
+2022-03-16,New Hampshire,Rockingham,WOAH Non-Poultry,Rockingham 01,150
+2022-03-17,Delaware,Kent,Commercial Broiler Production,Kent 01,147800
+2022-03-17,Iowa,Buena Vista,Commercial Table Egg Layer,Buena Vista 02,5347500
+2022-03-17,Maine,Lincoln,WOAH Non-Poultry,Lincoln 02,30
+2022-03-17,Kansas,Sedgwick,WOAH Non-Poultry,Sedgwick 01,6
+2022-03-18,Maryland,Cecil,Commercial Table Egg Pullets,Cecil 04,315400
+2022-03-18,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 01,20200
+2022-03-18,South Dakota,Kingsbury,Commercial Turkey Meat Bird,Kingsbury 01,39200
+2022-03-18,Kansas,Dickinson,WOAH Poultry,Dickinson 01,250
+2022-03-19,Maine,York,WOAH Non-Poultry,York 02,70
+2022-03-19,Maine,Knox,WOAH Non-Poultry,Knox 03,20
+2022-03-20,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 01,50400
+2022-03-20,Iowa,Warren,WOAH Non-Poultry,Warren 01,10
+2022-03-22,Nebraska,Butler,Commercial Broiler Production,Butler 01,570000
+2022-03-22,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 03,53800
+2022-03-22,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 02,94600
+2022-03-22,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 01,29400
+2022-03-22,Maine,Cumberland,WOAH Poultry,Cumberland 01,250
+2022-03-23,South Dakota,Kingsbury,Commercial Table Egg Layer,Kingsbury 02,120300
+2022-03-23,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 01,30800
+2022-03-23,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 02,49900
+2022-03-23,New York,Suffolk,Commercial Upland Gamebird Producer,Suffolk 02,8500
+2022-03-24,Nebraska,Butler,Commercial Broiler Production,Butler 02,418500
+2022-03-24,South Dakota,Jerauld,Commercial Turkey Meat Bird,Jerauld 01,44000
+2022-03-24,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 03,53800
+2022-03-24,Michigan,Macomb,WOAH Non-Poultry,Macomb 01,70
+2022-03-25,Iowa,Franklin,Commercial Table Egg Pullets,Franklin 01,250200
+2022-03-25,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 02,45800
+2022-03-25,Kansas,Mitchell,WOAH Non-Poultry,Mitchell 01,20
+2022-03-25,New York,Suffolk,WOAH Poultry,Suffolk 03,290
+2022-03-26,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 01,23500
+2022-03-26,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 01,287500
+2022-03-26,Maine,Washington,WOAH Non-Poultry,Washington 01,20
+2022-03-26,Missouri,Gentry,WOAH Non-Poultry,Gentry 01,140
+2022-03-26,Nebraska,Holt,WOAH Non-Poultry,Holt 01,50
+2022-03-26,South Dakota,Bon Homme,WOAH Non-Poultry,Bon Homme 01,230
+2022-03-26,Minnesota,Mower,WOAH Non-Poultry,Mower 01,20
+2022-03-27,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 03,39200
+2022-03-27,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 01,43100
+2022-03-27,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 01,43900
+2022-03-28,Iowa,Guthrie,Commercial Table Egg Layer,Guthrie 01,1460000
+2022-03-28,Iowa,Hamilton,Commercial Turkey Meat Bird,Hamilton 01,25800
+2022-03-29,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 02,21900
+2022-03-29,South Dakota,Bon Homme,Commercial Turkey Meat Bird,Bon Homme 02,48200
+2022-03-29,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 01,45900
+2022-03-29,North Carolina,Johnston,Commercial Turkey Meat Bird,Johnston 01,32100
+2022-03-29,Minnesota,Lac Qui Parle,Commercial Turkey Meat Bird,Lac Qui Parle 01,22500
+2022-03-29,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 01,39500
+2022-03-29,Maine,Knox,WOAH Non-Poultry,Knox 04,40
+2022-03-29,Massachusetts,Berkshire,WOAH Non-Poultry,Berkshire 01,260
+2022-03-29,Wyoming,Johnson,WOAH Non-Poultry,Johnson 01,40
+2022-03-29,Ohio,Franklin,WOAH Non-Poultry,Franklin 01,8
+2022-03-29,North Dakota,Kidder,WOAH Poultry,Kidder 01,30
+2022-03-29,New York,Monroe,WOAH Poultry,Monroe 01,400
+2022-03-30,South Dakota,Brule,Commercial Turkey Meat Bird,Brule 01,55100
+2022-03-30,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 04,35600
+2022-03-30,Maine,Lincoln,WOAH Non-Poultry,Lincoln 03,3
+2022-03-30,Wyoming,Park,WOAH Non-Poultry,Park 01,40
+2022-03-31,Iowa,Osceola,Commercial Table Egg Layer,Osceola 01,5011700
+2022-03-31,South Dakota,Mcpherson,Commercial Turkey Breeder Hens,McPherson 02,26000
+2022-03-31,Iowa,Cherokee,Commercial Turkey Meat Bird,Cherokee 01,88000
+2022-03-31,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 01,52600
+2022-03-31,Illinois,Carroll,WOAH Non-Poultry,Carroll 01,40
+2022-03-31,Minnesota,Stearns,WOAH Non-Poultry,Stearns 02,150
+2022-03-31,North Dakota,Dickey,WOAH Poultry,Dickey 01,30
+2022-04-01,South Dakota,Edmunds,Commercial Turkey Breeder Replacement Hens,Edmunds 03,30600
+2022-04-01,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 04,81500
+2022-04-01,Missouri,Jasper,Commercial Turkey Meat Bird,Jasper 02,35300
+2022-04-01,North Dakota,Dickey,Commercial Turkey Meat Bird,Dickey 02,60700
+2022-04-01,Wisconsin,Rock,WOAH Non-Poultry,Rock 01,20
+2022-04-01,Wyoming,Fremont,WOAH Non-Poultry,Fremont 01,50
+2022-04-02,Iowa,Humboldt,Commercial Table Egg Breeder,Humboldt 01,15300
+2022-04-02,Iowa,Sac,Commercial Turkey Meat Bird,Sac 01,37200
+2022-04-02,South Dakota,Lake,Commercial Turkey Meat Bird,Lake 01,59000
+2022-04-02,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 02,41800
+2022-04-02,North Carolina,Johnston,Commercial Turkey Meat Bird,Johnston 02,9500
+2022-04-02,North Carolina,Johnston,Commercial Turkey Meat Bird,Johnston 03,18900
+2022-04-02,North Carolina,Wayne,Commercial Turkey Meat Bird,Wayne 01,16900
+2022-04-02,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 01,27400
+2022-04-02,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 03,27600
+2022-04-03,Minnesota,Dodge,Commercial Turkey Meat Bird,Dodge 01,20000
+2022-04-03,Minnesota,Le Sueur,Commercial Turkey Meat Bird,Le Sueur 01,19600
+2022-04-03,Texas,Erath,Commercial Upland Gamebird Producer,Erath 01,1700
+2022-04-04,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 04,20400
+2022-04-04,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 03,48500
+2022-04-04,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 03,61000
+2022-04-04,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 02,50900
+2022-04-04,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 02,32400
+2022-04-04,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 02,38500
+2022-04-04,Minnesota,Becker,Commercial Turkey Meat Bird,Becker 01,44700
+2022-04-04,Iowa,Hamilton,Commercial Turkey Poult Supplier,Hamilton 02,8100
+2022-04-05,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 03,55600
+2022-04-05,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 03,26300
+2022-04-05,South Dakota,Faulk,Commercial Turkey Meat Bird,Faulk 01,48000
+2022-04-05,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 02,24000
+2022-04-05,Missouri,Lawrence,Commercial Turkey Meat Bird,Lawrence 02,27600
+2022-04-05,North Carolina,Wayne,Commercial Turkey Meat Bird,Wayne 02,14200
+2022-04-05,Minnesota,Big Stone,Commercial Turkey Meat Bird,Big Stone 01,49500
+2022-04-05,Iowa,Hardin,Commercial Turkey Meat Bird,Hardin 01,46000
+2022-04-05,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 04,40800
+2022-04-05,Minnesota,Waseca,Commercial Turkey Meat Bird,Waseca 01,25500
+2022-04-05,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 02,128500
+2022-04-05,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 03,26200
+2022-04-05,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 04,105300
+2022-04-05,Maine,Waldo,WOAH Non-Poultry,Waldo 01,50
+2022-04-05,Nebraska,Scotts Bluff,WOAH Non-Poultry,Scotts Bluff 01,30
+2022-04-05,Wyoming,Sheridan,WOAH Non-Poultry,Sheridan 01,50
+2022-04-05,North Dakota,Cass,WOAH Non-Poultry,Cass 01,110
+2022-04-05,New York,Orleans,WOAH Poultry,Orleans 01,30
+2022-04-06,North Carolina,Wayne,Commercial Broiler Production,Wayne 03,216000
+2022-04-06,North Carolina,Wayne,Commercial Broiler Production,Wayne 04,65600
+2022-04-06,Missouri,Dade,Commercial Turkey Meat Bird,Dade 01,14000
+2022-04-06,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 04,45900
+2022-04-06,Minnesota,Waseca,Commercial Turkey Meat Bird,Waseca 02,17900
+2022-04-06,Wyoming,Park,WOAH Non-Poultry,Park 02,100
+2022-04-06,New York,Fulton,WOAH Non-Poultry,Fulton 01,4
+2022-04-07,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 05,20800
+2022-04-07,North Carolina,Wayne,Commercial Turkey Meat Bird,Wayne 05,18500
+2022-04-07,Montana,Judith Basin,WOAH Non-Poultry,Judith Basin 01,20
+2022-04-07,Wisconsin,Racine,WOAH Poultry,Racine 01,220
+2022-04-07,Montana,Cascade,WOAH Poultry,Cascade 01,22000
+2022-04-08,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 01,4700
+2022-04-08,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 03,38700
+2022-04-08,South Dakota,Edmunds,Commercial Turkey Meat Bird,Edmunds 04,36400
+2022-04-08,Minnesota,Renville,Commercial Turkey Meat Bird,Renville 01,76400
+2022-04-08,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 01,29900
+2022-04-08,Colorado,Pitkin,WOAH Poultry,Pitkin 01,30
+2022-04-08,North Dakota,Stutsman,WOAH Poultry,Stutsman 01,40
+2022-04-09,South Dakota,Yankton,Commercial Turkey Meat Bird,Yankton 01,76100
+2022-04-09,Minnesota,Le Sueur,Commercial Turkey Meat Bird,Le Sueur 02,37800
+2022-04-09,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 05,26100
+2022-04-09,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 01,130900
+2022-04-11,Michigan,Menominee,WOAH Non-Poultry,Menominee 01,70
+2022-04-12,North Carolina,Wayne,Commercial Broiler Production,Wayne 06,89700
+2022-04-12,Minnesota,Morrison,Commercial Broiler Production,Morrison 06,42900
+2022-04-12,Nebraska,Dixon,Commercial Table Egg Layer,Dixon 01,1746900
+2022-04-12,Minnesota,Morrison,Commercial Table Egg Layer,Morrison 07,216200
+2022-04-12,Minnesota,Yellow Medicine,Commercial Turkey Meat Bird,Yellow Medicine 01,44800
+2022-04-12,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 06,37100
+2022-04-12,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 05,37600
+2022-04-12,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 01,46500
+2022-04-12,Minnesota,Benton,WOAH Non-Poultry,Benton 01,130
+2022-04-12,North Dakota,Sheridan,WOAH Non-Poultry,Sheridan 01,30
+2022-04-12,Montana,Toole,WOAH Non-Poultry,Toole 01,20
+2022-04-13,Kansas,Mcpherson,Commercial Turkey Breeder Hens,McPherson 01,6900
+2022-04-13,Minnesota,Blue Earth,Commercial Turkey Meat Bird,Blue Earth 01,22700
+2022-04-13,Minnesota,Waseca,Commercial Turkey Meat Bird,Waseca 03,20300
+2022-04-13,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 02,35700
+2022-04-13,South Dakota,Deuel,Commercial Upland Gamebird Producer,Deuel 01,1400
+2022-04-13,Minnesota,Benton,WOAH Non-Poultry,Benton 02,7
+2022-04-13,Michigan,Menominee,WOAH Poultry,Menominee 02,350
+2022-04-13,North Dakota,Barnes,WOAH Poultry,Barnes 01,90
+2022-04-14,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 02,6400
+2022-04-14,Minnesota,Blue Earth,Commercial Turkey Meat Bird,Blue Earth 02,26400
+2022-04-14,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 03,73200
+2022-04-14,Wisconsin,Columbia,WOAH Non-Poultry,Columbia 01,70
+2022-04-14,Wisconsin,Sheboygan,WOAH Non-Poultry,Sheboygan 01,20
+2022-04-14,Idaho,Caribou,WOAH Non-Poultry,Caribou 01,7
+2022-04-14,North Dakota,Lamoure,WOAH Non-Poultry,LaMoure 03,10
+2022-04-14,Idaho,Gooding,WOAH Poultry,Gooding 01,20
+2022-04-15,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 01,1380500
+2022-04-15,Wisconsin,Polk,Commercial Turkey Meat Bird,Polk 01,22000
+2022-04-15,Michigan,Macomb,WOAH Non-Poultry,Macomb 02,40
+2022-04-15,Michigan,Livingston,WOAH Non-Poultry,Livingston 01,20
+2022-04-15,Utah,Utah,WOAH Non-Poultry,Utah 01,7
+2022-04-16,Michigan,Menominee,WOAH Non-Poultry,Menominee 03,30
+2022-04-19,Colorado,Montrose,Commercial Broiler Breeder,Montrose 01,58000
+2022-04-19,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 02,31600
+2022-04-19,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 09,17600
+2022-04-19,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 08,35700
+2022-04-19,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 07,38700
+2022-04-19,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 04,53000
+2022-04-19,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 08,58100
+2022-04-19,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 03,29700
+2022-04-19,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 10,47700
+2022-04-19,Idaho,Gooding,WOAH Non-Poultry,Gooding 02,80
+2022-04-19,Colorado,La Plata,WOAH Poultry,La Plata 01,40
+2022-04-19,North Dakota,Stutsman,WOAH Poultry,Stutsman 02,20
+2022-04-20,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 03,6600
+2022-04-20,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 02,1127700
+2022-04-20,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 03,879400
+2022-04-20,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 07,72000
+2022-04-20,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 02,30100
+2022-04-20,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 03,30300
+2022-04-20,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 06,62800
+2022-04-20,Idaho,Madison,WOAH Poultry,Madison 01,200
+2022-04-20,Montana,Glacier,WOAH Poultry,Glacier 01,54200
+2022-04-21,North Dakota,Richland,Commercial Turkey Meat Bird,Richland 01,27500
+2022-04-21,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 11,40900
+2022-04-21,Iowa,Bremer,Commercial Turkey Meat Bird,Bremer 01,29200
+2022-04-21,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 04,19700
+2022-04-21,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 05,37000
+2022-04-21,North Dakota,Renville,WOAH Non-Poultry,Renville 01,70
+2022-04-22,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 04,50300
+2022-04-22,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 04,27300
+2022-04-22,Minnesota,Yellow Medicine,Commercial Turkey Meat Bird,Yellow Medicine 02,49500
+2022-04-22,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 03,127400
+2022-04-23,Wisconsin,Polk,WOAH Non-Poultry,Polk 02,40
+2022-04-25,Utah,Cache,Commercial Table Egg Layer,Cache 01,1501200
+2022-04-25,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 08,14600
+2022-04-25,Michigan,Menominee,WOAH Non-Poultry,Menominee 04,40
+2022-04-25,Minnesota,Rice,WOAH Non-Poultry,Rice 01,90
+2022-04-26,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 05,307400
+2022-04-26,Iowa,Kossuth,WOAH Non-Poultry,Kossuth 01,4
+2022-04-26,Montana,Missoula,WOAH Non-Poultry,Missoula 01,70
+2022-04-26,North Dakota,Richland,WOAH Poultry,Richland 02,20
+2022-04-27,Pennsylvania,Lancaster,Commercial Broiler Breeder Pullets,Lancaster 06,18100
+2022-04-27,Nebraska,Knox,Commercial Table Egg Layer,Knox 01,2118000
+2022-04-27,Michigan,Saginaw,WOAH Non-Poultry,Saginaw 01,80
+2022-04-27,Kansas,Republic,WOAH Poultry,Republic 01,110
+2022-04-28,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 02,110700
+2022-04-28,Indiana,Johnson,WOAH Non-Poultry,Johnson 01,40
+2022-04-28,Minnesota,Swift,WOAH Non-Poultry,Swift 04,20
+2022-04-28,Vermont,Caledonia,WOAH Non-Poultry,Caledonia 01,30
+2022-04-28,Minnesota,Carver,WOAH Non-Poultry,Carver 01,20
+2022-04-28,Michigan,Wexford,WOAH Poultry,Wexford 01,70
+2022-04-29,Pennsylvania,Lancaster,Commercial Duck Meat Bird,Lancaster 07,19300
+2022-04-29,Colorado,Weld,Commercial Table Egg Layer,Weld 01,1366200
+2022-04-29,Minnesota,Stearns,Commercial Turkey Breeder Hens,Stearns 09,9600
+2022-04-29,Nebraska,Washington,WOAH Non-Poultry,Washington 01,50
+2022-04-29,Wisconsin,Oconto,WOAH Non-Poultry,Oconto 01,220
+2022-04-29,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 01,30
+2022-04-29,Wisconsin,Barron,WOAH Non-Poultry,Barron 03,150
+2022-04-29,Montana,Fergus,WOAH Non-Poultry,Fergus 01,110
+2022-04-29,Montana,Gallatin,WOAH Non-Poultry,Gallatin 01,20
+2022-04-29,Montana,Pondera,WOAH Non-Poultry,Pondera 01,2000
+2022-04-30,Oklahoma,Sequoyah,Commercial Broiler Breeder,Sequoyah 01,13800
+2022-04-30,Michigan,Branch,WOAH Non-Poultry,Branch 01,20
+2022-04-30,Minnesota,Morrison,WOAH Non-Poultry,Morrison 12,50
+2022-04-30,Minnesota,Chisago,WOAH Non-Poultry,Chisago 02,30
+2022-04-30,Minnesota,Chisago,WOAH Non-Poultry,Chisago 01,60
+2022-05-03,Pennsylvania,Berks,Commercial Duck Breeder,Berks 01,29600
+2022-05-03,Pennsylvania,Berks,Commercial Duck Meat Bird,Berks 02,74300
+2022-05-03,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 04,56200
+2022-05-03,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 04,19300
+2022-05-03,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 05,46700
+2022-05-03,Minnesota,Lyon,Commercial Turkey Meat Bird,Lyon 01,120300
+2022-05-03,Minnesota,Chisago,WOAH Non-Poultry,Chisago 03,30
+2022-05-03,Wisconsin,Sauk,WOAH Non-Poultry,Sauk 01,40
+2022-05-03,Wisconsin,Fond Du Lac,WOAH Non-Poultry,Fond du Lac 01,20
+2022-05-03,Wisconsin,Polk,WOAH Non-Poultry,Polk 03,120
+2022-05-03,Illinois,Kane,WOAH Non-Poultry,Kane 01,50
+2022-05-04,Iowa,Bremer,WOAH Non-Poultry,Bremer 02,50
+2022-05-04,Minnesota,Carver,WOAH Non-Poultry,Carver 02,30
+2022-05-04,South Dakota,Hamlin,WOAH Non-Poultry,Hamlin 01,20
+2022-05-04,South Dakota,Day,WOAH Poultry,Day 01,80
+2022-05-05,Wisconsin,Pierce,WOAH Non-Poultry,Pierce 01,30
+2022-05-05,Oregon,Linn,WOAH Non-Poultry,Linn 01,90
+2022-05-05,Washington,Pacific,WOAH Poultry,Pacific 01,40
+2022-05-06,Minnesota,Anoka,WOAH Non-Poultry,Anoka 01,10
+2022-05-06,Michigan,Oakland,WOAH Non-Poultry,Oakland 01,50
+2022-05-06,Montana,Fergus,WOAH Non-Poultry,Fergus 02,20
+2022-05-07,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 06,20100
+2022-05-07,Washington,Spokane,WOAH Non-Poultry,Spokane 01,80
+2022-05-09,Idaho,Canyon,WOAH Poultry,Canyon 01,50
+2022-05-10,Pennsylvania,Berks,Commercial Duck Breeder,Berks 04,23800
+2022-05-10,Pennsylvania,Berks,Commercial Duck Meat Bird,Berks 05,37300
+2022-05-10,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 08,72300
+2022-05-10,Michigan,Muskegon,Commercial Turkey Meat Bird,Muskegon 01,35100
+2022-05-10,Minnesota,Todd,WOAH Non-Poultry,Todd 06,50
+2022-05-10,Washington,Pierce,WOAH Non-Poultry,Pierce 02,20
+2022-05-10,Minnesota,Crow Wing,WOAH Poultry,Crow Wing 01,150
+2022-05-10,Idaho,Ada,WOAH Poultry,Ada 01,70
+2022-05-11,Idaho,Ada,WOAH Non-Poultry,Ada 02,4
+2022-05-11,Washington,Clallam,WOAH Non-Poultry,Clallam 01,10
+2022-05-11,Washington,Clallam,WOAH Non-Poultry,Clallam 02,10
+2022-05-11,Washington,Pierce,WOAH Non-Poultry,Pierce 01,20
+2022-05-11,Utah,Cache,WOAH Non-Poultry,Cache 02,20
+2022-05-11,Minnesota,Chisago,WOAH Poultry,Chisago 04,160
+2022-05-12,Minnesota,Chisago,WOAH Non-Poultry,Chisago 05,40
+2022-05-12,Minnesota,Grant,WOAH Non-Poultry,Grant 01,310
+2022-05-12,Idaho,Ada,WOAH Non-Poultry,Ada 03,10
+2022-05-12,Washington,Okanogan,WOAH Non-Poultry,Okanogan 01,20
+2022-05-12,Washington,Whatcom,WOAH Non-Poultry,Whatcom 01,80
+2022-05-13,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 07,10500
+2022-05-13,Idaho,Canyon,WOAH Non-Poultry,Canyon 02,9
+2022-05-13,Idaho,Ada,WOAH Non-Poultry,Ada 04,60
+2022-05-13,Wyoming,Lincoln,WOAH Non-Poultry,Lincoln 01,40
+2022-05-13,Wisconsin,Marinette,WOAH Non-Poultry,Marinette 01,90
+2022-05-13,Wyoming,Sheridan,WOAH Non-Poultry,Sheridan 02,20
+2022-05-14,Pennsylvania,Berks,Commercial Table Egg Breeder,Berks 06,83700
+2022-05-16,Wisconsin,Dunn,WOAH Non-Poultry,Dunn 01,150
+2022-05-17,Pennsylvania,Berks,Commercial Table Egg Layer,Berks 07,79000
+2022-05-17,Idaho,Ada,WOAH Non-Poultry,Ada 05,20
+2022-05-17,Illinois,Boone,WOAH Non-Poultry,Boone 01,20
+2022-05-17,Idaho,Canyon,WOAH Non-Poultry,Canyon 04,50
+2022-05-17,North Dakota,Burke,WOAH Non-Poultry,Burke 01,50
+2022-05-17,Washington,Thurston,WOAH Non-Poultry,Thurston 01,410
+2022-05-17,Utah,Salt Lake,WOAH Non-Poultry,Salt Lake 01,30
+2022-05-17,Idaho,Canyon,WOAH Poultry,Canyon 05,30
+2022-05-17,Idaho,Ada,WOAH Poultry,Ada 06,9
+2022-05-17,Oregon,Lane,WOAH Poultry,Lane 01,450
+2022-05-17,Idaho,Canyon,WOAH Poultry,Canyon 03,30
+2022-05-17,New Jersey,Monmouth,WOAH Poultry,Monmouth 01,60
+2022-05-18,Pennsylvania,Berks,Commercial Duck Breeder,Berks 08,7200
+2022-05-18,Minnesota,Kandiyohi,Commercial Turkey Breeder Toms,Kandiyohi 09,4700
+2022-05-18,Idaho,Ada,WOAH Non-Poultry,Ada 07,6
+2022-05-18,Idaho,Canyon,WOAH Non-Poultry,Canyon 08,10
+2022-05-18,Minnesota,Clay,WOAH Non-Poultry,Clay 01,20
+2022-05-18,Idaho,Canyon,WOAH Poultry,Canyon 07,6
+2022-05-18,Idaho,Canyon,WOAH Poultry,Canyon 06,160
+2022-05-19,Colorado,Jefferson,WOAH Non-Poultry,Jefferson 01,10
+2022-05-19,Indiana,Allen,WOAH Non-Poultry,Allen 01,7
+2022-05-19,Idaho,Ada,WOAH Non-Poultry,Ada 09,30
+2022-05-19,Idaho,Canyon,WOAH Non-Poultry,Canyon 09,10
+2022-05-19,Idaho,Canyon,WOAH Non-Poultry,Canyon 10,10
+2022-05-19,Idaho,Ada,WOAH Poultry,Ada 08,70
+2022-05-20,Minnesota,Polk,WOAH Non-Poultry,Polk 01,50
+2022-05-20,Idaho,Ada,WOAH Non-Poultry,Ada 10,7
+2022-05-20,Wyoming,Campbell,WOAH Non-Poultry,Campbell 01,30
+2022-05-20,South Dakota,Codington,WOAH Poultry,Codington 01,80
+2022-05-21,Minnesota,Dakota,Commercial Turkey Meat Bird,Dakota 01,54400
+2022-05-23,Pennsylvania,Berks,Commercial Duck Breeder,Berks 09,4700
+2022-05-23,Wisconsin,Bayfield,WOAH Non-Poultry,Bayfield 01,40
+2022-05-24,Idaho,Ada,WOAH Non-Poultry,Ada 11,30
+2022-05-24,Washington,King,WOAH Non-Poultry,King 01,7
+2022-05-24,Washington,King,WOAH Non-Poultry,King 02,180
+2022-05-25,Washington,King,WOAH Non-Poultry,King 03,20
+2022-05-27,Washington,Snohomish,WOAH Non-Poultry,Snohomish 01,40
+2022-05-31,Minnesota,Becker,WOAH Non-Poultry,Becker 02,40
+2022-06-01,Georgia,Toombs,WOAH Non-Poultry,Toombs 01,490
+2022-06-02,Pennsylvania,Berks,Commercial Duck Meat Bird,Berks 10,30100
+2022-06-02,Washington,Snohomish,WOAH Non-Poultry,Snohomish 02,30
+2022-06-06,North Dakota,Mchenry,WOAH Poultry,McHenry 01,30
+2022-06-07,Colorado,Weld,Commercial Table Egg Layer,Weld 02,1936800
+2022-06-07,Indiana,Allen,WOAH Poultry,Allen 02,110
+2022-06-07,Washington,King,WOAH Poultry,King 04,50
+2022-06-08,Oregon,Polk,WOAH Non-Poultry,Polk 01,90
+2022-06-09,Colorado,Weld,Commercial Table Egg Pullets,Weld 03,205000
+2022-06-09,Indiana,Allen,WOAH Non-Poultry,Allen 03,40
+2022-06-09,Washington,Yakima,WOAH Non-Poultry,Yakima 01,70
+2022-06-09,Washington,Snohomish,WOAH Non-Poultry,Snohomish 03,30
+2022-06-09,Washington,Snohomish,WOAH Non-Poultry,Snohomish 04,9
+2022-06-13,Utah,Salt Lake,WOAH Non-Poultry,Salt Lake 02,70
+2022-06-14,Washington,Yakima,WOAH Non-Poultry,Yakima 02,30
+2022-06-22,Washington,Yakima,WOAH Non-Poultry,Yakima 03,90
+2022-06-22,Washington,Snohomish,WOAH Non-Poultry,Snohomish 05,200
+2022-06-22,Washington,King,WOAH Non-Poultry,King 05,9
+2022-06-22,Washington,King,WOAH Non-Poultry,King 06,3
+2022-06-24,Washington,Pierce,WOAH Non-Poultry,Pierce 03,50
+2022-06-29,Maine,Cumberland,WOAH Non-Poultry,Cumberland 02,20
+2022-06-29,Washington,Yakima,WOAH Non-Poultry,Yakima 04,6
+2022-07-01,Utah,Salt Lake,WOAH Non-Poultry,Salt Lake 03,20
+2022-07-01,Washington,Kitsap,WOAH Non-Poultry,Kitsap 01,6
+2022-07-01,Washington,King,WOAH Poultry,King 07,220
+2022-07-06,Oregon,Linn,WOAH Non-Poultry,Linn 02,40
+2022-07-06,Washington,Jefferson,WOAH Non-Poultry,Jefferson 01,20
+2022-07-07,Nevada,Carson City,WOAH Non-Poultry,Carson City 01,40
+2022-07-12,Oregon,Deschutes,WOAH Poultry,Deschutes 01,100
+2022-07-14,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 01,15500
+2022-07-15,Oregon,Deschutes,WOAH Poultry,Deschutes 02,60
+2022-07-19,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 02,23300
+2022-07-19,Washington,Snohomish,WOAH Poultry,Snohomish 06,340
+2022-07-19,Oregon,Deschutes,WOAH Poultry,Deschutes 03,100
+2022-07-21,Florida,Seminole,WOAH Non-Poultry,Seminole 01,160
+2022-07-21,Oregon,Deschutes,WOAH Poultry,Deschutes 04,60
+2022-07-22,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 06,90
+2022-07-22,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 05,120
+2022-07-26,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 03,12700
+2022-07-26,Montana,Flathead,WOAH Non-Poultry,Flathead 01,7
+2022-07-26,Washington,Jefferson,WOAH Non-Poultry,Jefferson 02,80
+2022-07-28,Oregon,Coos,WOAH Non-Poultry,Coos 01,20
+2022-08-02,Alaska,Bethel,WOAH Non-Poultry,Bethel 01,20
+2022-08-10,California,Sacramento,WOAH Non-Poultry,Sacramento 01,40
+2022-08-11,Pennsylvania,Northampton,WOAH Poultry,Northampton 01,90
+2022-08-16,Florida,Osceola,WOAH Non-Poultry,Osceola 01,10
+2022-08-16,California,Butte,WOAH Non-Poultry,Butte 01,1100
+2022-08-18,Washington,Walla Walla,WOAH Non-Poultry,Walla Walla 01,2
+2022-08-19,Washington,Kitsap,WOAH Non-Poultry,Kitsap 02,10
+2022-08-22,California,Fresno,Commercial Broiler Breeder,Fresno 01,33900
+2022-08-22,Georgia,Henry,WOAH Non-Poultry,Henry 01,80
+2022-08-23,California,Contra Costa,WOAH Non-Poultry,Contra Costa 01,60
+2022-08-24,Utah,Weber,WOAH Non-Poultry,Weber 01,20
+2022-08-25,Washington,Pierce,WOAH Non-Poultry,Pierce 04,70
+2022-08-26,California,Fresno,Commercial Broiler Breeder,Fresno 02,34800
+2022-08-26,California,Tuolumne,Commercial Turkey Meat Bird,Tuolumne 01,161700
+2022-08-26,Washington,Cowlitz,WOAH Non-Poultry,Cowlitz 01,20
+2022-08-29,Virginia,Caroline,WOAH Non-Poultry,Caroline 01,110
+2022-08-30,California,Sacramento,Commercial Turkey Meat Bird,Sacramento 02,97000
+2022-08-30,California,Tuolumne,Commercial Turkey Meat Bird,Tuolumne 02,7400
+2022-08-30,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 05,126400
+2022-08-30,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 06,52000
+2022-08-30,California,Tuolumne,Commercial Turkey Meat Bird,Tuolumne 03,91000
+2022-09-01,California,Fresno,Commercial Broiler Breeder,Fresno 03,22900
+2022-09-01,California,Tuolumne,Commercial Turkey Meat Bird,Tuolumne 04,30800
+2022-09-01,Minnesota,Hennepin,WOAH Non-Poultry,Hennepin 01,10
+2022-09-01,California,Sacramento,WOAH Non-Poultry,Sacramento 03,20
+2022-09-01,North Dakota,Cass,WOAH Non-Poultry,Cass 02,6
+2022-09-01,Indiana,Elkhart,WOAH Poultry,Elkhart 04,260
+2022-09-02,Wisconsin,Washington,WOAH Poultry,Washington 01,120
+2022-09-03,Ohio,Defiance,Commercial Table Egg Layer,Defiance 01,3748500
+2022-09-03,Ohio,Ashland,WOAH Non-Poultry,Ashland 01,640
+2022-09-07,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 13,50200
+2022-09-08,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 07,34200
+2022-09-09,California,Fresno,Commercial Broiler Breeder,Fresno 04,23900
+2022-09-09,Minnesota,Becker,Commercial Turkey Breeder Hens,Becker 03,17100
+2022-09-09,California,El Dorado,WOAH Non-Poultry,El Dorado 01,150
+2022-09-12,Idaho,Twin Falls,WOAH Non-Poultry,Twin Falls 01,40
+2022-09-13,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 10,69400
+2022-09-13,Minnesota,Brown,Commercial Turkey Meat Bird,Brown 01,43700
+2022-09-13,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 04,5800
+2022-09-13,Minnesota,Freeborn,WOAH Non-Poultry,Freeborn 01,320
+2022-09-13,Michigan,Ingham,WOAH Poultry,Ingham 01,20
+2022-09-14,Minnesota,Otter Tail,Commercial Turkey Breeder Hens,Otter Tail 05,7900
+2022-09-14,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 08,61400
+2022-09-14,Ohio,Allen,WOAH Non-Poultry,Allen 01,2
+2022-09-14,Minnesota,Isanti,WOAH Non-Poultry,Isanti 01,4
+2022-09-14,Ohio,Williams,WOAH Non-Poultry,Williams 01,60
+2022-09-15,California,Fresno,Commercial Broiler Breeder,Fresno 05,15900
+2022-09-15,Massachusetts,Bristol,WOAH Non-Poultry,Bristol 01,50
+2022-09-15,Ohio,Summit,WOAH Non-Poultry,Summit 01,6
+2022-09-15,Tennessee,Obion,WOAH Poultry,Obion 01,130
+2022-09-15,Montana,Teton,WOAH Poultry,Teton 01,2800
+2022-09-16,Washington,Pierce,WOAH Non-Poultry,Pierce 05,30
+2022-09-19,Michigan,Macomb,WOAH Non-Poultry,Macomb 03,40
+2022-09-19,Nebraska,Dawes,WOAH Non-Poultry,Dawes 01,40
+2022-09-20,Minnesota,Brown,Commercial Turkey Meat Bird,Brown 02,43000
+2022-09-20,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 04,41700
+2022-09-20,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 11,64600
+2022-09-20,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 05,23900
+2022-09-20,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 05,73200
+2022-09-20,California,Fresno,WOAH Non-Poultry,Fresno 06,100
+2022-09-20,Pennsylvania,Washington,WOAH Poultry,Washington 01,1800
+2022-09-21,Colorado,Weld,Commercial Table Egg Layer,Weld 04,1150000
+2022-09-21,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 06,5900
+2022-09-21,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 06,11100
+2022-09-21,Minnesota,Roseau,Commercial Turkey Meat Bird,Roseau 01,116000
+2022-09-21,Idaho,Gooding,WOAH Poultry,Gooding 03,9000
+2022-09-22,Minnesota,Todd,WOAH Non-Poultry,Todd 07,50
+2022-09-22,Maryland,Anne Arundel,WOAH Non-Poultry,Anne Arundel 01,4
+2022-09-22,South Dakota,Kingsbury,WOAH Non-Poultry,Kingsbury 03,250
+2022-09-22,North Dakota,Ward,WOAH Poultry,Ward 01,60
+2022-09-23,New Hampshire,Merrimack,WOAH Poultry,Merrimack 01,250
+2022-09-24,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 05,56900
+2022-09-24,Delaware,Kent,WOAH Non-Poultry,Kent 02,10
+2022-09-24,Delaware,Kent,WOAH Non-Poultry,Kent 03,30
+2022-09-24,Texas,Dallas,WOAH Non-Poultry,Dallas 01,60
+2022-09-27,North Dakota,Ransom,Commercial Turkey Meat Bird,Ransom 01,69100
+2022-09-27,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 08,36700
+2022-09-27,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 07,127200
+2022-09-27,Minnesota,Goodhue,WOAH Non-Poultry,Goodhue 01,80
+2022-09-28,Wisconsin,Racine,Commercial Duck Meat Bird,Racine 02,10000
+2022-09-28,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 09,24400
+2022-09-28,Oregon,Tillamook,WOAH Non-Poultry,Tillamook 01,10
+2022-09-28,Oregon,Tillamook,WOAH Non-Poultry,Tillamook 02,40
+2022-09-29,Wisconsin,Dunn,Commercial Turkey Meat Bird,Dunn 02,79500
+2022-09-29,Pennsylvania,York,Commercial Turkey Meat Bird,York 01,25900
+2022-09-29,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 10,19300
+2022-09-29,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 11,19900
+2022-09-29,Pennsylvania,Lancaster,WOAH Non-Poultry,Lancaster 09,180
+2022-09-29,Colorado,Mesa,WOAH Non-Poultry,Mesa 01,40
+2022-09-30,Oregon,Douglas,WOAH Non-Poultry,Douglas 01,30
+2022-09-30,North Dakota,Nelson,WOAH Non-Poultry,Nelson 01,50
+2022-10-03,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 01,51000
+2022-10-03,California,Calaveras,WOAH Non-Poultry,Calaveras 01,20
+2022-10-03,Ohio,Portage,WOAH Non-Poultry,Portage 01,50
+2022-10-03,Utah,Cache,WOAH Non-Poultry,Cache 03,320
+2022-10-03,Michigan,Tuscola,WOAH Poultry,Tuscola 01,140
+2022-10-04,California,Monterey,Commercial Duck Breeder,Monterey 01,15100
+2022-10-04,Nebraska,York,Commercial Upland Gamebird Producer,York 01,139500
+2022-10-04,Nebraska,Box Butte,WOAH Non-Poultry,Box Butte 01,100
+2022-10-04,Pennsylvania,Westmoreland,WOAH Non-Poultry,Westmoreland 01,160
+2022-10-04,New Mexico,Bernalillo,WOAH Non-Poultry,Bernalillo 01,40
+2022-10-04,California,Del Norte,WOAH Poultry,Del Norte 01,43000
+2022-10-05,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 02,40
+2022-10-05,Pennsylvania,Berks,WOAH Non-Poultry,Berks 11,10
+2022-10-05,Pennsylvania,Monroe,WOAH Non-Poultry,Monroe 01,40
+2022-10-05,Connecticut,New Haven,WOAH Non-Poultry,New Haven 01,50
+2022-10-05,Montana,Glacier,WOAH Non-Poultry,Glacier 02,1100
+2022-10-05,Alaska,Matanuska Susitna,WOAH Poultry,Matanuska-Susitna 03,10
+2022-10-06,South Dakota,Brule,Commercial Upland Gamebird Producer,Brule 02,500
+2022-10-06,Virginia,Hampton City,WOAH Non-Poultry,Hampton 01,40
+2022-10-06,Kentucky,Fayette,WOAH Poultry,Fayette 01,150
+2022-10-07,Arkansas,Madison,Commercial Broiler Breeder Pullets,Madison 01,56000
+2022-10-07,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 13,38900
+2022-10-07,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 12,26700
+2022-10-07,Minnesota,Pope,WOAH Non-Poultry,Pope 01,30
+2022-10-07,Kansas,Neosho,WOAH Poultry,Neosho 01,2000
+2022-10-07,Colorado,Boulder,WOAH Poultry,Boulder 01,600
+2022-10-07,Michigan,Lapeer,WOAH Poultry,Lapeer 01,100
+2022-10-07,Kansas,Johnson,WOAH Poultry,Johnson 01,6
+2022-10-11,South Dakota,Gregory,Commercial Upland Gamebird Producer,Gregory 01,200
+2022-10-11,Florida,Broward,WOAH Non-Poultry,Broward 01,40
+2022-10-11,Kentucky,Logan,WOAH Non-Poultry,Logan 01,190
+2022-10-11,Florida,Martin,WOAH Non-Poultry,Martin 01,50
+2022-10-11,Michigan,Lapeer,WOAH Poultry,Lapeer 02,40
+2022-10-11,Pennsylvania,Adams,WOAH Poultry,Adams 01,2800
+2022-10-12,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 05,71400
+2022-10-12,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 14,52800
+2022-10-12,Michigan,Genesee,WOAH Non-Poultry,Genesee 01,20
+2022-10-12,Colorado,Weld,WOAH Non-Poultry,Weld 05,40
+2022-10-12,Wyoming,Fremont,WOAH Non-Poultry,Fremont 02,30
+2022-10-12,South Dakota,Hamlin,WOAH Non-Poultry,Hamlin 02,20
+2022-10-13,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 02,54900
+2022-10-13,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 15,100000
+2022-10-13,New Jersey,Warren,WOAH Non-Poultry,Warren 01,6
+2022-10-13,Wisconsin,Saint Croix,WOAH Non-Poultry,St. Croix 01,20
+2022-10-14,Arkansas,Pope,WOAH Non-Poultry,Pope 01,470
+2022-10-14,Oklahoma,Tulsa,WOAH Non-Poultry,Tulsa 01,30
+2022-10-14,Colorado,Larimer,WOAH Non-Poultry,Larimer 01,20
+2022-10-14,Colorado,La Plata,WOAH Non-Poultry,La Plata 02,40
+2022-10-14,Alaska,Matanuska Susitna,WOAH Poultry,Matanuska-Susitna 04,1000
+2022-10-14,Florida,Broward,WOAH Poultry,Broward 02,300
+2022-10-17,Pennsylvania,Adams,Commercial Turkey Meat Bird,Adams 02,15100
+2022-10-17,Nevada,Nye,WOAH Poultry,Nye 01,1600
+2022-10-18,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 16,100800
+2022-10-18,Nebraska,York,Commercial Upland Gamebird Producer,York 02,34900
+2022-10-18,North Dakota,Traill,WOAH Non-Poultry,Traill 01,90
+2022-10-18,Missouri,Jackson,WOAH Non-Poultry,Jackson 01,40
+2022-10-18,Florida,Osceola,WOAH Non-Poultry,Osceola 02,20
+2022-10-18,Florida,St. Lucie,WOAH Non-Poultry,Saint Lucie 01,6
+2022-10-18,Florida,Indian River,WOAH Non-Poultry,Indian River 01,300
+2022-10-19,South Dakota,Roberts,Commercial Breeder Operation,Roberts 01,3600
+2022-10-19,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 17,9400
+2022-10-19,Texas,Rockwall,WOAH Non-Poultry,Rockwall 01,50
+2022-10-19,Kansas,Shawnee,WOAH Poultry,Shawnee 01,120
+2022-10-20,Oklahoma,Creek,WOAH Non-Poultry,Creek 01,50
+2022-10-20,Florida,Okeechobee,WOAH Non-Poultry,Okeechobee 01,2
+2022-10-20,Iowa,Dallas,WOAH Non-Poultry,Dallas 01,50
+2022-10-20,Rhode Island,Newport,WOAH Non-Poultry,Newport 01,60
+2022-10-20,Virginia,Virginia Beach City,WOAH Non-Poultry,Virginia Beach 01,10
+2022-10-20,Montana,Hill,WOAH Non-Poultry,Hill 01,60
+2022-10-20,Idaho,Valley,WOAH Non-Poultry,Valley 01,20
+2022-10-20,South Dakota,Spink,WOAH Non-Poultry,Spink 04,160
+2022-10-20,Florida,Indian River,WOAH Non-Poultry,Indian River 02,60
+2022-10-20,Colorado,Jefferson,WOAH Poultry,Jefferson 02,50
+2022-10-21,Oklahoma,Cleveland,WOAH Non-Poultry,Cleveland 01,30
+2022-10-21,North Carolina,Wake,WOAH Non-Poultry,Wake 01,170
+2022-10-21,Minnesota,Itasca,WOAH Non-Poultry,Itasca 01,40
+2022-10-22,Virginia,Southampton,WOAH Non-Poultry,Southampton 01,170
+2022-10-22,New Jersey,Ocean,WOAH Non-Poultry,Ocean 01,90
+2022-10-25,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 18,3900
+2022-10-25,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 05,33800
+2022-10-25,Florida,Lake,WOAH Non-Poultry,Lake 01,9
+2022-10-25,Florida,Martin,WOAH Non-Poultry,Martin 02,30
+2022-10-25,Florida,Indian River,WOAH Non-Poultry,Indian River 03,30
+2022-10-25,South Dakota,Grant,WOAH Non-Poultry,Grant 01,50
+2022-10-25,Florida,Indian River,WOAH Poultry,Indian River 04,50
+2022-10-26,Florida,Pasco,WOAH Non-Poultry,Pasco 01,40
+2022-10-26,Colorado,La Plata,WOAH Non-Poultry,La Plata 03,20
+2022-10-27,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 12,75000
+2022-10-27,Minnesota,Le Sueur,Commercial Turkey Meat Bird,Le Sueur 03,20100
+2022-10-28,Florida,Hillsborough,WOAH Non-Poultry,Hillsborough 01,40
+2022-10-31,Iowa,Wright,Commercial Table Egg Layer,Wright 01,1100000
+2022-10-31,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 06,45600
+2022-10-31,Tennessee,Tipton,WOAH Non-Poultry,Tipton 01,90
+2022-11-01,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 13,8500
+2022-11-01,South Dakota,Gregory,Commercial Upland Gamebird Producer,Gregory 02,3000
+2022-11-01,New York,Wayne,WOAH Non-Poultry,Wayne 01,10
+2022-11-01,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 07,8
+2022-11-01,Montana,Granite,WOAH Poultry,Granite 01,40
+2022-11-02,Wisconsin,Waukesha,WOAH Non-Poultry,Waukesha 01,10
+2022-11-02,Pennsylvania,Allegheny,WOAH Non-Poultry,Allegheny 01,20
+2022-11-02,Arizona,Yavapai,WOAH Non-Poultry,Yavapai 01,50
+2022-11-02,New Jersey,Bergen,WOAH Non-Poultry,Bergen 01,60
+2022-11-03,Pennsylvania,Lehigh,Commercial Turkey Meat Bird,Lehigh 01,28500
+2022-11-03,Massachusetts,Middlesex,WOAH Non-Poultry,Middlesex 01,20
+2022-11-03,Wisconsin,Marathon,WOAH Non-Poultry,Marathon 01,30
+2022-11-03,South Carolina,Beaufort,WOAH Non-Poultry,Beaufort 01,170
+2022-11-03,Arizona,Yavapai,WOAH Non-Poultry,Yavapai 02,30
+2022-11-03,Florida,Broward,WOAH Non-Poultry,Broward 03,70
+2022-11-03,California,San Diego,WOAH Poultry,San Diego 01,150
+2022-11-03,Oregon,Yamhill,WOAH Poultry,Yamhill 01,150
+2022-11-03,North Dakota,Bottineau,WOAH Poultry,Bottineau 01,130
+2022-11-04,Mississippi,Lawrence,Commercial Broiler Breeder,Lawrence 01,34400
+2022-11-04,Pennsylvania,Lehigh,Commercial Turkey Meat Bird,Lehigh 02,14500
+2022-11-04,New York,Sullivan,WOAH Non-Poultry,Sullivan 01,140
+2022-11-04,Pennsylvania,Dauphin,WOAH Non-Poultry,Dauphin 01,130
+2022-11-06,Iowa,Wright,Commercial Table Egg Layer,Wright 02,1022800
+2022-11-07,Wisconsin,Jefferson,Commercial Upland Gamebird Producer,Jefferson 02,187900
+2022-11-07,Virginia,Gloucester,WOAH Non-Poultry,Gloucester 01,80
+2022-11-07,Wyoming,Converse,WOAH Non-Poultry,Converse 01,20
+2022-11-07,Ohio,Butler,WOAH Poultry,Butler 01,150
+2022-11-08,Pennsylvania,Lehigh,Commercial Turkey Breeder Hens,Lehigh 03,7500
+2022-11-08,Pennsylvania,Lehigh,Commercial Turkey Meat Bird,Lehigh 04,17400
+2022-11-08,Iowa,Louisa,WOAH Non-Poultry,Louisa 01,20
+2022-11-08,Washington,Snohomish,WOAH Non-Poultry,Snohomish 07,150
+2022-11-10,Pennsylvania,Lehigh,Commercial Turkey Breeder Toms,Lehigh 06,160
+2022-11-10,Pennsylvania,Lehigh,Commercial Turkey Meat Bird,Lehigh 05,18500
+2022-11-10,North Dakota,Mountrail,WOAH Non-Poultry,Mountrail 01,40
+2022-11-10,Michigan,Lapeer,WOAH Poultry,Lapeer 03,990
+2022-11-10,North Dakota,Ward,WOAH Poultry,Ward 02,20
+2022-11-12,New York,Queens,Live Bird Market,Queens 01,170
+2022-11-14,Mississippi,Lowndes,WOAH Non-Poultry,Lowndes 01,8
+2022-11-15,Tennessee,Bledsoe,Commercial Broiler Breeder,Bledsoe 01,20900
+2022-11-15,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 07,28200
+2022-11-15,Florida,Duval,WOAH Non-Poultry,Duval 01,30
+2022-11-16,California,Fresno,Commercial Duck Breeder,Fresno 07,34700
+2022-11-16,Florida,Hillsborough,WOAH Non-Poultry,Hillsborough 02,100
+2022-11-16,Florida,Seminole,WOAH Poultry,Seminole 02,100
+2022-11-17,Pennsylvania,Berks,WOAH Non-Poultry,Berks 12,30
+2022-11-17,Florida,Broward,WOAH Non-Poultry,Broward 04,20
+2022-11-18,North Carolina,Union,WOAH Non-Poultry,Union 01,50
+2022-11-18,Utah,Utah,WOAH Non-Poultry,Utah 02,270
+2022-11-21,South Dakota,Edmunds,Commercial Turkey Meat Bird,Edmunds 05,34400
+2022-11-21,Maine,Washington,WOAH Non-Poultry,Washington 02,90
+2022-11-22,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 06,29200
+2022-11-22,Missouri,Webster,WOAH Poultry,Webster 01,9100
+2022-11-23,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 08,44500
+2022-11-23,South Dakota,Faulk,Commercial Turkey Meat Bird,Faulk 02,49900
+2022-11-23,Florida,Broward,WOAH Non-Poultry,Broward 05,10
+2022-11-23,Oregon,Columbia,WOAH Non-Poultry,Columbia 01,30
+2022-11-23,South Dakota,Brule,WOAH Non-Poultry,Brule 03,30
+2022-11-23,Tennessee,Davidson,WOAH Non-Poultry,Davidson 01,10
+2022-11-25,Nebraska,Dixon,Commercial Table Egg Layer,Dixon 02,1700000
+2022-11-25,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 07,50700
+2022-11-25,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 05,55500
+2022-11-25,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 08,67900
+2022-11-25,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 05,40
+2022-11-25,North Carolina,Durham,WOAH Non-Poultry,Durham 01,30
+2022-11-25,South Dakota,Turner,WOAH Non-Poultry,Turner 01,210
+2022-11-28,Missouri,Webster,Commercial Turkey Meat Bird,Webster 02,15100
+2022-11-28,Utah,Iron,WOAH Poultry,Iron 01,3000
+2022-11-29,Maryland,Washington,Commercial Table Egg Breeder,Washington 01,24600
+2022-11-29,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 06,32900
+2022-11-29,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 03,71600
+2022-11-30,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 05,75100
+2022-11-30,South Dakota,Hamlin,Commercial Turkey Meat Bird,Hamlin 03,50000
+2022-11-30,Illinois,Grundy,WOAH Poultry,Grundy 01,8800
+2022-12-01,South Dakota,Lake,Commercial Turkey Meat Bird,Lake 02,78000
+2022-12-01,Arkansas,Arkansas,WOAH Non-Poultry,Arkansas 01,20
+2022-12-01,Missouri,Jackson,WOAH Non-Poultry,Jackson 02,30
+2022-12-01,South Dakota,Brookings,WOAH Non-Poultry,Brookings 01,210
+2022-12-02,Nebraska,Knox,WOAH Non-Poultry,Knox 02,10
+2022-12-02,North Carolina,Union,WOAH Non-Poultry,Union 02,9
+2022-12-02,South Dakota,Clark,WOAH Non-Poultry,Clark 06,40
+2022-12-05,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 06,34100
+2022-12-05,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 05,40700
+2022-12-05,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 07,24300
+2022-12-05,Alabama,Lawrence,WOAH Non-Poultry,Lawrence 01,460
+2022-12-06,Colorado,Larimer,WOAH Non-Poultry,Larimer 02,2
+2022-12-06,Missouri,Harrison,WOAH Non-Poultry,Harrison 01,30
+2022-12-06,Oklahoma,Pawnee,WOAH Non-Poultry,Pawnee 01,30
+2022-12-06,Texas,Denton,WOAH Non-Poultry,Denton 01,40
+2022-12-06,Vermont,Lamoille,WOAH Non-Poultry,Lamoille 01,50
+2022-12-07,Iowa,Sac,Commercial Turkey Meat Bird,Sac 02,40000
+2022-12-07,Iowa,Cherokee,Commercial Turkey Meat Bird,Cherokee 02,105000
+2022-12-07,South Dakota,Kingsbury,WOAH Non-Poultry,Kingsbury 04,70
+2022-12-08,Minnesota,Dodge,Commercial Turkey Meat Bird,Dodge 02,10000
+2022-12-08,South Dakota,Hamlin,Commercial Turkey Meat Bird,Hamlin 04,58100
+2022-12-08,Missouri,Dade,WOAH Non-Poultry,Dade 02,30
+2022-12-09,Missouri,Osage,Commercial Turkey Meat Bird,Osage 01,19700
+2022-12-09,Colorado,Prowers,Commercial Upland Gamebird Producer,Prowers 01,11000
+2022-12-09,North Carolina,Onslow,WOAH Non-Poultry,Onslow 01,60
+2022-12-09,Oregon,Clackamas,WOAH Non-Poultry,Clackamas 01,60
+2022-12-09,Oregon,Polk,WOAH Non-Poultry,Polk 02,70
+2022-12-12,Minnesota,Wadena,Commercial Turkey Meat Bird,Wadena 01,298100
+2022-12-12,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 04,23900
+2022-12-12,Iowa,Cherokee,Commercial Turkey Meat Bird,Cherokee 03,50000
+2022-12-12,Iowa,Sac,Commercial Turkey Meat Bird,Sac 03,50000
+2022-12-12,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 06,51200
+2022-12-12,Iowa,Ida,Commercial Turkey Meat Bird,Ida 01,90000
+2022-12-13,Indiana,Daviess,Commercial Turkey Meat Bird,Daviess 01,11400
+2022-12-13,Oregon,Columbia,WOAH Non-Poultry,Columbia 02,100
+2022-12-13,Oregon,Linn,WOAH Non-Poultry,Linn 03,20
+2022-12-14,South Dakota,Moody,Commercial Table Egg Layer,Moody 01,1332100
+2022-12-14,Washington,Franklin,Commercial Table Egg Layer,Franklin 01,1015500
+2022-12-14,Minnesota,Redwood,WOAH Non-Poultry,Redwood 01,40
+2022-12-14,South Dakota,Spink,WOAH Poultry,Spink 07,280
+2022-12-14,Nebraska,Knox,WOAH Poultry,Knox 03,160
+2022-12-14,Tennessee,Weakley,WOAH Poultry,Weakley 01,37900
+2022-12-15,Oregon,Polk,WOAH Non-Poultry,Polk 03,20
+2022-12-16,Colorado,Weld,Commercial Table Egg Layer,Weld 06,1291000
+2022-12-16,California,Butte,WOAH Non-Poultry,Butte 02,20
+2022-12-16,Florida,Duval,WOAH Non-Poultry,Duval 02,10
+2022-12-16,Montana,Flathead,WOAH Non-Poultry,Flathead 02,0
+2022-12-19,California,Mendocino,WOAH Non-Poultry,Mendocino 01,20
+2022-12-20,Colorado,Weld,Commercial Table Egg Layer,Weld 07,239700
+2022-12-20,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 05,31800
+2022-12-20,Idaho,Gem,WOAH Non-Poultry,Gem 01,80
+2022-12-21,Illinois,St. Clair,WOAH Non-Poultry,St. Clair 01,60
+2022-12-21,Missouri,Bates,WOAH Non-Poultry,Bates 02,30
+2022-12-21,Oregon,Umatilla,WOAH Non-Poultry,Umatilla 01,10
+2022-12-21,Tennessee,Weakley,WOAH Poultry,Weakley 02,28800
+2022-12-22,California,Glenn,Commercial Upland Gamebird Producer,Glenn 01,32000
+2022-12-28,Tennessee,Weakley,Commercial Broiler Breeder,Weakley 03,43600
+2022-12-28,Tennessee,Weakley,Commercial Broiler Breeder,Weakley 04,19000
+2022-12-28,Kansas,Elk,WOAH Non-Poultry,Elk 01,30
+2022-12-29,Washington,Pierce,WOAH Non-Poultry,Pierce 06,40
+2022-12-30,Michigan,Sanilac,WOAH Non-Poultry,Sanilac 01,30
+2022-12-30,Washington,Snohomish,WOAH Poultry,Snohomish 08,180
+2023-01-04,Kansas,Anderson,Commercial Upland Gamebird Producer,Anderson 01,8900
+2023-01-04,Missouri,Johnson,WOAH Non-Poultry,Johnson 01,30
+2023-01-04,Oregon,Josephine,WOAH Non-Poultry,Josephine 01,30
+2023-01-05,South Dakota,Codington,WOAH Poultry,Codington 02,140
+2023-01-06,Colorado,Weld,WOAH Non-Poultry,Weld 08,40
+2023-01-06,Washington,Thurston,WOAH Non-Poultry,Thurston 02,120
+2023-01-09,California,San Joaquin,WOAH Non-Poultry,San Joaquin 01,10
+2023-01-09,California,Sonoma,WOAH Non-Poultry,Sonoma 01,20
+2023-01-09,California,Sonoma,WOAH Non-Poultry,Sonoma 02,6
+2023-01-09,Nebraska,Scotts Bluff,WOAH Non-Poultry,Scotts Bluff 02,7
+2023-01-10,Montana,Cascade,WOAH Non-Poultry,Cascade 02,10
+2023-01-11,Oregon,Douglas,WOAH Non-Poultry,Douglas 02,1
+2023-01-12,California,Tehama,WOAH Poultry,Tehama 01,23700
+2023-01-17,Kansas,Mitchell,Commercial Upland Gamebird Producer,Mitchell 02,6900
+2023-01-18,Ohio,Licking,WOAH Non-Poultry,Licking 01,30
+2023-01-18,Texas,Lampasas,WOAH Poultry,Lampasas 01,70
+2023-01-19,Virginia,Rockingham,Commercial Turkey Meat Bird,Rockingham 01,25300
+2023-01-19,California,El Dorado,WOAH Non-Poultry,El Dorado 02,20
+2023-01-19,Washington,Snohomish,WOAH Non-Poultry,Snohomish 09,20
+2023-01-20,Tennessee,Weakley,Commercial Broiler Production,Weakley 05,267800
+2023-01-20,Colorado,Larimer,WOAH Non-Poultry,Larimer 03,70
+2023-01-23,New Hampshire,Belknap,WOAH Non-Poultry,Belknap 01,40
+2023-01-25,Virginia,Rockingham,Commercial Turkey Meat Bird,Rockingham 02,11100
+2023-01-25,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 07,27700
+2023-01-25,New York,Suffolk,WOAH Non-Poultry,Suffolk 04,10
+2023-01-25,North Carolina,Rowan,WOAH Non-Poultry,Rowan 01,2
+2023-01-25,Oregon,Polk,WOAH Non-Poultry,Polk 04,20
+2023-01-27,Maine,Hancock,WOAH Non-Poultry,Hancock 01,40
+2023-02-01,Pennsylvania,Lancaster,Commercial Duck Meat Bird,Lancaster 10,32800
+2023-02-01,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 11,2700
+2023-02-06,California,Merced,Commercial Duck Breeder,Merced 01,29100
+2023-02-06,California,Placer,WOAH Non-Poultry,Placer 01,30
+2023-02-06,California,San Joaquin,WOAH Non-Poultry,San Joaquin 02,8
+2023-02-06,Maine,Hancock,WOAH Non-Poultry,Hancock 02,30
+2023-02-06,Maine,Kennebec,WOAH Non-Poultry,Kennebec 01,40
+2023-02-06,Wyoming,Park,WOAH Non-Poultry,Park 03,10
+2023-02-07,Mississippi,Leake,Commercial Broiler Production,Leake 01,89800
+2023-02-07,Pennsylvania,Allegheny,WOAH Non-Poultry,Allegheny 02,20
+2023-02-08,Kansas,Mitchell,Commercial Upland Gamebird Producer,Mitchell 03,17000
+2023-02-08,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 12,20300
+2023-02-13,Kansas,Doniphan,WOAH Non-Poultry,Doniphan 01,30
+2023-02-13,Missouri,Carroll,WOAH Non-Poultry,Carroll 01,9
+2023-02-14,Florida,Hillsborough,WOAH Non-Poultry,Hillsborough 03,10
+2023-02-14,Washington,Benton,WOAH Non-Poultry,Benton 01,60
+2023-02-15,New York,Columbia,WOAH Poultry,Columbia 01,250
+2023-02-17,Pennsylvania,Tioga,WOAH Non-Poultry,Tioga 01,50
+2023-02-17,California,San Joaquin,WOAH Non-Poultry,San Joaquin 03,160
+2023-02-17,Mississippi,Copiah,WOAH Poultry,Copiah 01,50
+2023-02-21,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 13,97700
+2023-02-21,Nebraska,Lincoln,WOAH Poultry,Lincoln 01,420
+2023-02-22,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 14,4200
+2023-02-23,Virginia,Alexandria City,Live Bird Market,Alexandria 01,800
+2023-02-23,Colorado,Moffat,WOAH Non-Poultry,Moffat 01,40
+2023-02-23,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 15,2000
+2023-02-24,Illinois,Wayne,Commercial Turkey Meat Bird,Wayne 01,18200
+2023-02-24,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 16,4000
+2023-02-24,Pennsylvania,Chester,WOAH Poultry,Chester 01,3400
+2023-02-27,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 17,4400
+2023-02-28,Florida,Miami-dade,Live Bird Market,Miami-Dade 01,510
+2023-03-03,Nevada,Douglas,WOAH Non-Poultry,Douglas 01,20
+2023-03-03,Pennsylvania,Chester,WOAH Poultry,Chester 03,5200
+2023-03-04,Pennsylvania,Lancaster,Commercial Duck Breeder,Lancaster 20,11300
+2023-03-04,Pennsylvania,Lancaster,Commercial Turkey Meat Bird,Lancaster 18,19600
+2023-03-04,Pennsylvania,Lancaster,Commercial Turkey Meat Bird,Lancaster 19,26600
+2023-03-04,Pennsylvania,Northumberland,WOAH Poultry,Northumberland 01,680
+2023-03-04,Pennsylvania,Chester,WOAH Poultry,Chester 02,6900
+2023-03-06,Idaho,Bingham,WOAH Non-Poultry,Bingham 01,10
+2023-03-06,Pennsylvania,Bucks,WOAH Poultry,Bucks 01,1700
+2023-03-06,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 23,310
+2023-03-06,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 21,6000
+2023-03-06,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 22,1800
+2023-03-07,Virginia,Rockingham,WOAH Non-Poultry,Rockingham 03,250
+2023-03-13,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 24,6000
+2023-03-14,Michigan,Eaton,WOAH Non-Poultry,Eaton 01,20
+2023-03-14,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 29,3000
+2023-03-14,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 28,2400
+2023-03-14,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 25,2400
+2023-03-14,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 26,3900
+2023-03-14,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 27,3000
+2023-03-15,Pennsylvania,Mifflin,WOAH Non-Poultry,Mifflin 01,60
+2023-03-15,Iowa,Chickasaw,WOAH Non-Poultry,Chickasaw 01,50
+2023-03-16,Pennsylvania,Chester,Commercial Turkey Meat Bird,Chester 04,11800
+2023-03-16,Mississippi,Monroe,WOAH Non-Poultry,Monroe 01,30
+2023-03-16,Missouri,Maries,WOAH Non-Poultry,Maries 01,10
+2023-03-16,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 31,2400
+2023-03-16,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 30,1600
+2023-03-17,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 32,2500
+2023-03-21,Florida,Hillsborough,Live Bird Market,Hillsborough 04,340
+2023-03-21,New York,Washington,WOAH Non-Poultry,Washington 01,50
+2023-03-22,South Dakota,Spink,Commercial Upland Gamebird Producer,Spink 08,570
+2023-03-22,New York,Queens,Live Bird Market,Queens 02,140
+2023-03-22,Oregon,Klamath,WOAH Non-Poultry,Klamath 01,30
+2023-03-22,Texas,Hale,WOAH Non-Poultry,Hale 01,20
+2023-03-22,New York,Tompkins,WOAH Poultry,Tompkins 01,6500
+2023-03-23,Michigan,Lapeer,WOAH Poultry,Lapeer 05,950
+2023-03-24,Colorado,Arapahoe,WOAH Non-Poultry,Arapahoe 01,10
+2023-03-24,Kansas,Ellsworth,WOAH Non-Poultry,Ellsworth 01,50
+2023-03-28,Colorado,Yuma,WOAH Poultry,Yuma 01,310
+2023-03-30,Oregon,Umatilla,WOAH Non-Poultry,Umatilla 02,50
+2023-04-03,Minnesota,Le Sueur,WOAH Non-Poultry,Le Sueur 04,100
+2023-04-05,New York,Queens,Live Bird Market,Queens 03,1300
+2023-04-10,Kansas,Mitchell,WOAH Non-Poultry,Mitchell 04,30
+2023-04-12,California,Modoc,WOAH Non-Poultry,Modoc 01,60
+2023-04-12,Colorado,Pueblo,WOAH Non-Poultry,Pueblo 01,30
+2023-04-12,New York,Putnam,WOAH Poultry,Putnam 01,200
+2023-04-14,Montana,Rosebud,WOAH Non-Poultry,Rosebud 01,0
+2023-04-14,Nebraska,Sheridan,WOAH Non-Poultry,Sheridan 01,10
+2023-04-17,Colorado,Moffat,WOAH Non-Poultry,Moffat 02,80
+2023-04-17,Idaho,Bonneville,WOAH Non-Poultry,Bonneville 01,40
+2023-04-17,New York,Putnam,WOAH Poultry,Putnam 02,110
+2023-04-18,New York,Kings,Live Bird Market,Kings 02,1400
+2023-04-19,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 09,75800
+2023-04-19,North Dakota,Dickey,Commercial Turkey Meat Bird,Dickey 03,58500
+2023-04-24,Colorado,Routt,WOAH Non-Poultry,Routt 01,20
+2023-05-05,Indiana,Posey,WOAH Non-Poultry,Posey 01,20
+2023-05-11,Minnesota,Nobles,WOAH Non-Poultry,Nobles 01,100
+2023-05-18,Missouri,Phelps,WOAH Non-Poultry,Phelps 01,80
+2023-05-18,North Carolina,Rowan,WOAH Non-Poultry,Rowan 02,30
+2023-07-25,New York,Kings,Live Bird Market,Kings 03,570
+2023-07-28,New York,Kings,Live Bird Market,Kings 04,490
+2023-08-03,New York,Kings,Live Bird Market,Kings 05,800
+2023-09-15,New Jersey,Union,Live Bird Market,Union 01,520
+2023-10-03,Idaho,Canyon,WOAH Non-Poultry,Canyon 11,70
+2023-10-04,South Dakota,Jerauld,Commercial Turkey Meat Bird,Jerauld 02,47300
+2023-10-06,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 19,134200
+2023-10-06,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 20,7600
+2023-10-10,Montana,Glacier,WOAH Poultry,Glacier 03,77100
+2023-10-11,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 09,115000
+2023-10-12,Colorado,Weld,WOAH Non-Poultry,Weld 09,30
+2023-10-12,North Dakota,Williams,WOAH Non-Poultry,Williams 01,10
+2023-10-13,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 10,71000
+2023-10-13,Montana,Flathead,WOAH Non-Poultry,Flathead 03,8
+2023-10-13,North Dakota,Golden Valley,WOAH Non-Poultry,Golden Valley 01,90
+2023-10-16,Oklahoma,Carter,WOAH Non-Poultry,Carter 01,80
+2023-10-17,Minnesota,Becker,Commercial Turkey Breeder Toms,Becker 04,2700
+2023-10-17,South Dakota,Faulk,Commercial Turkey Meat Bird,Faulk 03,49700
+2023-10-17,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 06,65000
+2023-10-17,Washington,King,WOAH Non-Poultry,King 08,10
+2023-10-18,Minnesota,Redwood,Commercial Turkey Meat Bird,Redwood 02,8900
+2023-10-18,Minnesota,Blue Earth,Commercial Turkey Meat Bird,Blue Earth 03,11500
+2023-10-19,Minnesota,Becker,Commercial Breeder Operation,Becker 05,20200
+2023-10-19,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 09,34000
+2023-10-19,Montana,Park,WOAH Non-Poultry,Park 01,3
+2023-10-20,Oregon,Union,WOAH Poultry,Union 01,100
+2023-10-23,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 08,49100
+2023-10-24,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 10,53700
+2023-10-24,Iowa,Pocahontas,Commercial Turkey Meat Bird,Pocahontas 01,50000
+2023-10-24,Minnesota,Blue Earth,Commercial Turkey Meat Bird,Blue Earth 04,11900
+2023-10-24,Iowa,Guthrie,WOAH Non-Poultry,Guthrie 02,50
+2023-10-25,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 06,13400
+2023-10-25,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 11,33000
+2023-10-25,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 10,51100
+2023-10-25,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 08,31100
+2023-10-25,Minnesota,Brown,WOAH Non-Poultry,Brown 03,20
+2023-10-25,Minnesota,Pine,WOAH Non-Poultry,Pine 01,30
+2023-10-25,Oregon,Union,WOAH Non-Poultry,Union 02,30
+2023-10-26,California,Merced,Commercial Turkey Meat Bird,Merced 02,31600
+2023-10-27,Alabama,Chilton,Commercial Upland Gamebird Producer,Chilton 01,306500
+2023-10-27,Washington,Kittitas,WOAH Poultry,Kittitas 01,70
+2023-10-28,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 06,30
+2023-10-28,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 07,50
+2023-10-31,Arkansas,Madison,Commercial Broiler Breeder Pullets,Madison 02,31600
+2023-10-31,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 12,32100
+2023-10-31,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 11,29700
+2023-10-31,Oklahoma,Wagoner,WOAH Non-Poultry,Wagoner 01,50
+2023-10-31,Tennessee,Lincoln,WOAH Non-Poultry,Lincoln 01,100
+2023-11-01,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 09,30000
+2023-11-02,Alabama,Marshall,Commercial Broiler Breeder Pullets,Marshall 01,47900
+2023-11-02,Oklahoma,Grady,WOAH Non-Poultry,Grady 01,120
+2023-11-03,Minnesota,Wright,Commercial Table Egg Layer,Wright 01,940000
+2023-11-03,South Dakota,Mcpherson,Commercial Turkey Breeder Hens,McPherson 07,26800
+2023-11-03,Iowa,Clay,WOAH Poultry,Clay 03,8300
+2023-11-03,Iowa,Clay,WOAH Poultry,Clay 01,7700
+2023-11-06,Iowa,Hamilton,Commercial Breeder (Multiple Bird Species),Hamilton 03,15000
+2023-11-06,Missouri,Benton,Commercial Broiler Breeder,Benton 01,16600
+2023-11-06,Iowa,Clay,WOAH Poultry,Clay 02,1700
+2023-11-07,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 14,70900
+2023-11-08,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 07,74100
+2023-11-08,South Dakota,Clark,Commercial Upland Gamebird Producer,Clark 09,8500
+2023-11-08,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 08,40
+2023-11-08,Utah,Utah,WOAH Non-Poultry,Utah 03,60
+2023-11-08,Iowa,Kossuth,WOAH Poultry,Kossuth 02,8200
+2023-11-09,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 08,58400
+2023-11-09,Minnesota,Redwood,Commercial Turkey Meat Bird,Redwood 04,18500
+2023-11-09,South Dakota,Roberts,Commercial Turkey Meat Bird,Roberts 02,51200
+2023-11-09,Minnesota,Steele,Commercial Turkey Meat Bird,Steele 01,46900
+2023-11-09,Montana,Sweet Grass,WOAH Non-Poultry,Sweet Grass 01,3
+2023-11-09,Montana,Wheatland,WOAH Poultry,Wheatland 01,4500
+2023-11-13,Colorado,Montrose,WOAH Non-Poultry,Montrose 02,50
+2023-11-13,Idaho,Bonneville,WOAH Non-Poultry,Bonneville 02,50
+2023-11-13,North Dakota,Mcintosh,WOAH Non-Poultry,McIntosh 01,50
+2023-11-14,Iowa,Taylor,Commercial Table Egg Layer,Taylor 02,1121100
+2023-11-14,Minnesota,Redwood,Commercial Turkey Meat Bird,Redwood 05,18700
+2023-11-14,Missouri,Jasper,Commercial Turkey Meat Bird,Jasper 03,29300
+2023-11-14,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 11,35600
+2023-11-14,Iowa,Cerro Gordo,WOAH Non-Poultry,Cerro Gordo 01,80
+2023-11-14,Iowa,Jones,WOAH Non-Poultry,Jones 01,20
+2023-11-14,Montana,Missoula,WOAH Non-Poultry,Missoula 02,4
+2023-11-14,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 08,30
+2023-11-14,Oregon,Marion,WOAH Non-Poultry,Marion 01,5
+2023-11-14,Texas,Ellis,WOAH Non-Poultry,Ellis 01,50
+2023-11-14,Iowa,Kossuth,WOAH Poultry,Kossuth 03,13000
+2023-11-15,South Dakota,Edmunds,Commercial Turkey Breeder Replacement Hens,Edmunds 06,24500
+2023-11-15,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 04,25100
+2023-11-15,Michigan,Cass,WOAH Non-Poultry,Cass 01,20
+2023-11-15,North Dakota,Mcintosh,WOAH Poultry,McIntosh 02,100
+2023-11-16,Oregon,Marion,Commercial Broiler Production,Marion 02,123500
+2023-11-16,Oregon,Linn,Commercial Broiler Production,Linn 04,630700
+2023-11-16,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 15,43100
+2023-11-16,Florida,Duval,WOAH Non-Poultry,Duval 03,50
+2023-11-16,Iowa,Benton,WOAH Non-Poultry,Benton 01,90
+2023-11-17,South Dakota,Fall River,WOAH Non-Poultry,Fall River 01,80
+2023-11-20,California,Fresno,Commercial Duck Breeder,Fresno 08,23400
+2023-11-20,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 08,19200
+2023-11-20,South Dakota,Edmunds,Commercial Turkey Breeder Replacement Hens,Edmunds 07,30100
+2023-11-20,South Dakota,Edmunds,Commercial Turkey Meat Bird,Edmunds 09,33400
+2023-11-20,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 07,134300
+2023-11-20,New Mexico,San Juan,WOAH Non-Poultry,San Juan 01,20
+2023-11-20,South Dakota,Walworth,WOAH Non-Poultry,Walworth 01,0
+2023-11-20,Wisconsin,Taylor,WOAH Non-Poultry,Taylor 01,8
+2023-11-20,South Dakota,Day,WOAH Poultry,Day 02,60
+2023-11-21,Minnesota,Kandiyohi,Commercial Breeder Operation,Kandiyohi 12,8400
+2023-11-21,Maryland,Caroline,Commercial Broiler Production,Caroline 01,192900
+2023-11-21,Georgia,Sumter,Commercial Raised for Release Waterfowl,Sumter 01,30000
+2023-11-21,Ohio,Union,Commercial Table Egg Layer,Union 01,1348900
+2023-11-21,Minnesota,Brown,Commercial Turkey Breeder Hens,Brown 04,6400
+2023-11-21,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 10,23600
+2023-11-21,South Dakota,Clark,Commercial Turkey Meat Bird,Clark 11,57400
+2023-11-21,South Dakota,Kingsbury,Commercial Turkey Meat Bird,Kingsbury 05,28800
+2023-11-21,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 12,78200
+2023-11-21,Minnesota,Big Stone,Commercial Turkey Meat Bird,Big Stone 02,78500
+2023-11-21,Florida,Broward,WOAH Non-Poultry,Broward 06,5
+2023-11-21,Texas,Grimes,WOAH Non-Poultry,Grimes 01,60
+2023-11-22,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 16,34200
+2023-11-22,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 08,28000
+2023-11-22,South Dakota,Brule,Commercial Turkey Meat Bird,Brule 04,45100
+2023-11-22,Wisconsin,Trempealeau,Commercial Turkey Meat Bird,Trempealeau 01,51300
+2023-11-24,Minnesota,Otter Tail,Commercial Breeder Operation,Otter Tail 09,19400
+2023-11-24,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 13,7300
+2023-11-24,Minnesota,Freeborn,WOAH Non-Poultry,Freeborn 02,8
+2023-11-24,Oregon,Clackamas,WOAH Non-Poultry,Clackamas 02,10
+2023-11-27,California,Sonoma,Commercial Duck Breeder,Sonoma 03,205500
+2023-11-27,Minnesota,Brown,Commercial Turkey Breeder Hens,Brown 05,7800
+2023-11-28,Iowa,Sioux,Commercial Table Egg Layer,Sioux 01,1616300
+2023-11-28,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 09,61800
+2023-11-28,South Dakota,Yankton,Commercial Turkey Meat Bird,Yankton 02,49000
+2023-11-28,Wisconsin,Trempealeau,Commercial Turkey Meat Bird,Trempealeau 02,23500
+2023-11-28,Wisconsin,Trempealeau,Commercial Turkey Meat Bird,Trempealeau 03,48700
+2023-11-28,North Dakota,Dickey,Commercial Turkey Meat Bird,Dickey 04,60300
+2023-11-28,Nebraska,Colfax,WOAH Non-Poultry,Colfax 01,20
+2023-11-28,North Dakota,Emmons,WOAH Non-Poultry,Emmons 01,60
+2023-11-28,Washington,Pierce,WOAH Non-Poultry,Pierce 07,540
+2023-11-29,Arkansas,Carroll,Commercial Broiler Production,Carroll 01,81200
+2023-11-29,Minnesota,Becker,Commercial Turkey Breeder Hens,Becker 06,23200
+2023-11-29,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 10,18800
+2023-11-29,Minnesota,Douglas,Commercial Turkey Meat Bird,Douglas 01,13500
+2023-11-29,Colorado,Morgan,WOAH Non-Poultry,Morgan 01,60
+2023-11-29,Iowa,Woodbury,WOAH Non-Poultry,Woodbury 01,10
+2023-11-29,North Dakota,Dickey,WOAH Poultry,Dickey 05,130
+2023-11-30,California,San Benito,Commercial Duck Breeder,San Benito 01,5000
+2023-11-30,California,Sonoma,Commercial Table Egg Layer,Sonoma 04,82500
+2023-11-30,Montana,Lewis And Clark,WOAH Non-Poultry,Lewis and Clark 01,6
+2023-11-30,South Dakota,Minnehaha,WOAH Non-Poultry,Minnehaha 01,80
+2023-11-30,Colorado,Bent,WOAH Poultry,Bent 01,4100
+2023-12-01,Ohio,Darke,Commercial Turkey Meat Bird,Darke 01,33000
+2023-12-01,Idaho,Canyon,WOAH Non-Poultry,Canyon 12,20
+2023-12-01,Iowa,Woodbury,WOAH Non-Poultry,Woodbury 02,40
+2023-12-01,Michigan,Bay,WOAH Non-Poultry,Bay 01,60
+2023-12-04,Arkansas,Johnson,Commercial Broiler Production,Johnson 01,109000
+2023-12-04,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 10,40800
+2023-12-04,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 08,113800
+2023-12-04,Kansas,Pottawatomie,WOAH Non-Poultry,Pottawatomie 01,30
+2023-12-05,California,Stanislaus,Commercial Broiler Production,Stanislaus 03,254400
+2023-12-05,California,Stanislaus,Commercial Broiler Production,Stanislaus 04,239900
+2023-12-05,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 11,26300
+2023-12-05,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 10,26600
+2023-12-05,Kansas,Shawnee,WOAH Non-Poultry,Shawnee 02,70
+2023-12-05,South Dakota,Kingsbury,WOAH Non-Poultry,Kingsbury 06,370
+2023-12-06,Minnesota,Becker,Commercial Breeder Operation,Becker 07,20600
+2023-12-06,California,Sonoma,Commercial Table Egg Layer,Sonoma 05,232000
+2023-12-06,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 09,64000
+2023-12-06,South Dakota,Hamlin,Commercial Turkey Meat Bird,Hamlin 05,56200
+2023-12-06,South Dakota,Bon Homme,Commercial Turkey Meat Bird,Bon Homme 03,47600
+2023-12-07,California,Stanislaus,Commercial Broiler Production,Stanislaus 05,258600
+2023-12-07,California,Sonoma,Commercial Duck Meat Bird,Sonoma 06,4900
+2023-12-07,Ohio,Hardin,Commercial Table Egg Layer,Hardin 01,2613600
+2023-12-07,Arkansas,Carroll,Commercial Turkey Meat Bird,Carroll 02,33300
+2023-12-07,Ohio,Darke,Commercial Turkey Meat Bird,Darke 02,15200
+2023-12-07,Vermont,Orleans,WOAH Non-Poultry,Orleans 01,40
+2023-12-07,Michigan,Montmorency,WOAH Poultry,Montmorency 01,100
+2023-12-08,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 09,70000
+2023-12-08,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 08,32400
+2023-12-08,Iowa,Mills,WOAH Non-Poultry,Mills 01,10
+2023-12-08,Kansas,Barton,WOAH Non-Poultry,Barton 01,30
+2023-12-11,Minnesota,Olmsted,Commercial Turkey Breeder Hens,Olmsted 01,14400
+2023-12-12,South Dakota,Lake,Commercial Turkey Meat Bird,Lake 03,76000
+2023-12-12,Alabama,Etowah,WOAH Non-Poultry,Etowah 01,80
+2023-12-12,Missouri,St. Louis,WOAH Non-Poultry,Saint Louis 01,20
+2023-12-12,New York,Dutchess,WOAH Poultry,Dutchess 02,4200
+2023-12-13,California,Merced,Commercial Broiler Production,Merced 04,183100
+2023-12-13,California,San Joaquin,Commercial Duck Breeder,San Joaquin 04,6000
+2023-12-13,Kansas,Rice,Commercial Table Egg Layer,Rice 01,700000
+2023-12-13,California,Merced,Commercial Table Egg Layer,Merced 03,1358600
+2023-12-13,Colorado,Weld,WOAH Non-Poultry,Weld 10,30
+2023-12-13,Kansas,Mcpherson,WOAH Poultry,McPherson 02,20000
+2023-12-14,Ohio,Darke,Commercial Table Egg Layer,Darke 03,522300
+2023-12-14,Arkansas,Scott,WOAH Non-Poultry,Scott 01,180
+2023-12-14,Oregon,Clatsop,WOAH Non-Poultry,Clatsop 01,30
+2023-12-15,Minnesota,Waseca,WOAH Non-Poultry,Waseca 04,90
+2023-12-15,Idaho,Latah,WOAH Poultry,Latah 01,200
+2023-12-18,California,Sonoma,Commercial Table Egg Layer,Sonoma 08,497700
+2023-12-18,South Dakota,Edmunds,Commercial Upland Gamebird Producer,Edmunds 10,1000
+2023-12-18,Kansas,Rice,WOAH Non-Poultry,Rice 02,100
+2023-12-18,California,Sonoma,WOAH Poultry,Sonoma 07,38100
+2023-12-19,California,Sonoma,Commercial Duck Meat Bird,Sonoma 09,3600
+2023-12-19,Kansas,Rice,Commercial Table Egg Layer,Rice 03,800000
+2023-12-19,Michigan,Muskegon,Commercial Turkey Meat Bird,Muskegon 02,47900
+2023-12-19,California,Lassen,WOAH Non-Poultry,Lassen 01,90
+2023-12-19,Kansas,Barton,WOAH Non-Poultry,Barton 02,70
+2023-12-19,Washington,King,WOAH Poultry,King 09,90
+2023-12-19,Kansas,Mcpherson,WOAH Poultry,McPherson 03,20000
+2023-12-20,California,Merced,Commercial Table Egg Layer,Merced 05,243300
+2023-12-20,California,Merced,Commercial Turkey Meat Bird,Merced 06,73700
+2023-12-20,South Dakota,Charles Mix,Commercial Upland Gamebird Producer,Charles Mix 09,50
+2023-12-20,Iowa,Mahaska,WOAH Non-Poultry,Mahaska 01,30
+2023-12-20,Oregon,Benton,WOAH Non-Poultry,Benton 01,50
+2023-12-21,South Dakota,Edmunds,Commercial Upland Gamebird Producer,Edmunds 11,3800
+2023-12-21,Nebraska,Dodge,WOAH Non-Poultry,Dodge 01,40
+2023-12-26,California,Merced,Commercial Table Egg Layer,Merced 07,709000
+2023-12-27,Pennsylvania,Northumberland,Commercial Raised for Release Upland Game Bird,Northumberland 02,98300
+2023-12-27,Ohio,Hardin,Commercial Table Egg Pullets,Hardin 02,1363900
+2023-12-27,Minnesota,Todd,Commercial Turkey Meat Bird,Todd 10,78800
+2023-12-27,Michigan,Muskegon,Commercial Turkey Meat Bird,Muskegon 03,31500
+2023-12-27,Oklahoma,Garfield,WOAH Non-Poultry,Garfield 01,30
+2023-12-28,California,Sonoma,Commercial Table Egg Layer,Sonoma 11,37300
+2023-12-28,California,Sonoma,Commercial Table Egg Layer,Sonoma 10,52400
+2023-12-28,California,Marin,Commercial Table Egg Pullets,Marin 01,151000
+2023-12-28,Montana,Missoula,WOAH Non-Poultry,Missoula 03,6
+2023-12-28,Missouri,Audrain,WOAH Poultry,Audrain 01,330
+2023-12-29,North Dakota,Mcintosh,WOAH Non-Poultry,McIntosh 03,110
+2023-12-29,Texas,Carson,WOAH Non-Poultry,Carson 01,30
+2023-12-30,South Dakota,Edmunds,Commercial Upland Gamebird Producer,Edmunds 12,1400
+2024-01-03,California,Merced,Commercial Broiler Production,Merced 09,534800
+2024-01-03,California,Sonoma,Commercial Broiler Production,Sonoma 12,77900
+2024-01-03,California,Merced,Commercial Table Egg Layer,Merced 08,764300
+2024-01-04,Kansas,Rice,Commercial Table Egg Pullets,Rice 04,240000
+2024-01-05,Wisconsin,Washburn,Commercial Turkey Meat Bird,Washburn 01,41000
+2024-01-08,California,Merced,WOAH Non-Poultry,Merced 10,30
+2024-01-08,California,Sacramento,WOAH Non-Poultry,Sacramento 04,30
+2024-01-08,Colorado,Arapahoe,WOAH Non-Poultry,Arapahoe 02,20
+2024-01-10,Kansas,Mitchell,Commercial Upland Gamebird Producer,Mitchell 05,32000
+2024-01-10,Kansas,Mitchell,Commercial Upland Gamebird Producer,Mitchell 06,3700
+2024-01-10,Maine,York,WOAH Non-Poultry,York 03,60
+2024-01-10,Minnesota,Sherburne,WOAH Non-Poultry,Sherburne 01,10
+2024-01-11,Kansas,Mitchell,Commercial Raised for Release Upland Game Bird,Mitchell 08,1400
+2024-01-16,South Dakota,Spink,Commercial Raised for Release Upland Game Bird,Spink 11,1900
+2024-01-16,Massachusetts,Barnstable,WOAH Non-Poultry,Barnstable 01,150
+2024-01-16,Montana,Cascade,WOAH Non-Poultry,Cascade 03,50
+2024-01-16,Kansas,Mitchell,WOAH Poultry,Mitchell 07,220
+2024-01-17,South Carolina,Horry,WOAH Non-Poultry,Horry 01,190
+2024-01-18,California,Merced,Commercial Table Egg Pullets,Merced 11,285600
+2024-01-22,Kansas,Mitchell,Commercial Upland Gamebird Producer,Mitchell 09,5800
+2024-01-22,South Carolina,Orangeburg,WOAH Non-Poultry,Orangeburg 01,40
+2024-01-23,South Dakota,Edmunds,Commercial Upland Gamebird Producer,Edmunds 13,22200
+2024-01-25,Indiana,Daviess,Commercial Turkey Meat Bird,Daviess 02,13100
+2024-01-25,Maine,Kennebec,WOAH Non-Poultry,Kennebec 02,40
+2024-01-26,Florida,De Soto,WOAH Non-Poultry,DeSoto 01,660
+2024-01-31,California,Placer,WOAH Non-Poultry,Placer 02,20
+2024-02-06,Nebraska,Gage,Commercial Broiler Production,Gage 01,102000
+2024-02-06,Massachusetts,Essex,WOAH Non-Poultry,Essex 01,20
+2024-02-06,Pennsylvania,Wayne,WOAH Non-Poultry,Wayne 01,360
+2024-02-08,Colorado,Delta,Commercial Broiler Breeder,Delta 01,66500
+2024-02-08,Florida,Miami-dade,Live Bird Market,Miami-Dade 02,1500
+2024-02-08,Idaho,Owyhee,WOAH Non-Poultry,Owyhee 01,9
+2024-02-09,North Carolina,Lenoir,Commercial Turkey Meat Bird,Lenoir 01,32400
+2024-02-12,Idaho,Twin Falls,WOAH Non-Poultry,Twin Falls 02,20
+2024-02-12,Pennsylvania,Schuylkill,WOAH Non-Poultry,Schuylkill 01,30
+2024-02-16,West Virginia,Kanawha,WOAH Non-Poultry,Kanawha 01,250
+2024-02-20,North Carolina,Duplin,Commercial Turkey Meat Bird,Duplin 01,20900
+2024-02-21,Missouri,Dallas,Commercial Turkey Meat Bird,Dallas 02,31000
+2024-02-21,Missouri,Dallas,Commercial Turkey Meat Bird,Dallas 03,12300
+2024-02-21,Missouri,Dallas,Commercial Turkey Meat Bird,Dallas 01,28500
+2024-02-21,Ohio,Franklin,WOAH Non-Poultry,Franklin 02,10
+2024-02-22,Maryland,Charles,WOAH Non-Poultry,Charles 01,30
+2024-02-23,Indiana,Allen,WOAH Non-Poultry,Allen 04,50
+2024-02-23,New York,Onondaga,WOAH Non-Poultry,Onondaga 01,10
+2024-02-23,Missouri,Dallas,WOAH Poultry,Dallas 04,20300
+2024-02-26,New York,Monroe,WOAH Non-Poultry,Monroe 02,20
+2024-02-27,Minnesota,Stevens,WOAH Non-Poultry,Stevens 01,20
+2024-02-27,Ohio,Mahoning,WOAH Non-Poultry,Mahoning 01,140
+2024-03-07,Massachusetts,Essex,WOAH Poultry,Essex 02,70
+2024-03-11,Minnesota,Clay,WOAH Non-Poultry,Clay 02,80
+2024-03-11,Texas,Moore,WOAH Non-Poultry,Moore 01,280
+2024-03-12,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 04,31200
+2024-03-14,Oregon,Klamath,WOAH Non-Poultry,Klamath 02,10
+2024-03-18,Maine,Knox,WOAH Non-Poultry,Knox 05,40
+2024-03-20,Texas,Deaf Smith,WOAH Non-Poultry,Deaf Smith 01,50
+2024-03-28,North Carolina,Guilford,WOAH Non-Poultry,Guilford 01,80
+2024-04-02,Texas,Parmer,Commercial Table Egg Layer,Parmer 01,1894100
+2024-04-02,Michigan,Ionia,Commercial Table Egg Layer,Ionia 01,1928500
+2024-04-09,Michigan,Ionia,Commercial Table Egg Layer,Ionia 02,2147500
+2024-04-10,Kansas,Grant,WOAH Poultry,Grant 01,17700
+2024-04-11,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 13,68500
+2024-04-12,New Mexico,Roosevelt,Commercial Breeder (Multiple Bird Species),Roosevelt 01,61500
+2024-04-15,New Mexico,Roosevelt,Commercial Breeder (Multiple Bird Species),Roosevelt 02,15900
+2024-04-15,Florida,Miami-dade,Live Bird Market,Miami-Dade 03,90
+2024-04-16,Michigan,Ionia,Commercial Table Egg Layer,Ionia 03,2422700
+2024-04-17,New Mexico,Roosevelt,Commercial Breeder (Multiple Bird Species),Roosevelt 03,51800
+2024-04-17,Michigan,Newaygo,Commercial Turkey Meat Bird,Newaygo 01,67200
+2024-04-24,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 01,104000
+2024-04-25,Idaho,Cassia,WOAH Non-Poultry,Cassia 01,40
+2024-04-26,Michigan,Gratiot,Commercial Turkey Meat Bird,Gratiot 01,27700
+2024-04-30,Florida,Clay,WOAH Non-Poultry,Clay 01,20
+2024-05-02,Minnesota,Dodge,Commercial Breeder Operation,Dodge 03,14100
+2024-05-02,Michigan,Gratiot,Commercial Turkey Meat Bird,Gratiot 02,26400
+2024-05-06,Idaho,Cassia,WOAH Non-Poultry,Cassia 02,600
+2024-05-09,California,San Francisco,Live Bird Market,San Francisco 01,700
+2024-05-10,Idaho,Jerome,WOAH Non-Poultry,Jerome 02,20
+2024-05-10,Michigan,Ionia,WOAH Non-Poultry,Ionia 04,90
+2024-05-10,Idaho,Jerome,WOAH Poultry,Jerome 01,1100
+2024-05-20,Idaho,Jerome,WOAH Poultry,Jerome 03,80
+2024-05-21,Minnesota,Meeker,Commercial Table Egg Layer,Meeker 15,1368800
+2024-05-21,Minnesota,Stearns,Commercial Turkey Breeder Hens,Stearns 19,6800
+2024-05-21,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 17,17100
+2024-05-21,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 14,51900
+2024-05-21,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 18,7000
+2024-05-28,Iowa,Sioux,Commercial Table Egg Layer,Sioux 02,4287400
+2024-05-29,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 20,32400
+2024-05-31,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 21,43000
+2024-05-31,South Carolina,Richland,WOAH Non-Poultry,Richland 01,30
+2024-06-03,Iowa,Cherokee,Commercial Turkey Meat Bird,Cherokee 04,100000
+2024-06-10,Idaho,Jerome,WOAH Non-Poultry,Jerome 04,30
+2024-06-12,Minnesota,Lyon,Commercial Turkey Meat Bird,Lyon 02,89500
+2024-06-13,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 22,32900
+2024-06-18,Minnesota,Pipestone,Commercial Turkey Meat Bird,Pipestone 01,70800
+2024-06-18,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 08,113600
+2024-06-21,Iowa,Sac,Commercial Turkey Meat Bird,Sac 04,46100
+2024-06-24,Minnesota,Stearns,WOAH Non-Poultry,Stearns 23,310
+2024-06-26,Colorado,Larimer,WOAH Non-Poultry,Larimer 04,10
+2024-06-27,Minnesota,Swift,Commercial Turkey Meat Bird,Swift 09,25300
+2024-06-27,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 12,67400
+2024-06-27,Colorado,Morgan,WOAH Non-Poultry,Morgan 02,40
+2024-07-08,Colorado,Weld,Commercial Table Egg Layer,Weld 11,1790800
+2024-07-09,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 15,21900
+2024-07-09,Minnesota,Renville,Commercial Turkey Breeder Hens,Renville 02,15400
+2024-07-09,Minnesota,Kandiyohi,Commercial Turkey Breeder Toms,Kandiyohi 14,4200
+2024-07-11,Idaho,Twin Falls,WOAH Non-Poultry,Twin Falls 03,30
+2024-07-16,Colorado,Weld,Commercial Table Egg Layer,Weld 12,1313800
+2024-07-19,Colorado,Weld,Commercial Table Egg Pullets,Weld 13,300800
+2024-07-19,Florida,Miami-dade,Live Bird Market,Miami-Dade 04,390
+2024-07-19,Florida,Miami-dade,Live Bird Market,Miami-Dade 05,80
+2024-07-19,Florida,Miami-dade,Live Bird Market,Miami-Dade 06,320
+2024-07-24,Florida,Hendry,WOAH Non-Poultry,Hendry 01,5
+2024-08-05,Florida,Miami-dade,WOAH Poultry,Miami-Dade 07,5400
+2024-08-20,Florida,Hillsborough,Live Bird Market,Hillsborough 05,880
+2024-09-18,California,Merced,Commercial Turkey Meat Bird,Merced 12,64800
+2024-09-18,Florida,Orange,Live Bird Market,Orange 01,2500
+2024-09-27,Idaho,Lincoln,WOAH Poultry,Lincoln 01,700
+2024-10-03,Idaho,Canyon,WOAH Poultry,Canyon 13,100
+2024-10-07,Florida,Miami-dade,Live Bird Sales  (non-slaughter),Miami-Dade 08,70
+2024-10-15,Utah,Cache,Commercial Table Egg Layer,Cache 04,1852900
+2024-10-15,Washington,Franklin,Commercial Table Egg Layer,Franklin 02,839700
+2024-10-16,California,Tulare,Commercial Broiler Production,Tulare 01,786600
+2024-10-17,Washington,Kitsap,WOAH Non-Poultry,Kitsap 03,60
+2024-10-23,Oregon,Clackamas,Commercial Table Egg Layer,Clackamas 03,150000
+2024-10-24,California,Tulare,Commercial Broiler Production,Tulare 02,6000
+2024-10-25,Oregon,Crook,WOAH Non-Poultry,Crook 01,180
+2024-10-25,Washington,Lewis,WOAH Non-Poultry,Lewis 01,60
+2024-10-29,California,Kings,Commercial Broiler Production,Kings 01,104500
+2024-10-29,California,Kings,Commercial Broiler Production,Kings 02,305500
+2024-10-29,California,Tulare,WOAH Non-Poultry,Tulare 03,10
+2024-10-30,California,Fresno,Commercial Broiler Production,Fresno 09,204600
+2024-10-30,California,Kings,Commercial Broiler Production,Kings 03,117200
+2024-10-30,Pennsylvania,Venango,WOAH Non-Poultry,Venango 01,20
+2024-11-01,Montana,Flathead,WOAH Non-Poultry,Flathead 04,40
+2024-11-01,Oregon,Jackson,WOAH Non-Poultry,Jackson 01,60
+2024-11-01,Washington,Okanogan,WOAH Non-Poultry,Okanogan 02,20
+2024-11-01,Washington,Stevens,WOAH Non-Poultry,Stevens 01,130
+2024-11-02,California,Sacramento,Commercial Turkey Meat Bird,Sacramento 05,48300
+2024-11-02,California,Sonoma,WOAH Non-Poultry,Sonoma 13,30
+2024-11-07,Washington,Snohomish,WOAH Non-Poultry,Snohomish 10,170
+2024-11-12,California,Fresno,Commercial Broiler Production,Fresno 11,237700
+2024-11-12,California,Kern,Commercial Table Egg Layer,Kern 01,2155100
+2024-11-12,Utah,Piute,Commercial Turkey Meat Bird,Piute 01,37500
+2024-11-12,California,Fresno,Commercial Turkey Meat Bird,Fresno 12,34800
+2024-11-12,California,Tulare,WOAH Non-Poultry,Tulare 04,120
+2024-11-12,Montana,Missoula,WOAH Poultry,Missoula 04,280
+2024-11-13,Arizona,Pinal,Commercial Table Egg Layer,Pinal 01,829200
+2024-11-13,Oregon,Malheur,WOAH Non-Poultry,Malheur 01,8
+2024-11-14,California,Kings,Commercial Broiler Production,Kings 05,279300
+2024-11-14,California,Kings,Commercial Broiler Production,Kings 06,53300
+2024-11-14,California,Fresno,Commercial Broiler Production,Fresno 16,259000
+2024-11-14,California,San Joaquin,Commercial Broiler Production,San Joaquin 05,29100
+2024-11-14,California,Fresno,Commercial Turkey Meat Bird,Fresno 13,17700
+2024-11-14,California,Fresno,Commercial Turkey Meat Bird,Fresno 14,17500
+2024-11-14,California,Fresno,Commercial Turkey Meat Bird,Fresno 15,39600
+2024-11-14,California,Merced,Commercial Turkey Meat Bird,Merced 13,53200
+2024-11-14,California,Kings,WOAH Non-Poultry,Kings 07,8
+2024-11-14,Colorado,Weld,WOAH Non-Poultry,Weld 14,80
+2024-11-15,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 06,21500
+2024-11-15,Utah,Piute,Commercial Turkey Meat Bird,Piute 02,35000
+2024-11-15,Hawaii,Honolulu,WOAH Non-Poultry,Honolulu 01,70
+2024-11-18,Hawaii,Honolulu,WOAH Non-Poultry,Honolulu 02,9
+2024-11-18,Minnesota,Martin,WOAH Non-Poultry,Martin 02,30
+2024-11-18,Minnesota,Martin,WOAH Non-Poultry,Martin 01,40
+2024-11-19,California,Fresno,Commercial Broiler Production,Fresno 17,172800
+2024-11-19,California,Merced,Commercial Turkey Meat Bird,Merced 14,38200
+2024-11-19,South Dakota,Lake,WOAH Non-Poultry,Lake 04,20
+2024-11-19,Washington,Whatcom,WOAH Non-Poultry,Whatcom 02,40
+2024-11-19,Illinois,Henry,WOAH Poultry,Henry 01,5600
+2024-11-20,California,Marin,Commercial Duck Meat Bird,Marin 02,6500
+2024-11-20,California,Kern,Commercial Table Egg Layer,Kern 02,1022400
+2024-11-20,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 09,40
+2024-11-21,California,Tulare,Commercial Duck Meat Bird,Tulare 05,96900
+2024-11-21,Utah,Piute,Commercial Turkey Meat Bird,Piute 03,35500
+2024-11-21,Arizona,Maricopa,WOAH Non-Poultry,Maricopa 01,490
+2024-11-21,California,Madera,WOAH Non-Poultry,Madera 01,10
+2024-11-21,Idaho,Lemhi,WOAH Non-Poultry,Lemhi 01,20
+2024-11-21,Oklahoma,Roger Mills,WOAH Non-Poultry,Roger Mills 01,40
+2024-11-21,Utah,Salt Lake,WOAH Non-Poultry,Salt Lake 04,30
+2024-11-22,California,Merced,Commercial Table Egg Pullets,Merced 15,538600
+2024-11-22,North Dakota,Mchenry,WOAH Poultry,McHenry 02,80
+2024-11-25,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 16,30500
+2024-11-26,Alaska,Matanuska Susitna,WOAH Non-Poultry,Matanuska-Susitna 10,70
+2024-11-27,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 13,41100
+2024-11-27,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 17,24700
+2024-11-27,South Dakota,Faulk,Commercial Turkey Meat Bird,Faulk 04,56000
+2024-11-27,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 21,51800
+2024-11-27,North Dakota,Ransom,Commercial Turkey Meat Bird,Ransom 02,59500
+2024-11-27,Oregon,Union,WOAH Non-Poultry,Union 03,30
+2024-11-29,Tennessee,Gibson,Commercial Broiler Breeder,Gibson 01,37700
+2024-11-29,California,Fresno,Commercial Broiler Production,Fresno 19,266400
+2024-11-29,California,Fresno,Commercial Duck Breeder,Fresno 18,23100
+2024-11-29,California,Tulare,Commercial Duck Breeder,Tulare 06,26500
+2024-11-29,California,Merced,Commercial Turkey Meat Bird,Merced 16,25200
+2024-11-29,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 18,223800
+2024-12-02,North Dakota,Bottineau,WOAH Poultry,Bottineau 02,30
+2024-12-03,Oklahoma,Adair,Commercial Broiler Breeder,Adair 01,63700
+2024-12-03,California,Fresno,Commercial Broiler Production,Fresno 10,237100
+2024-12-03,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 11,78200
+2024-12-03,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 12,41400
+2024-12-03,Kansas,Douglas,WOAH Non-Poultry,Douglas 01,100
+2024-12-03,Utah,Utah,WOAH Non-Poultry,Utah 04,30
+2024-12-04,California,Stanislaus,Commercial Table Egg Layer,Stanislaus 08,720800
+2024-12-04,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 10,65200
+2024-12-04,California,Sacramento,Commercial Turkey Meat Bird,Sacramento 06,61200
+2024-12-04,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 07,23100
+2024-12-04,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 09,57700
+2024-12-04,California,Riverside,WOAH Non-Poultry,Riverside 01,70
+2024-12-05,California,San Joaquin,Commercial Duck Meat Bird,San Joaquin 06,13000
+2024-12-05,California,Merced,Commercial Table Egg Layer,Merced 17,1723800
+2024-12-05,California,Merced,Commercial Table Egg Layer,Merced 19,793700
+2024-12-05,California,Merced,Commercial Table Egg Layer,Merced 20,306100
+2024-12-06,Iowa,Sioux,Commercial Table Egg Layer,Sioux 03,4200000
+2024-12-06,Nebraska,Nemaha,Commercial Turkey Breeder Hens,Nemaha 01,12400
+2024-12-06,Colorado,Pitkin,WOAH Non-Poultry,Pitkin 02,50
+2024-12-06,Wyoming,Washakie,WOAH Non-Poultry,Washakie 01,20
+2024-12-06,California,Stanislaus,WOAH Poultry,Stanislaus 10,44100
+2024-12-09,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 05,42800
+2024-12-09,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 14,50600
+2024-12-09,Arkansas,Lafayette,WOAH Non-Poultry,Lafayette 01,40
+2024-12-09,California,Kern,WOAH Poultry,Kern 03,45400
+2024-12-10,California,Tulare,Commercial Broiler Production,Tulare 08,330200
+2024-12-10,California,Stanislaus,Commercial Duck Breeder,Stanislaus 11,82600
+2024-12-10,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 11,32400
+2024-12-10,South Dakota,Moody,Commercial Turkey Meat Bird,Moody 02,46700
+2024-12-10,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 15,52200
+2024-12-10,Colorado,La Plata,WOAH Non-Poultry,La Plata 04,20
+2024-12-10,Idaho,Franklin,WOAH Non-Poultry,Franklin 01,40
+2024-12-10,Idaho,Jefferson,WOAH Non-Poultry,Jefferson 01,60
+2024-12-10,Kansas,Jewell,WOAH Non-Poultry,Jewell 01,40
+2024-12-10,Missouri,Cedar,WOAH Non-Poultry,Cedar 01,20
+2024-12-10,Missouri,Daviess,WOAH Poultry,Daviess 01,19900
+2024-12-11,Iowa,Sioux,Commercial Table Egg Layer,Sioux 04,1575700
+2024-12-11,Iowa,Palo Alto,Commercial Turkey Meat Bird,Palo Alto 01,31100
+2024-12-11,South Dakota,Brule,Commercial Turkey Meat Bird,Brule 05,50900
+2024-12-11,Nebraska,Dodge,WOAH Non-Poultry,Dodge 02,10
+2024-12-11,Oklahoma,Adair,WOAH Poultry,Adair 02,40000
+2024-12-12,South Dakota,Kingsbury,Commercial Turkey Meat Bird,Kingsbury 07,39300
+2024-12-12,Iowa,Sac,Commercial Turkey Meat Bird,Sac 05,45200
+2024-12-12,Arkansas,Craighead,WOAH Non-Poultry,Craighead 01,10
+2024-12-12,Arkansas,Pope,WOAH Non-Poultry,Pope 02,40
+2024-12-13,California,Tulare,Commercial Broiler Production,Tulare 09,514500
+2024-12-13,Wisconsin,Barron,Commercial Turkey Breeder Hens,Barron 11,13200
+2024-12-13,Illinois,Livingston,Commercial Turkey Breeder Hens,Livingston 01,40500
+2024-12-14,California,Monterey,Commercial Duck Breeder,Monterey 02,13700
+2024-12-14,California,Tulare,Commercial Duck Meat Bird,Tulare 07,41100
+2024-12-14,California,Merced,Commercial Duck Meat Bird,Merced 18,119000
+2024-12-14,Louisiana,Bossier,WOAH Non-Poultry,Bossier 01,40
+2024-12-16,California,Merced,Commercial Table Egg Pullets,Merced 22,424700
+2024-12-16,California,Merced,Commercial Turkey Meat Bird,Merced 21,53100
+2024-12-16,Nebraska,Sarpy,WOAH Non-Poultry,Sarpy 01,30
+2024-12-17,Iowa,O'brien,Commercial Table Egg Layer,O'Brien 01,351400
+2024-12-17,Iowa,Sioux,Commercial Table Egg Layer,Sioux 05,428600
+2024-12-17,South Dakota,Bon Homme,Commercial Turkey Meat Bird,Bon Homme 04,48700
+2024-12-17,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 13,74800
+2024-12-17,Iowa,Worth,Commercial Turkey Meat Bird,Worth 01,19500
+2024-12-17,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 12,33100
+2024-12-17,Idaho,Lemhi,WOAH Non-Poultry,Lemhi 02,20
+2024-12-17,Idaho,Lemhi,WOAH Non-Poultry,Lemhi 03,150
+2024-12-17,Iowa,Monona,WOAH Non-Poultry,Monona 01,30
+2024-12-17,Nebraska,Lancaster,WOAH Poultry,Lancaster 01,290
+2024-12-17,South Dakota,Charles Mix,WOAH Poultry,Charles Mix 12,1800
+2024-12-18,Kansas,Doniphan,Commercial Raised for Release Upland Game Bird,Doniphan 02,5700
+2024-12-18,Kansas,Rooks,Commercial Raised for Release Upland Game Bird,Rooks 01,5300
+2024-12-18,Louisiana,Jefferson Davis Pari,WOAH Non-Poultry,Jefferson Davis 01,30
+2024-12-18,Missouri,Howard,WOAH Non-Poultry,Howard 01,60
+2024-12-18,North Dakota,Nelson,WOAH Non-Poultry,Nelson 02,60
+2024-12-19,Alabama,Cullman,Commercial Broiler Production,Cullman 01,116000
+2024-12-19,California,Stanislaus,Commercial Table Egg Layer,Stanislaus 13,295800
+2024-12-19,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 24,12600
+2024-12-19,Minnesota,Fillmore,Commercial Turkey Meat Bird,Fillmore 01,28600
+2024-12-19,Alabama,Pickens,WOAH Non-Poultry,Pickens 01,50
+2024-12-19,Arkansas,Jackson,WOAH Non-Poultry,Jackson 01,230
+2024-12-19,Oregon,Coos,WOAH Non-Poultry,Coos 02,40
+2024-12-19,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 09,90
+2024-12-19,Ohio,Greene,WOAH Poultry,Greene 01,110
+2024-12-19,Wisconsin,Kenosha,WOAH Poultry,Kenosha 01,6
+2024-12-20,Mississippi,Greene,Commercial Broiler Breeder,Greene 01,26000
+2024-12-20,Missouri,Cooper,Commercial Turkey Breeder Hens,Cooper 01,13000
+2024-12-20,Minnesota,Chippewa,Commercial Turkey Meat Bird,Chippewa 01,54800
+2024-12-20,Arkansas,Craighead,WOAH Non-Poultry,Craighead 02,50
+2024-12-20,Kansas,Sedgwick,WOAH Non-Poultry,Sedgwick 02,30
+2024-12-20,Minnesota,Houston,WOAH Non-Poultry,Houston 01,60
+2024-12-23,Illinois,Lawrence,Commercial Turkey Meat Bird,Lawrence 01,41400
+2024-12-23,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 02,75500
+2024-12-23,California,El Dorado,WOAH Non-Poultry,El Dorado 03,30
+2024-12-24,California,Riverside,Commercial Table Egg Layer,Riverside 02,1105500
+2024-12-24,California,San Joaquin,Commercial Table Egg Layer,San Joaquin 07,627800
+2024-12-24,California,Stanislaus,Commercial Table Egg Layer,Stanislaus 14,392100
+2024-12-24,Oklahoma,Adair,Commercial Turkey Meat Bird,Adair 03,45000
+2024-12-24,Oklahoma,Adair,Commercial Turkey Meat Bird,Adair 04,81400
+2024-12-24,Missouri,Cass,WOAH Non-Poultry,Cass 01,60
+2024-12-24,Missouri,Dade,WOAH Non-Poultry,Dade 03,90
+2024-12-24,Vermont,Franklin,WOAH Non-Poultry,Franklin 01,20
+2024-12-26,Kansas,Phillips,WOAH Non-Poultry,Phillips 01,10
+2024-12-27,California,Sacramento,Commercial Broiler Production,Sacramento 07,153800
+2024-12-27,California,Stanislaus,Commercial Broiler Production,Stanislaus 15,101700
+2024-12-27,Ohio,Darke,Commercial Table Egg Layer,Darke 04,931300
+2024-12-27,Missouri,Cooper,Commercial Turkey Breeder Hens,Cooper 02,14900
+2024-12-27,Wisconsin,Burnett,Commercial Turkey Meat Bird,Burnett 01,18600
+2024-12-27,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 03,113200
+2024-12-27,Kansas,Anderson,WOAH Non-Poultry,Anderson 02,40
+2024-12-27,Kansas,Coffey,WOAH Non-Poultry,Coffey 01,50
+2024-12-27,Missouri,Pemiscot,WOAH Non-Poultry,Pemiscot 01,70
+2024-12-27,Wyoming,Sheridan,WOAH Non-Poultry,Sheridan 03,0
+2024-12-30,Nebraska,Johnson,Commercial Broiler Production,Johnson 01,209100
+2024-12-30,Mississippi,Copiah,Commercial Broiler Production,Copiah 02,210000
+2024-12-30,Arkansas,Clay,Commercial Broiler Production,Clay 01,227500
+2024-12-30,Idaho,Twin Falls,WOAH Non-Poultry,Twin Falls 04,30
+2024-12-30,Tennessee,Tipton,WOAH Non-Poultry,Tipton 02,10
+2024-12-31,California,Riverside,Commercial Table Egg Layer,Riverside 03,181300
+2024-12-31,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 04,23400
+2024-12-31,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 05,29400
+2024-12-31,South Carolina,Spartanburg,Commercial Upland Gamebird Producer,Spartanburg 01,920
+2024-12-31,California,Butte,WOAH Non-Poultry,Butte 03,70
+2024-12-31,Michigan,Jackson,WOAH Non-Poultry,Jackson 01,9
+2024-12-31,South Dakota,Miner,WOAH Poultry,Miner 01,1500
+2025-01-02,California,Stanislaus,Commercial Table Egg Layer,Stanislaus 16,75200
+2025-01-03,California,Stanislaus,Commercial Broiler Production,Stanislaus 17,236100
+2025-01-03,California,Butte,Commercial Raised for Release Upland Game Bird,Butte 04,38700
+2025-01-03,Arkansas,Sharp,WOAH Non-Poultry,Sharp 01,20
+2025-01-03,Idaho,Canyon,WOAH Non-Poultry,Canyon 14,20
+2025-01-03,Idaho,Canyon,WOAH Non-Poultry,Canyon 15,20
+2025-01-03,Idaho,Canyon,WOAH Non-Poultry,Canyon 16,70
+2025-01-03,Idaho,Canyon,WOAH Non-Poultry,Canyon 17,20
+2025-01-03,West Virginia,Pocahontas,WOAH Poultry,Pocahontas 01,9
+2025-01-04,Delaware,Kent,Commercial Broiler Production,Kent 04,125000
+2025-01-04,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 06,47000
+2025-01-04,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 07,55200
+2025-01-06,Minnesota,Olmsted,WOAH Non-Poultry,Olmsted 02,120
+2025-01-07,North Carolina,Hyde,Commercial Table Egg Layer,Hyde 01,3314900
+2025-01-07,Indiana,Jay,Commercial Turkey Meat Bird,Jay 01,20300
+2025-01-07,Florida,Palm Beach,WOAH Non-Poultry,Palm Beach 01,4
+2025-01-07,Iowa,Clinton,WOAH Non-Poultry,Clinton 01,40
+2025-01-07,South Dakota,Hanson,WOAH Non-Poultry,Hanson 07,50
+2025-01-08,Ohio,Darke,Commercial Table Egg Layer,Darke 06,245300
+2025-01-08,Missouri,Perry,WOAH Non-Poultry,Perry 01,20
+2025-01-09,Delaware,Kent,Commercial Broiler Production,Kent 05,194800
+2025-01-09,Ohio,Darke,Commercial Turkey Meat Bird,Darke 05,21100
+2025-01-09,Georgia,Clayton,WOAH Non-Poultry,Clayton 01,10
+2025-01-09,Idaho,Canyon,WOAH Non-Poultry,Canyon 18,50
+2025-01-09,Michigan,Oakland,WOAH Non-Poultry,Oakland 02,100
+2025-01-09,Texas,Brazoria,WOAH Non-Poultry,Brazoria 01,90
+2025-01-09,Texas,Burnet,WOAH Non-Poultry,Burnet 01,10
+2025-01-09,Oregon,Union,WOAH Poultry,Union 04,380
+2025-01-10,South Dakota,Gregory,WOAH Non-Poultry,Gregory 03,90
+2025-01-13,Kansas,Phillips,WOAH Non-Poultry,Phillips 02,60
+2025-01-13,Puerto Rico,Culebra,WOAH Poultry,Culebra 01,380
+2025-01-14,Maryland,Caroline,Commercial Broiler Production,Caroline 02,228300
+2025-01-14,Missouri,Newton,Commercial Table Egg Layer,Newton 01,1585100
+2025-01-14,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 01,4500
+2025-01-14,Ohio,Darke,Commercial Turkey Meat Bird,Darke 07,9900
+2025-01-14,Florida,Hillsborough,Live Bird Market,Hillsborough 06,280
+2025-01-14,Florida,Orange,Live Bird Market,Orange 02,1300
+2025-01-15,Ohio,Darke,Commercial Turkey Meat Bird,Darke 08,15800
+2025-01-15,Ohio,Darke,Commercial Turkey Meat Bird,Darke 09,5300
+2025-01-15,Ohio,Darke,Commercial Turkey Meat Bird,Darke 10,5300
+2025-01-15,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 02,10400
+2025-01-15,Connecticut,New London,WOAH Non-Poultry,New London 02,20
+2025-01-15,Idaho,Owyhee,WOAH Non-Poultry,Owyhee 02,30
+2025-01-16,Maryland,Queen Anne's,Commercial Broiler Production,Queen Anne's 02,146900
+2025-01-16,Indiana,Jay,Commercial Table Egg Layer,Jay 02,353300
+2025-01-16,Ohio,Mercer,Commercial Table Egg Layer,Mercer 03,1432000
+2025-01-16,California,Riverside,Commercial Table Egg Pullets,Riverside 04,208200
+2025-01-16,Minnesota,Dakota,Commercial Turkey Meat Bird,Dakota 02,79900
+2025-01-16,Michigan,Wayne,WOAH Non-Poultry,Wayne 01,120
+2025-01-16,Tennessee,Greene,WOAH Non-Poultry,Greene 01,30
+2025-01-17,Georgia,Elbert,Commercial Broiler Breeder,Elbert 01,45500
+2025-01-17,New York,Suffolk,Commercial Duck Meat Bird,Suffolk 05,101000
+2025-01-17,Ohio,Darke,Commercial Table Egg Layer,Darke 12,103200
+2025-01-17,Ohio,Darke,Commercial Table Egg Pullets,Darke 11,200000
+2025-01-17,Indiana,Jay,Commercial Turkey Meat Bird,Jay 03,18800
+2025-01-21,Georgia,Elbert,Commercial Broiler Production,Elbert 02,130400
+2025-01-21,Maryland,Caroline,Commercial Broiler Production,Caroline 03,108400
+2025-01-21,Virginia,Accomack,Commercial Broiler Production,Accomack 01,441000
+2025-01-21,Missouri,Newton,Commercial Table Egg Layer,Newton 02,1175800
+2025-01-21,Oregon,Umatilla,WOAH Non-Poultry,Umatilla 03,50
+2025-01-22,Maryland,Dorchester,Commercial Broiler Production,Dorchester 01,144000
+2025-01-22,Arkansas,Cleveland,Commercial Broiler Production,Cleveland 01,106900
+2025-01-22,Missouri,Newton,Commercial Turkey Meat Bird,Newton 03,21300
+2025-01-22,Missouri,Newton,Commercial Turkey Meat Bird,Newton 04,23000
+2025-01-22,Missouri,Jasper,Commercial Turkey Meat Bird,Jasper 04,49400
+2025-01-22,Missouri,Lawrence,Commercial Turkey Meat Bird,Lawrence 03,52400
+2025-01-22,Illinois,Cook,WOAH Poultry,Cook 01,500
+2025-01-23,Ohio,Mercer,Commercial Table Egg Layer,Mercer 06,85000
+2025-01-23,Ohio,Mercer,Commercial Table Egg Layer,Mercer 04,1468900
+2025-01-23,Ohio,Darke,Commercial Table Egg Pullets,Darke 13,349200
+2025-01-23,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 05,11200
+2025-01-23,California,Yolo,WOAH Non-Poultry,Yolo 01,6
+2025-01-23,New York,Putnam,WOAH Non-Poultry,Putnam 03,60
+2025-01-24,Arkansas,Cleveland,Commercial Broiler Breeder,Cleveland 02,19500
+2025-01-24,Washington,Franklin,Commercial Table Egg Layer,Franklin 03,307800
+2025-01-24,Missouri,Newton,Commercial Table Egg Layer,Newton 05,1149400
+2025-01-24,Ohio,Darke,Commercial Table Egg Layer,Darke 15,1818000
+2025-01-24,Minnesota,Wadena,Commercial Turkey Meat Bird,Wadena 02,296300
+2025-01-24,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 07,9500
+2025-01-24,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 08,19600
+2025-01-24,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 09,18500
+2025-01-24,Ohio,Darke,Commercial Turkey Meat Bird,Darke 16,22300
+2025-01-24,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 10,5100
+2025-01-24,Missouri,Mcdonald,Primary Broiler Breeder Pedigree Farm,McDonald 01,650
+2025-01-24,Connecticut,New Haven,WOAH Non-Poultry,New Haven 02,30
+2025-01-24,Florida,Orange,WOAH Non-Poultry,Orange 03,1
+2025-01-24,Massachusetts,Plymouth,WOAH Non-Poultry,Plymouth 01,30
+2025-01-24,Rhode Island,Washington,WOAH Non-Poultry,Washington 01,50
+2025-01-24,Vermont,Windsor,WOAH Non-Poultry,Windsor 01,20
+2025-01-24,Indiana,Allen,WOAH Poultry,Allen 05,26100
+2025-01-27,Ohio,Mercer,Commercial Duck Meat Bird,Mercer 11,12600
+2025-01-27,Arizona,Pinal,Commercial Table Egg Layer,Pinal 02,316600
+2025-01-27,North Carolina,Sampson,Commercial Turkey Breeder Replacement Hens,Sampson 01,1900
+2025-01-27,Indiana,Adams,Commercial Turkey Meat Bird,Adams 01,19900
+2025-01-27,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 14,12600
+2025-01-27,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 12,5100
+2025-01-27,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 13,9300
+2025-01-27,Nebraska,Kearney,WOAH Non-Poultry,Kearney 01,90
+2025-01-27,New York,Ulster,WOAH Non-Poultry,Ulster 02,60
+2025-01-28,Missouri,Mcdonald,Commercial Broiler Breeder,McDonald 02,18300
+2025-01-28,Delaware,Kent,Commercial Broiler Production,Kent 06,145800
+2025-01-28,Indiana,Jackson,Commercial Table Egg Layer,Jackson 01,2633900
+2025-01-28,North Carolina,Sampson,Commercial Turkey Breeder Hens,Sampson 02,24100
+2025-01-28,Missouri,Newton,Commercial Turkey Meat Bird,Newton 06,14300
+2025-01-28,Indiana,Shelby,WOAH Non-Poultry,Shelby 01,60
+2025-01-28,Pennsylvania,Lehigh,WOAH Poultry,Lehigh 07,48000
+2025-01-29,California,Madera,Commercial Duck Meat Bird,Madera 02,18600
+2025-01-29,California,Merced,Commercial Duck Meat Bird,Merced 23,87800
+2025-01-29,Ohio,Darke,Commercial Table Egg Layer,Darke 18,1356300
+2025-01-29,Ohio,Darke,Commercial Turkey Meat Bird,Darke 17,9700
+2025-01-29,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 16,9000
+2025-01-29,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 15,20100
+2025-01-29,Missouri,Newton,Commercial Turkey Meat Bird,Newton 07,19000
+2025-01-29,California,San Mateo,WOAH Non-Poultry,San Mateo 01,4
+2025-01-30,Ohio,Darke,Commercial Table Egg Layer,Darke 19,150700
+2025-01-30,Ohio,Mercer,Commercial Table Egg Layer,Mercer 18,437100
+2025-01-30,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 20,4600
+2025-01-30,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 19,8700
+2025-01-30,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 17,21700
+2025-01-30,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 21,11200
+2025-01-30,Missouri,Mcdonald,Commercial Turkey Meat Bird,McDonald 03,11700
+2025-01-30,Ohio,Van Wert,Commercial Turkey Meat Bird,Van Wert 01,21400
+2025-01-30,Florida,Broward,WOAH Non-Poultry,Broward 07,70
+2025-01-30,Idaho,Jerome,WOAH Non-Poultry,Jerome 05,10
+2025-01-30,Nebraska,Nance,WOAH Non-Poultry,Nance 01,70
+2025-01-30,Pennsylvania,Monroe,WOAH Non-Poultry,Monroe 02,30
+2025-01-31,Missouri,Mcdonald,Commercial Broiler Production,McDonald 04,131400
+2025-01-31,Ohio,Mercer,Commercial Table Egg Layer,Mercer 23,748800
+2025-01-31,Ohio,Darke,Commercial Turkey Meat Bird,Darke 20,11700
+2025-01-31,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 22,22000
+2025-01-31,Missouri,Barry,Commercial Turkey Meat Bird,Barry 01,34000
+2025-01-31,Maryland,Montgomery,WOAH Non-Poultry,Montgomery 01,10
+2025-01-31,Virginia,Virginia Beach City,WOAH Non-Poultry,Virginia Beach 02,210
+2025-02-02,Iowa,O'brien,Commercial Table Egg Layer,O'Brien 02,241600
+2025-02-03,California,San Joaquin,Commercial Turkey Meat Bird,San Joaquin 08,22200
+2025-02-03,Oregon,Klamath,WOAH Non-Poultry,Klamath 03,10
+2025-02-04,Maryland,Worcester,Commercial Broiler Production,Worcester 01,168300
+2025-02-04,Pennsylvania,Dauphin,Commercial Table Egg Layer,Dauphin 02,1975300
+2025-02-04,Ohio,Mercer,Commercial Table Egg Layer,Mercer 24,96700
+2025-02-04,Ohio,Mercer,Commercial Table Egg Pullets,Mercer 28,88300
+2025-02-04,Missouri,Lawrence,Commercial Turkey Breeder Replacement Hens,Lawrence 04,14300
+2025-02-04,Ohio,Darke,Commercial Turkey Meat Bird,Darke 21,5400
+2025-02-04,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 25,3500
+2025-02-04,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 26,12200
+2025-02-04,Missouri,Newton,Commercial Turkey Meat Bird,Newton 08,13600
+2025-02-04,Missouri,Jasper,Commercial Turkey Meat Bird,Jasper 05,49500
+2025-02-04,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 27,11600
+2025-02-04,New York,Bronx,Live Bird Market,Bronx 01,100
+2025-02-04,New York,Queens,Live Bird Market,Queens 04,420
+2025-02-04,Kansas,Harvey,WOAH Non-Poultry,Harvey 01,50
+2025-02-04,Michigan,Alpena,WOAH Non-Poultry,Alpena 01,8
+2025-02-04,Pennsylvania,Adams,WOAH Non-Poultry,Adams 03,30
+2025-02-05,Pennsylvania,Cumberland,Commercial Broiler Production,Cumberland 01,26400
+2025-02-05,Ohio,Mercer,Commercial Table Egg Layer,Mercer 30,174600
+2025-02-05,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 29,8900
+2025-02-05,Ohio,Auglaize,Commercial Turkey Meat Bird,Auglaize 01,11000
+2025-02-05,California,Stanislaus,Commercial Turkey Meat Bird,Stanislaus 18,30200
+2025-02-05,New York,Kings,Live Bird Market,Kings 06,0
+2025-02-05,New York,Queens,Live Bird Market,Queens 05,520
+2025-02-05,Arizona,Pinal,WOAH Non-Poultry,Pinal 03,30
+2025-02-05,Colorado,Larimer,WOAH Non-Poultry,Larimer 05,10
+2025-02-06,Missouri,Newton,Commercial Broiler Production,Newton 09,44400
+2025-02-06,Pennsylvania,Lancaster,Commercial Duck Meat Bird,Lancaster 34,12100
+2025-02-06,Pennsylvania,Lebanon,Commercial Table Egg Layer,Lebanon 01,84800
+2025-02-06,Ohio,Mercer,Commercial Table Egg Layer,Mercer 33,232600
+2025-02-06,Ohio,Darke,Commercial Table Egg Layer,Darke 22,522200
+2025-02-06,Missouri,Lawrence,Commercial Turkey Meat Bird,Lawrence 05,9500
+2025-02-06,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 32,19900
+2025-02-06,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 31,10100
+2025-02-06,New York,Bronx,Live Bird Market,Bronx 03,0
+2025-02-06,New York,Queens,Live Bird Market,Queens 06,200
+2025-02-06,Connecticut,New London,WOAH Non-Poultry,New London 03,20
+2025-02-06,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 33,14900
+2025-02-07,Pennsylvania,Lebanon,Commercial Broiler Production,Lebanon 02,53500
+2025-02-07,Ohio,Mercer,Commercial Table Egg Layer,Mercer 34,96300
+2025-02-07,Ohio,Mercer,Commercial Table Egg Layer,Mercer 36,388900
+2025-02-07,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 35,4100
+2025-02-07,Louisiana,Calcasieu,WOAH Non-Poultry,Calcasieu 01,10
+2025-02-07,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 35,610
+2025-02-10,Missouri,Lawrence,Commercial Turkey Breeder Hens,Lawrence 06,14100
+2025-02-10,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 37,20100
+2025-02-10,Washington,Mason,WOAH Non-Poultry,Mason 01,7
+2025-02-11,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 36,80000
+2025-02-11,Pennsylvania,Cumberland,Commercial Duck Meat Bird,Cumberland 02,20000
+2025-02-11,Indiana,Jay,Commercial Table Egg Layer,Jay 04,912000
+2025-02-11,Ohio,Mercer,Commercial Table Egg Pullets,Mercer 38,20000
+2025-02-11,New York,Madison,WOAH Non-Poultry,Madison 01,20
+2025-02-11,South Dakota,Yankton,WOAH Non-Poultry,Bon Homme 05,50
+2025-02-12,California,Merced,Commercial Broiler Production,Merced 24,280600
+2025-02-12,Ohio,Mercer,Commercial Table Egg Layer,Mercer 39,131000
+2025-02-12,Missouri,Lawrence,Commercial Turkey Breeder Hens,Lawrence 07,13000
+2025-02-12,Colorado,Weld,WOAH Non-Poultry,Weld 16,20
+2025-02-12,Minnesota,Crow Wing,WOAH Non-Poultry,Crow Wing 02,160
+2025-02-12,Wyoming,Platte,WOAH Non-Poultry,Platte 01,0
+2025-02-12,Colorado,Weld,WOAH Poultry,Weld 15,150
+2025-02-12,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 37,600
+2025-02-13,Ohio,Mercer,Commercial Table Egg Layer,Mercer 40,125800
+2025-02-13,Ohio,Auglaize,Commercial Table Egg Layer,Auglaize 02,210600
+2025-02-13,Delaware,Sussex,WOAH Non-Poultry,Sussex 01,30
+2025-02-13,Michigan,Monroe,WOAH Non-Poultry,Monroe 01,30
+2025-02-13,California,Riverside,WOAH Poultry,Riverside 05,11400
+2025-02-14,Indiana,Jay,Commercial Table Egg Layer,Jay 06,1454600
+2025-02-14,Indiana,Jay,Commercial Table Egg Layer,Jay 05,1224800
+2025-02-14,Ohio,Darke,Commercial Turkey Meat Bird,Darke 23,20100
+2025-02-14,Iowa,Buena Vista,Commercial Turkey Meat Bird,Buena Vista 10,26700
+2025-02-14,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 41,16700
+2025-02-14,Indiana,Washington,Commercial Turkey Meat Bird,Washington 01,14100
+2025-02-14,Indiana,Randolph,WOAH Non-Poultry,Randolph 01,70
+2025-02-14,Nebraska,Saunders,WOAH Non-Poultry,Saunders 01,50
+2025-02-18,Ohio,Darke,Commercial Table Egg Layer,Darke 24,164900
+2025-02-18,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 42,10600
+2025-02-18,Nevada,Churchill,WOAH Non-Poultry,Churchill 01,20
+2025-02-18,Ohio,Stark,WOAH Non-Poultry,Stark 01,30
+2025-02-19,Arizona,Graham,WOAH Non-Poultry,Graham 01,280
+2025-02-20,Iowa,Sac,Commercial Turkey Meat Bird,Sac 06,29700
+2025-02-20,Maine,Cumberland,WOAH Non-Poultry,Cumberland 03,80
+2025-02-20,Pennsylvania,Butler,WOAH Non-Poultry,Butler 01,610
+2025-02-20,Pennsylvania,Luzerne,WOAH Non-Poultry,Luzerne 01,90
+2025-02-21,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 05,4200
+2025-02-21,Ohio,Mercer,Commercial Table Egg Layer,Mercer 43,84800
+2025-02-21,Ohio,Darke,Commercial Table Egg Layer,Darke 25,3090400
+2025-02-21,Indiana,Washington,Commercial Turkey Meat Bird,Washington 02,19400
+2025-02-21,Florida,Broward,WOAH Non-Poultry,Broward 08,10
+2025-02-21,New York,Delaware,WOAH Non-Poultry,Delaware 01,240
+2025-02-21,Ohio,Mercer,WOAH Poultry,Mercer 44,55900
+2025-02-22,New Jersey,Union,Live Bird Market,Union 02,830
+2025-02-24,Pennsylvania,Philadelphia,Live Bird Market,Philadelphia 01,1100
+2025-02-25,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 06,1800
+2025-02-25,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 01,3800
+2025-02-25,Ohio,Mercer,Commercial Table Egg Layer,Mercer 45,90000
+2025-02-25,Indiana,Jay,Commercial Turkey Meat Bird,Jay 07,18600
+2025-02-25,Indiana,Jay,Commercial Turkey Meat Bird,Jay 08,16500
+2025-02-25,Indiana,Jasper,WOAH Non-Poultry,Jasper 01,90
+2025-02-25,Indiana,Union,WOAH Non-Poultry,Union 01,40
+2025-02-25,Michigan,Monroe,WOAH Non-Poultry,Monroe 02,10
+2025-02-26,Maine,Cumberland,WOAH Non-Poultry,Cumberland 04,30
+2025-02-26,Massachusetts,Dukes,WOAH Non-Poultry,Dukes 01,50
+2025-02-26,New York,Westchester,WOAH Non-Poultry,Westchester 01,100
+2025-02-27,Florida,Collier,WOAH Non-Poultry,Collier 01,30
+2025-02-27,Florida,Miami-dade,WOAH Poultry,Miami-Dade 09,120
+2025-02-28,New Mexico,Bernalillo,WOAH Non-Poultry,Bernalillo 02,50
+2025-02-28,New York,Suffolk,WOAH Non-Poultry,Suffolk 06,3
+2025-02-28,North Carolina,Dare,WOAH Non-Poultry,Dare 01,20
+2025-02-28,Ohio,Portage,WOAH Non-Poultry,Portage 02,40
+2025-02-28,Wyoming,Hot Springs,WOAH Non-Poultry,Hot Springs 01,10
+2025-03-03,New York,Queens,Live Bird Market,Queens 07,0
+2025-03-03,New York,Queens,Live Bird Market,Queens 08,150
+2025-03-04,Indiana,Jay,Commercial Table Egg Layer,Jay 09,187200
+2025-03-04,Illinois,Will,WOAH Non-Poultry,Will 01,50
+2025-03-04,Oregon,Multnomah,WOAH Non-Poultry,Multnomah 01,40
+2025-03-06,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 47,22100
+2025-03-06,Ohio,Mercer,Commercial Turkey Meat Bird,Mercer 46,9500
+2025-03-06,New York,Kings,Live Bird Market,Kings 07,70
+2025-03-06,Michigan,Monroe,WOAH Non-Poultry,Monroe 03,40
+2025-03-07,Indiana,Adams,Commercial Duck Breeder,Adams 02,3200
+2025-03-07,New York,Bronx,Live Bird Market,Bronx 04,1000
+2025-03-07,New York,Richmond,Live Bird Market,Richmond 01,450
+2025-03-07,Kansas,Russell,WOAH Non-Poultry,Russell 01,20
+2025-03-07,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 38,6500
+2025-03-10,New York,Kings,Live Bird Market,Kings 08,0
+2025-03-10,New York,Queens,Live Bird Market,Queens 09,1100
+2025-03-10,Colorado,Weld,WOAH Non-Poultry,Weld 17,20
+2025-03-10,Indiana,Montgomery,WOAH Non-Poultry,Montgomery 01,20
+2025-03-11,Iowa,Dallas,WOAH Non-Poultry,Dallas 02,100
+2025-03-11,Nebraska,Dawson,WOAH Non-Poultry,Dawson 01,20
+2025-03-11,New York,Rensselaer,WOAH Non-Poultry,Rensselaer 01,50
+2025-03-12,Mississippi,Noxubee,Commercial Broiler Breeder,Noxubee 01,47700
+2025-03-12,New Jersey,Hudson,Live Bird Market,Hudson 01,370
+2025-03-12,New Jersey,Hudson,Live Bird Market,Hudson 02,760
+2025-03-12,New Jersey,Mercer,Live Bird Market,Mercer 01,370
+2025-03-12,Pennsylvania,Philadelphia,Live Bird Market,Philadelphia 02,420
+2025-03-12,Oklahoma,Grady,WOAH Non-Poultry,Grady 02,30
+2025-03-13,Illinois,Lawrence,Commercial Turkey Meat Bird,Lawrence 02,15400
+2025-03-13,Pennsylvania,Lehigh,Live Bird Market,Lehigh 08,350
+2025-03-13,Maryland,Anne Arundel,WOAH Non-Poultry,Anne Arundel 02,7
+2025-03-13,New Jersey,Salem,WOAH Non-Poultry,Salem 01,5
+2025-03-17,Iowa,Buena Vista,Commercial Table Egg Pullets,Buena Vista 11,400000
+2025-03-17,Oklahoma,Woodward,WOAH Non-Poultry,Woodward 01,110
+2025-03-18,Indiana,Adams,Commercial Duck Breeder,Adams 03,3400
+2025-03-18,Indiana,Jay,Commercial Table Egg Pullets,Jay 11,1340200
+2025-03-18,Kansas,Butler,WOAH Non-Poultry,Butler 01,70
+2025-03-19,Illinois,Bond,WOAH Non-Poultry,Bond 01,8
+2025-03-19,Montana,Gallatin,WOAH Non-Poultry,Gallatin 02,30
+2025-03-20,Illinois,Crawford,Commercial Turkey Meat Bird,Crawford 01,18300
+2025-03-20,New York,Onondaga,Live Bird Market,Onondaga 02,470
+2025-03-20,Kansas,Reno,WOAH Non-Poultry,Reno 01,50
+2025-03-20,New Mexico,Valencia,WOAH Non-Poultry,Valencia 01,80
+2025-03-20,New Jersey,Atlantic,WOAH Poultry,Atlantic 01,100
+2025-03-21,Pennsylvania,Franklin,Commercial Turkey Meat Bird,Franklin 01,13400
+2025-03-21,Missouri,Cass,WOAH Non-Poultry,Cass 02,10
+2025-03-21,New York,Dutchess,WOAH Non-Poultry,Dutchess 03,40
+2025-03-24,Michigan,Ingham,WOAH Non-Poultry,Ingham 02,20
+2025-03-25,Florida,Miami-dade,WOAH Non-Poultry,Miami-Dade 10,4
+2025-03-26,New York,Queens,Live Bird Market,Queens 10,1100
+2025-03-27,New York,Queens,Live Bird Market,Queens 11,270
+2025-03-27,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 39,160
+2025-03-28,Indiana,Kosciusko,Commercial Table Egg Pullets,Kosciusko 01,21600
+2025-03-28,Maryland,Montgomery,WOAH Non-Poultry,Montgomery 02,10
+2025-04-01,New York,Delaware,WOAH Non-Poultry,Delaware 02,60
+2025-04-02,New York,Queens,Live Bird Market,Queens 12,40
+2025-04-04,Colorado,Larimer,WOAH Non-Poultry,Larimer 06,20
+2025-04-07,New York,Queens,Live Bird Market,Queens 13,300
+2025-04-07,New Mexico,Curry,WOAH Poultry,Curry 01,200
+2025-04-07,Wisconsin,Sheboygan,WOAH Poultry,Sheboygan 02,38900
+2025-04-08,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 16,33400
+2025-04-08,New York,Queens,Live Bird Market,Queens 14,0
+2025-04-09,New Mexico,Roosevelt,WOAH Non-Poultry,Roosevelt 04,9
+2025-04-11,New York,Queens,Live Bird Market,Queens 15,240
+2025-04-11,Iowa,Hardin,WOAH Non-Poultry,Hardin 02,410
+2025-04-11,New York,Jefferson,WOAH Non-Poultry,Jefferson 01,200
+2025-04-14,Ohio,Darke,Commercial Table Egg Layer,Darke 26,293300
+2025-04-14,New York,Queens,Live Bird Market,Queens 16,390
+2025-04-18,New York,Queens,Live Bird Market,Queens 17,930
+2025-04-23,Minnesota,Stearns,WOAH Non-Poultry,Stearns 25,4
+2025-04-24,New York,Queens,Live Bird Market,Queens 18,0
+2025-04-24,North Dakota,Stutsman,WOAH Poultry,Stutsman 03,50
+2025-04-30,South Dakota,Aurora,Commercial Table Egg Layer,Aurora 01,633900
+2025-05-02,Indiana,Porter,WOAH Non-Poultry,Porter 01,400
+2025-05-02,Illinois,Douglas,WOAH Poultry,Douglas 01,4400
+2025-05-05,North Dakota,Kidder,WOAH Poultry,Kidder 02,310
+2025-05-08,Florida,Miami-dade,Live Bird Market,Miami-Dade 11,280
+2025-05-09,Maryland,Anne Arundel,WOAH Non-Poultry,Anne Arundel 03,7
+2025-05-12,New Jersey,Essex,Live Bird Market,Essex 01,1400
+2025-05-13,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 06,30900
+2025-05-19,Arizona,Maricopa,Commercial Table Egg Layer,Maricopa 02,2258100
+2025-05-19,Pennsylvania,Northampton,WOAH Non-Poultry,Northampton 02,30
+2025-05-27,Arizona,Maricopa,Commercial Table Egg Layer,Maricopa 03,1552000
+2025-05-27,New Jersey,Essex,Live Bird Market,Essex 02,120
+2025-05-30,Arizona,Maricopa,Commercial Table Egg Layer,Maricopa 04,1354200
+2025-06-05,Arizona,Maricopa,Commercial Table Egg Pullets,Maricopa 05,342100
+2025-06-10,Arizona,Maricopa,WOAH Non-Poultry,Maricopa 06,40
+2025-06-11,Idaho,Lincoln,WOAH Non-Poultry,Lincoln 02,10
+2025-07-02,Pennsylvania,Lancaster,Commercial Raised for Release Upland Game Bird,Lancaster 41,29300
+2025-08-15,California,Los Angeles,Live Bird Sales  (non-slaughter),Los Angeles 01,1400
+2025-08-27,New York,St. Lawrence,WOAH Non-Poultry,St. Lawrence 01,30
+2025-08-28,South Dakota,Faulk,Commercial Turkey Meat Bird,Faulk 05,55400
+2025-09-02,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 17,52600
+2025-09-03,Georgia,Henry,WOAH Non-Poultry,Henry 02,50
+2025-09-04,South Dakota,Mcpherson,Commercial Turkey Breeder Hens,McPherson 12,26900
+2025-09-04,North Dakota,Dickey,Commercial Turkey Meat Bird,Dickey 06,60300
+2025-09-09,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 18,42300
+2025-09-09,North Dakota,Dickey,WOAH Non-Poultry,Dickey 07,100
+2025-09-10,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 05,41100
+2025-09-10,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 19,74100
+2025-09-11,South Dakota,Jerauld,Commercial Turkey Meat Bird,Jerauld 03,44500
+2025-09-11,Maryland,Anne Arundel,WOAH Non-Poultry,Anne Arundel 04,10
+2025-09-11,South Dakota,Spink,WOAH Poultry,Spink 13,750
+2025-09-11,Montana,Liberty,WOAH Poultry,Liberty 01,5800
+2025-09-13,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 13,88100
+2025-09-16,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 20,53000
+2025-09-16,Minnesota,Redwood,Commercial Turkey Meat Bird,Redwood 06,25400
+2025-09-19,Michigan,Allegan,WOAH Non-Poultry,Allegan 01,50
+2025-09-22,Minnesota,Blue Earth,Commercial Turkey Meat Bird,Blue Earth 05,11400
+2025-09-22,Minnesota,Redwood,Commercial Turkey Meat Bird,Redwood 07,28200
+2025-09-23,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 26,14100
+2025-09-24,South Dakota,Hamlin,Commercial Turkey Meat Bird,Hamlin 06,52200
+2025-09-25,Wisconsin,Jefferson,Commercial Table Egg Layer,Jefferson 03,3078700
+2025-09-25,Minnesota,Blue Earth,Commercial Turkey Meat Bird,Blue Earth 06,12000
+2025-09-26,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 14,45700
+2025-09-26,Minnesota,Le Sueur,Commercial Turkey Meat Bird,Le Sueur 05,33200
+2025-09-29,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 22,34800
+2025-09-30,Minnesota,Becker,Commercial Breeder Operation,Becker 08,20000
+2025-09-30,Minnesota,Otter Tail,Commercial Breeder Operation,Otter Tail 13,15100
+2025-09-30,Montana,Broadwater,WOAH Non-Poultry,Broadwater 01,8
+2025-09-30,North Carolina,Guilford,WOAH Non-Poultry,Guilford 02,6
+2025-10-01,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 23,8700
+2025-10-01,Virginia,Goochland,WOAH Non-Poultry,Goochland 01,7
+2025-10-02,Wisconsin,Jefferson,Commercial Table Egg Pullets,Jefferson 04,493300
+2025-10-02,Iowa,Calhoun,Commercial Turkey Meat Bird,Calhoun 01,42800
+2025-10-06,Oregon,Wallowa,WOAH Non-Poultry,Wallowa 01,20
+2025-10-06,Idaho,Latah,WOAH Poultry,Latah 02,160
+2025-10-07,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 16,32500
+2025-10-07,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 08,31300
+2025-10-07,Arkansas,Mississippi,WOAH Non-Poultry,Mississippi 01,60
+2025-10-07,Montana,Beaverhead,WOAH Non-Poultry,Beaverhead 01,40
+2025-10-07,Montana,Park,WOAH Non-Poultry,Park 02,30
+2025-10-08,Minnesota,Becker,Commercial Turkey Meat Bird,Becker 09,31000
+2025-10-08,Minnesota,Becker,Commercial Turkey Meat Bird,Becker 10,68200
+2025-10-08,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 24,13000
+2025-10-08,Utah,Sanpete,Commercial Turkey Meat Bird,Sanpete 25,30900
+2025-10-08,Montana,Cascade,WOAH Non-Poultry,Cascade 04,70
+2025-10-09,Washington,Grant,Commercial Table Egg Layer,Grant 01,1965700
+2025-10-09,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 18,37500
+2025-10-09,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 17,40400
+2025-10-09,Minnesota,Todd,WOAH Non-Poultry,Todd 12,80
+2025-10-09,North Carolina,Union,WOAH Non-Poultry,Union 03,50
+2025-10-09,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 10,20
+2025-10-09,Oregon,Wallowa,WOAH Non-Poultry,Wallowa 02,10
+2025-10-09,Oregon,Wallowa,WOAH Non-Poultry,Wallowa 03,20
+2025-10-10,Idaho,Gem,WOAH Non-Poultry,Gem 02,200
+2025-10-10,Idaho,Madison,WOAH Non-Poultry,Madison 02,230
+2025-10-10,Wisconsin,Racine,WOAH Non-Poultry,Racine 03,20
+2025-10-14,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 02,2600
+2025-10-14,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 07,3500
+2025-10-14,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 19,30400
+2025-10-14,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 19,92000
+2025-10-14,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 27,61000
+2025-10-14,Oregon,Malheur,WOAH Non-Poultry,Malheur 02,70
+2025-10-14,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 42,5900
+2025-10-15,North Carolina,Rutherford,WOAH Non-Poultry,Rutherford 01,10
+2025-10-16,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 03,5800
+2025-10-16,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 04,4000
+2025-10-16,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 08,6800
+2025-10-16,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 14,29700
+2025-10-16,Ohio,Auglaize,WOAH Non-Poultry,Auglaize 03,20
+2025-10-20,Minnesota,Swift,Commercial Breeder Operation,Swift 10,34000
+2025-10-20,Idaho,Canyon,WOAH Non-Poultry,Canyon 19,90
+2025-10-20,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 43,1200
+2025-10-20,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 44,2800
+2025-10-20,Idaho,Payette,WOAH Poultry,Payette 01,11600
+2025-10-21,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 14,35100
+2025-10-21,Minnesota,Washington,WOAH Non-Poultry,Washington 01,140
+2025-10-21,Montana,Cascade,WOAH Non-Poultry,Cascade 05,30
+2025-10-21,Montana,Yellowstone,WOAH Non-Poultry,Yellowstone 01,8
+2025-10-21,Wyoming,Weston,WOAH Non-Poultry,Weston 01,50
+2025-10-21,Indiana,Lagrange,WOAH Poultry,LaGrange 05,19600
+2025-10-22,Minnesota,Otter Tail,Commercial Turkey Meat Bird,Otter Tail 15,36700
+2025-10-22,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 20,130700
+2025-10-22,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 45,1100
+2025-10-23,Michigan,Ottawa,WOAH Non-Poultry,Ottawa 09,50
+2025-10-23,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 46,1000
+2025-10-24,Georgia,Gordon,Commercial Broiler Production,Gordon 01,139000
+2025-10-24,Montana,Valley,WOAH Non-Poultry,Valley 01,30
+2025-10-24,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 47,45900
+2025-10-27,California,Sonoma,Commercial Duck Breeder,Sonoma 14,57300
+2025-10-28,California,Sonoma,Commercial Table Egg Layer,Sonoma 15,231000
+2025-10-28,South Dakota,Spink,Commercial Turkey Meat Bird,Spink 15,56300
+2025-10-29,Illinois,Vermilion,WOAH Non-Poultry,Vermilion 01,60
+2025-10-29,Minnesota,Clay,WOAH Non-Poultry,Clay 03,20
+2025-10-29,Indiana,Lagrange,WOAH Poultry,Lagrange 06,19800
+2025-10-29,Indiana,Lagrange,WOAH Poultry,LaGrange 07,24000
+2025-10-31,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 10,61900
+2025-11-03,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 09,6900
+2025-11-03,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 06,24700
+2025-11-03,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 15,63800
+2025-11-04,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 10,3100
+2025-11-04,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 11,73600
+2025-11-05,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 10,8200
+2025-11-05,Illinois,Madison,WOAH Non-Poultry,Madison 01,80
+2025-11-05,Indiana,Lagrange,WOAH Poultry,LaGrange 08,18300
+2025-11-05,California,Sonoma,WOAH Poultry,Sonoma 16,63400
+2025-11-05,Indiana,Lagrange,WOAH Poultry,LaGrange 09,19900
+2025-11-06,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 11,20800
+2025-11-06,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 11,4800
+2025-11-06,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 12,112700
+2025-11-06,Indiana,Johnson,WOAH Non-Poultry,Johnson 02,10
+2025-11-06,Washington,Snohomish,WOAH Poultry,Snohomish 11,9
+2025-11-07,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 13,8400
+2025-11-07,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 12,8300
+2025-11-07,Oregon,Linn,WOAH Non-Poultry,Linn 05,20
+2025-11-07,Virginia,Bedford,WOAH Non-Poultry,Bedford 01,60
+2025-11-07,Indiana,Lagrange,WOAH Poultry,LaGrange 14,18300
+2025-11-10,Michigan,Allegan,Commercial Turkey Meat Bird,Allegan 02,35600
+2025-11-10,California,El Dorado,WOAH Non-Poultry,El Dorado 05,10
+2025-11-10,Delaware,Kent,WOAH Non-Poultry,Kent 07,30
+2025-11-10,Oregon,Deschutes,WOAH Non-Poultry,Deschutes 11,10
+2025-11-12,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 19,2900
+2025-11-12,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 16,3700
+2025-11-12,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 20,1400
+2025-11-12,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 18,2900
+2025-11-12,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 24,5300
+2025-11-12,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 15,5300
+2025-11-12,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 26,13200
+2025-11-12,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 25,7400
+2025-11-12,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 15,28700
+2025-11-12,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 14,57400
+2025-11-12,Michigan,Ottawa,Commercial Turkey Meat Bird,Ottawa 13,35900
+2025-11-12,Michigan,Monroe,WOAH Non-Poultry,Monroe 04,20
+2025-11-12,Michigan,St. Clair,WOAH Non-Poultry,St Clair 01,80
+2025-11-12,Minnesota,Mcleod,WOAH Non-Poultry,McLeod 01,30
+2025-11-12,Texas,Harris,WOAH Non-Poultry,Harris 01,20
+2025-11-12,Indiana,Lagrange,WOAH Poultry,LaGrange 21,25600
+2025-11-12,Indiana,Lagrange,WOAH Poultry,LaGrange 22,19900
+2025-11-13,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 17,6900
+2025-11-13,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 12,7100
+2025-11-13,New Hampshire,Rockingham,WOAH Non-Poultry,Rockingham 02,40
+2025-11-13,Indiana,Lagrange,WOAH Poultry,LaGrange 28,18500
+2025-11-13,Indiana,Lagrange,WOAH Poultry,LaGrange 27,18100
+2025-11-13,Indiana,Lagrange,WOAH Poultry,LaGrange 23,25500
+2025-11-17,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 29,14700
+2025-11-17,Oklahoma,Grady,WOAH Non-Poultry,Grady 03,430
+2025-11-17,Oklahoma,Mcclain,WOAH Non-Poultry,McClain 01,180
+2025-11-17,Oregon,Washington,WOAH Non-Poultry,Washington 01,20
+2025-11-17,Washington,Whatcom,WOAH Non-Poultry,Whatcom 03,20
+2025-11-17,Indiana,Lagrange,WOAH Poultry,LaGrange 33,25600
+2025-11-17,Indiana,Lagrange,WOAH Poultry,LaGrange 32,19500
+2025-11-17,Indiana,Lagrange,WOAH Poultry,LaGrange 31,19600
+2025-11-17,Indiana,Lagrange,WOAH Poultry,LaGrange 30,10500
+2025-11-17,Indiana,Elkhart,WOAH Poultry,Elkhart 13,48800
+2025-11-18,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 14,5000
+2025-11-18,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 35,5500
+2025-11-18,North Carolina,Wayne,Commercial Turkey Breeder Hens,Wayne 07,9600
+2025-11-18,Ohio,Clermont,WOAH Non-Poultry,Clermont 01,10
+2025-11-18,Washington,Grays Harbor,WOAH Non-Poultry,Grays Harbor 01,50
+2025-11-18,Indiana,Lagrange,WOAH Poultry,LaGrange 36,8700
+2025-11-18,Indiana,Lagrange,WOAH Poultry,LaGrange 34,28300
+2025-11-19,South Dakota,Edmunds,Commercial Turkey Meat Bird,Edmunds 14,35400
+2025-11-21,Indiana,Lagrange,Commercial Broiler Production,LaGrange 39,23000
+2025-11-21,Indiana,Lagrange,Commercial Broiler Production,LaGrange 40,10800
+2025-11-21,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 37,3800
+2025-11-21,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 42,3700
+2025-11-21,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 15,6800
+2025-11-21,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 38,2900
+2025-11-21,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 41,6300
+2025-11-21,North Carolina,Wayne,Commercial Turkey Breeder Hens,Wayne 08,9800
+2025-11-21,Michigan,Ontonagon,WOAH Non-Poultry,Ontonagon 01,50
+2025-11-21,Montana,Fergus,WOAH Non-Poultry,Fergus 03,30
+2025-11-21,Nebraska,Keith,WOAH Non-Poultry,Keith 01,90
+2025-11-21,Washington,Jefferson,WOAH Non-Poultry,Jefferson 03,50
+2025-11-21,Washington,Snohomish,WOAH Non-Poultry,Snohomish 12,20
+2025-11-21,Indiana,Lagrange,WOAH Poultry,LaGrange 43,25700
+2025-11-21,Indiana,Lagrange,WOAH Poultry,LaGrange 46,28800
+2025-11-21,Indiana,Lagrange,WOAH Poultry,LaGrange 44,22400
+2025-11-21,Indiana,Lagrange,WOAH Poultry,LaGrange 45,20400
+2025-11-24,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 15,24000
+2025-11-24,Arkansas,Prairie,WOAH Non-Poultry,Prairie 01,40
+2025-11-24,North Dakota,Mercer,WOAH Non-Poultry,Mercer 01,30
+2025-11-24,Washington,San Juan,WOAH Non-Poultry,San Juan 01,30
+2025-11-24,Indiana,Lagrange,WOAH Poultry,LaGrange 47,22000
+2025-11-24,Indiana,Lagrange,WOAH Poultry,LaGrange 48,19000
+2025-11-26,North Carolina,Wayne,Commercial Turkey Breeder Hens,Wayne 09,9200
+2025-11-26,North Carolina,Wayne,Commercial Turkey Breeder Hens,Wayne 10,8600
+2025-11-28,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 50,7600
+2025-11-28,Colorado,Morgan,WOAH Non-Poultry,Morgan 03,80
+2025-11-28,Pennsylvania,Wyoming,WOAH Non-Poultry,Wyoming 01,100
+2025-11-28,Indiana,Lagrange,WOAH Poultry,LaGrange 51,23700
+2025-11-28,Indiana,Lagrange,WOAH Poultry,LaGrange 52,20000
+2025-11-28,Indiana,Lagrange,WOAH Poultry,LaGrange 49,22600
+2025-12-01,Maine,Penobscot,WOAH Non-Poultry,Penobscot 01,90
+2025-12-03,Iowa,Hamilton,Commercial Turkey Meat Bird,Hamilton 04,17600
+2025-12-04,North Carolina,Wayne,Commercial Turkey Breeder Replacement Hens,Wayne 11,18900
+2025-12-04,North Dakota,Barnes,WOAH Non-Poultry,Barnes 02,40
+2025-12-04,Texas,Hays,WOAH Non-Poultry,Hays 01,50
+2025-12-04,Wisconsin,Marquette,WOAH Non-Poultry,Marquette 01,40
+2025-12-04,Illinois,St. Clair,WOAH Poultry,St. Clair 02,400
+2025-12-05,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 55,2900
+2025-12-05,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 16,5400
+2025-12-05,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 57,12300
+2025-12-05,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 17,11900
+2025-12-05,Indiana,Noble,Commercial Duck Meat Bird,Noble 01,6500
+2025-12-05,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 56,3300
+2025-12-05,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 61,23100
+2025-12-05,South Dakota,Kingsbury,Commercial Turkey Meat Bird,Kingsbury 08,38700
+2025-12-05,Florida,Broward,WOAH Non-Poultry,Broward 09,260
+2025-12-05,Nevada,Clark,WOAH Non-Poultry,Clark 01,50
+2025-12-05,Texas,Galveston,WOAH Non-Poultry,Galveston 01,20
+2025-12-05,Washington,Clark,WOAH Non-Poultry,Clark 01,30
+2025-12-05,Vermont,Orleans,WOAH Poultry,Orleans 02,290
+2025-12-05,Indiana,Lagrange,WOAH Poultry,LaGrange 54,25300
+2025-12-05,Indiana,Lagrange,WOAH Poultry,LaGrange 62,19800
+2025-12-05,Indiana,Lagrange,WOAH Poultry,LaGrange 60,20200
+2025-12-05,Indiana,Lagrange,WOAH Poultry,LaGrange 53,37700
+2025-12-08,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 58,4500
+2025-12-08,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 18,5200
+2025-12-08,Indiana,Noble,Commercial Duck Meat Bird,Noble 02,5700
+2025-12-08,South Carolina,York,WOAH Non-Poultry,York 01,40
+2025-12-08,Washington,Jefferson,WOAH Non-Poultry,Jefferson 04,20
+2025-12-08,West Virginia,Jackson,WOAH Non-Poultry,Jackson 01,9
+2025-12-08,Wyoming,Carbon,WOAH Non-Poultry,Carbon 01,0
+2025-12-08,North Dakota,Stutsman,WOAH Poultry,Stutsman 04,350
+2025-12-08,Indiana,Lagrange,WOAH Poultry,LaGrange 59,19400
+2025-12-09,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 19,6200
+2025-12-09,Minnesota,Waseca,Commercial Turkey Meat Bird,Waseca 05,21100
+2025-12-09,North Dakota,Richland,Commercial Turkey Meat Bird,Richland 03,19500
+2025-12-09,Washington,Island,WOAH Non-Poultry,Island 01,20
+2025-12-12,North Dakota,Sioux,WOAH Non-Poultry,Sioux 01,70
+2025-12-12,Oregon,Coos,WOAH Non-Poultry,Coos 03,20
+2025-12-12,South Dakota,Marshall,WOAH Non-Poultry,Marshall 01,40
+2025-12-12,Washington,Lewis,WOAH Poultry,Lewis 02,30
+2025-12-12,Kentucky,Jessamine,WOAH Poultry,Jessamine 01,2200
+2025-12-15,Texas,Shelby,Commercial Broiler Production,Shelby 01,260000
+2025-12-15,Indiana,Lagrange,Commercial Duck Meat Bird,Noble 03,14300
+2025-12-15,New York,Queens,Live Bird Market,Queens 19,350
+2025-12-15,Minnesota,Nicollet,WOAH Non-Poultry,Nicollet 01,90
+2025-12-15,Texas,Kaufman,WOAH Non-Poultry,Kaufman 01,110
+2025-12-15,Kansas,Smith,WOAH Poultry,Smith 01,250
+2025-12-16,Washington,Pierce,WOAH Non-Poultry,Pierce 08,20
+2025-12-17,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 64,7100
+2025-12-17,Oregon,Malheur,WOAH Non-Poultry,Malheur 03,20
+2025-12-18,South Dakota,Edmunds,Commercial Turkey Breeder Replacement Hens,Edmunds 16,29400
+2025-12-18,California,Placer,WOAH Non-Poultry,Placer 03,610
+2025-12-18,Illinois,Jefferson,WOAH Non-Poultry,Jefferson 01,50
+2025-12-18,Indiana,Ohio,WOAH Non-Poultry,Ohio 01,20
+2025-12-18,Nebraska,Howard,WOAH Non-Poultry,Howard 01,90
+2025-12-18,Indiana,Lagrange,WOAH Poultry,LaGrange 63,25200
+2025-12-19,Arkansas,White,WOAH Non-Poultry,White 01,50
+2025-12-23,Arkansas,Cleveland,Commercial Broiler Breeder Pullets,Cleveland 03,45800
+2025-12-23,New York,Kings,Live Bird Market,Kings 09,320
+2025-12-23,Arkansas,Cross,WOAH Non-Poultry,Cross 01,2
+2025-12-23,Florida,Volusia,WOAH Non-Poultry,Volusia 01,40
+2025-12-23,Illinois,Knox,WOAH Non-Poultry,Knox 01,60
+2025-12-23,Kansas,Jackson,WOAH Non-Poultry,Jackson 01,50
+2025-12-23,Kansas,Jewell,WOAH Non-Poultry,Jewell 02,80
+2025-12-23,Kansas,Sedgwick,WOAH Non-Poultry,Sedgwick 03,7
+2025-12-23,Kentucky,Lawrence,WOAH Non-Poultry,Lawrence 01,60
+2025-12-23,Tennessee,Obion,WOAH Poultry,Obion 02,110
+2025-12-23,Florida,Volusia,WOAH Poultry,Volusia 02,50
+2025-12-23,Indiana,Lagrange,WOAH Poultry,LaGrange 65,2800
+2025-12-23,Indiana,Lagrange,WOAH Poultry,LaGrange 66,18300
+2025-12-29,Arkansas,Drew,Commercial Broiler Breeder,Drew 01,19400
+2025-12-29,Maryland,Queen Anne's,Commercial Broiler Production,Queen Anne's 03,96200
+2025-12-29,Pennsylvania,Lancaster,Commercial Duck Meat Bird,Lancaster 48,32800
+2025-12-29,Kansas,Jewell,Commercial Raised for Release Upland Game Bird,Jewell 03,13100
+2025-12-29,New York,Kings,Live Bird Market,Kings 10,4
+2025-12-29,Kansas,Wabaunsee,WOAH Non-Poultry,Wabaunsee 01,40
+2025-12-29,Nebraska,Washington,WOAH Non-Poultry,Washington 02,20
+2025-12-31,Nebraska,Butler,Commercial Table Egg Layer,Butler 03,144600
+2025-12-31,Iowa,Dallas,WOAH Non-Poultry,Dallas 03,20
+2025-12-31,Ohio,Morrow,WOAH Non-Poultry,Morrow 01,100
+2025-12-31,Virginia,Isle Of Wight,WOAH Non-Poultry,Isle of Wight 01,70
+2026-01-02,Kansas,Nemaha,Commercial Raised for Release Upland Game Bird,Nemaha 01,4600
+2026-01-02,California,Butte,Commercial Raised for Release Upland Game Bird,Butte 05,34600
+2026-01-02,Kansas,Anderson,Commercial Raised for Release Upland Game Bird,Anderson 03,15700
+2026-01-02,North Carolina,Sampson,Commercial Turkey Meat Bird,Sampson 03,14000
+2026-01-02,New York,Queens,Live Bird Market,Queens 20,160
+2026-01-02,Arkansas,Faulkner,WOAH Non-Poultry,Faulkner 01,10
+2026-01-02,Massachusetts,Dukes,WOAH Non-Poultry,Dukes 02,340
+2026-01-02,Nebraska,Scotts Bluff,WOAH Non-Poultry,Scotts Bluff 03,130
+2026-01-02,Oregon,Umatilla,WOAH Non-Poultry,Umatilla 04,50
+2026-01-02,Arkansas,Prairie,WOAH Poultry,Prairie 02,620
+2026-01-05,Illinois,Jersey,WOAH Non-Poultry,Jersey 01,10
+2026-01-05,Missouri,Butler,WOAH Non-Poultry,Butler 01,10
+2026-01-05,North Carolina,Franklin,WOAH Non-Poultry,Franklin 01,10
+2026-01-05,North Dakota,Burleigh,WOAH Non-Poultry,Burleigh 01,20
+2026-01-05,Missouri,Texas,WOAH Poultry,Texas 01,8300
+2026-01-06,Kansas,Pottawatomie,Commercial Table Egg Pullets,Pottawatomie 02,380000
+2026-01-06,Kansas,Greenwood,WOAH Non-Poultry,Greenwood 01,70
+2026-01-06,Wyoming,Park,WOAH Non-Poultry,Park 04,30
+2026-01-06,Indiana,Lagrange,WOAH Poultry,LaGrange 67,19300
+2026-01-07,North Carolina,Sampson,Commercial Turkey Breeder Hens,Sampson 04,20200
+2026-01-08,Pennsylvania,Lehigh,Live Bird Market,Lehigh 09,600
+2026-01-08,California,Stanislaus,WOAH Non-Poultry,Stanislaus 19,70
+2026-01-08,Colorado,Larimer,WOAH Non-Poultry,Larimer 07,20
+2026-01-08,Oklahoma,Wagoner,WOAH Non-Poultry,Wagoner 02,50
+2026-01-08,Texas,Carson,WOAH Non-Poultry,Carson 02,10
+2026-01-09,New York,Bronx,Live Bird Market,Bronx 05,370
+2026-01-09,Pennsylvania,Philadelphia,Live Bird Market,Philadelphia 03,2100
+2026-01-09,Kentucky,Clinton,WOAH Non-Poultry,Clinton 01,120
+2026-01-12,Minnesota,Meeker,Commercial Turkey Breeder Hens,Meeker 21,8700
+2026-01-12,Oregon,Umatilla,WOAH Non-Poultry,Umatilla 05,20
+2026-01-12,Washington,Grant,WOAH Non-Poultry,Grant 02,10
+2026-01-12,Kansas,Pratt,WOAH Poultry,Pratt 01,820
+2026-01-13,Georgia,Walker,Commercial Broiler Breeder,Walker 01,71300
+2026-01-13,Delaware,Kent,Commercial Broiler Production,Kent 08,147900
+2026-01-13,Pennsylvania,Bucks,WOAH Non-Poultry,Bucks 02,40
+2026-01-14,Colorado,Larimer,WOAH Non-Poultry,Larimer 08,20
+2026-01-14,West Virginia,Greenbrier,WOAH Non-Poultry,Greenbrier 01,40
+2026-01-14,Colorado,Logan,WOAH Poultry,Logan 01,60
+2026-01-15,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 28,46700
+2026-01-15,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 22,80800
+2026-01-16,Minnesota,Meeker,Commercial Turkey Meat Bird,Meeker 23,250600
+2026-01-16,Illinois,Edgar,WOAH Non-Poultry,Edgar 01,70
+2026-01-16,Washington,Yakima,WOAH Non-Poultry,Yakima 05,30
+2026-01-21,West Virginia,Monongalia,WOAH Non-Poultry,Monongalia 01,20
+2026-01-22,Arkansas,Arkansas,WOAH Non-Poultry,Arkansas 02,10
+2026-01-22,New York,Westchester,WOAH Non-Poultry,Westchester 02,30
+2026-01-22,New Jersey,Burlington,WOAH Poultry,Burlington 01,3900
+2026-01-22,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 49,1500
+2026-01-23,Georgia,Walker,Commercial Broiler Breeder,Walker 02,16100
+2026-01-23,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 68,3000
+2026-01-23,Montana,Carbon,WOAH Poultry,Carbon 01,230
+2026-01-23,Iowa,Kossuth,WOAH Poultry,Kossuth 04,7100
+2026-01-26,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 69,5200
+2026-01-27,Nebraska,Douglas,WOAH Non-Poultry,Douglas 01,250
+2026-01-28,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 50,1509700
+2026-01-29,Iowa,Kossuth,WOAH Poultry,Kossuth 05,25000
+2026-01-30,Maryland,Caroline,Commercial Broiler Production,Caroline 04,37300
+2026-01-30,Colorado,Weld,Commercial Table Egg Layer,Weld 18,1332700
+2026-01-30,California,Sutter,WOAH Non-Poultry,Sutter 01,90
+2026-01-30,Michigan,Ottawa,WOAH Non-Poultry,Ottawa 16,50
+2026-01-30,Montana,Gallatin,WOAH Non-Poultry,Gallatin 03,20
+2026-01-30,Kansas,Grant,WOAH Poultry,Grant 02,60
+2026-02-02,Georgia,Hart,Commercial Broiler Breeder,Hart 01,39600
+2026-02-02,Pennsylvania,Philadelphia,Live Bird Market,Philadelphia 04,60
+2026-02-02,Pennsylvania,Philadelphia,Live Bird Market,Philadelphia 05,440
+2026-02-02,Nebraska,Red Willow,WOAH Non-Poultry,Red Willow 01,10
+2026-02-02,New York,Warren,WOAH Non-Poultry,Warren 01,80
+2026-02-02,Washington,Yakima,WOAH Non-Poultry,Yakima 06,30
+2026-02-03,Kansas,Haskell,Commercial Raised for Release Upland Game Bird,Haskell 01,5200
+2026-02-03,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 52,722100
+2026-02-03,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 14,71800
+2026-02-03,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 51,58100
+2026-02-04,Mississippi,Amite,Commercial Broiler Production,Amite 01,82500
+2026-02-04,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 53,13600
+2026-02-05,Colorado,Boulder,WOAH Non-Poultry,Boulder 02,20
+2026-02-05,Oklahoma,Comanche,WOAH Non-Poultry,Comanche 01,50
+2026-02-06,New York,Kings,Live Bird Market,Kings 11,1100
+2026-02-06,Maine,York,WOAH Non-Poultry,York 04,30
+2026-02-09,California,Sonoma,Commercial Broiler Production,Sonoma 17,86600
+2026-02-10,Pennsylvania,Lancaster,Commercial Turkey Meat Bird,Lancaster 54,36000
+2026-02-10,Florida,Palm Beach,WOAH Non-Poultry,Palm Beach 02,20
+2026-02-10,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 55,25100
+2026-02-11,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 56,104800
+2026-02-11,Colorado,Weld,WOAH Non-Poultry,Weld 19,40
+2026-02-12,Colorado,Weld,WOAH Non-Poultry,Weld 20,20
+2026-02-13,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 20,10700
+2026-02-17,Maryland,Wicomico,Commercial Broiler Production,Wicomico 01,77600
+2026-02-17,Pennsylvania,Dauphin,Commercial Table Egg Layer,Dauphin 03,69400
+2026-02-17,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 57,2641200
+2026-02-17,Pennsylvania,Lancaster,Commercial Table Egg Pullets,Lancaster 58,393300
+2026-02-17,Indiana,Sullivan,Commercial Turkey Meat Bird,Sullivan 01,45700
+2026-02-18,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 59,178900
+2026-02-18,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 60,1451700
+2026-02-18,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 15,55600
+2026-02-18,Pennsylvania,Lancaster,Commercial Turkey Meat Bird,Lancaster 61,15000
+2026-02-18,Pennsylvania,Lancaster,Commercial Turkey Meat Bird,Lancaster 62,14000
+2026-02-19,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 21,3000
+2026-02-19,Indiana,Boone,Commercial Turkey Breeder Hens,Boone 01,18700
+2026-02-19,New York,Orange,WOAH Non-Poultry,Orange 01,40
+2026-02-19,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 63,4900
+2026-02-19,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 65,39300
+2026-02-19,Pennsylvania,Lancaster,WOAH Poultry,Lancaster 64,41000
+2026-02-20,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 67,157300
+2026-02-20,Pennsylvania,Lancaster,Commercial Duck Meat Bird,Lancaster 66,4500
+2026-02-23,South Carolina,Lee,Commercial Turkey Meat Bird,Lee 01,36400
+2026-02-24,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 68,164000
+2026-02-24,Kansas,Pottawatomie,Commercial Table Egg Breeder,Pottawatomie 03,24000
+2026-02-24,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 21,50400
+2026-02-24,Illinois,Perry,WOAH Poultry,Perry 01,100
+2026-02-25,Indiana,Daviess,Commercial Turkey Meat Bird,Daviess 03,30000
+2026-02-25,New Jersey,Ocean,WOAH Non-Poultry,Ocean 02,40
+2026-02-25,Oklahoma,Kingfisher,WOAH Non-Poultry,Kingfisher 01,20
+2026-02-26,Maryland,Caroline,Commercial Broiler Production,Caroline 05,59900
+2026-02-26,New York,Queens,Live Bird Market,Queens 22,1300
+2026-02-26,Iowa,Van Buren,WOAH Non-Poultry,Van Buren 01,50
+2026-02-27,Delaware,Kent,Commercial Broiler Production,Kent 09,32800
+2026-02-27,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 72,3800
+2026-02-27,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 70,6300
+2026-02-27,Wisconsin,Jefferson,Commercial Table Egg Layer,Jefferson 05,1220000
+2026-02-27,North Carolina,Hyde,Commercial Table Egg Layer,Hyde 02,3263100
+2026-02-27,Iowa,Keokuk,WOAH Non-Poultry,Keokuk 01,150
+2026-02-27,Kansas,Sedgwick,WOAH Non-Poultry,Sedgwick 04,30
+2026-02-27,Massachusetts,Dukes,WOAH Non-Poultry,Dukes 03,30
+2026-02-27,Indiana,Lagrange,WOAH Poultry,LaGrange 71,19900
+2026-02-27,Indiana,Lagrange,WOAH Poultry,LaGrange 73,23700
+2026-03-02,Maryland,Caroline,Commercial Broiler Production,Caroline 06,95600
+2026-03-02,New York,Kings,Live Bird Market,Kings 12,560
+2026-03-02,Delaware,Sussex,WOAH Non-Poultry,Sussex 02,4
+2026-03-02,New Jersey,Monmouth,WOAH Non-Poultry,Monmouth 02,9
+2026-03-02,Colorado,Weld,WOAH Poultry,Weld 22,70
+2026-03-03,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 74,10500
+2026-03-03,Illinois,Crawford,Commercial Turkey Meat Bird,Crawford 02,20400
+2026-03-03,Florida,Orange,Live Bird Market,Orange 04,230
+2026-03-03,Indiana,Hendricks,WOAH Non-Poultry,Hendricks 01,60
+2026-03-03,Indiana,Crawford,WOAH Poultry,Crawford 01,49700
+2026-03-04,Iowa,Washington,WOAH Non-Poultry,Washington 01,50
+2026-03-04,Wisconsin,Dane,WOAH Non-Poultry,Dane 01,50
+2026-03-05,Illinois,Lawrence,Commercial Turkey Meat Bird,Lawrence 03,52600
+2026-03-05,Iowa,Buena Vista,WOAH Non-Poultry,Buena Vista 12,40
+2026-03-05,Indiana,Elkhart,WOAH Poultry,Elkhart 22,18700
+2026-03-06,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 69,175000
+2026-03-06,Illinois,Lawrence,Commercial Turkey Meat Bird,Lawrence 04,7900
+2026-03-06,New York,Kings,Live Bird Market,Kings 13,0
+2026-03-09,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 23,11500
+2026-03-09,New York,Queens,Live Bird Market,Queens 24,40
+2026-03-09,Kansas,Sedgwick,WOAH Non-Poultry,Sedgwick 05,80
+2026-03-09,Tennessee,Hawkins,WOAH Non-Poultry,Hawkins 01,100
+2026-03-09,Indiana,Lagrange,WOAH Poultry,LaGrange 75,3000
+2026-03-09,Indiana,Elkhart,WOAH Poultry,Elkhart 24,16300
+2026-03-10,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 25,12900
+2026-03-10,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 76,7400
+2026-03-10,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 26,7900
+2026-03-10,Wisconsin,Walworth,Commercial Table Egg Layer,Walworth 01,1493600
+2026-03-10,Wisconsin,Jefferson,Commercial Table Egg Pullets,Jefferson 06,1621800
+2026-03-10,Indiana,Jay,Commercial Turkey Meat Bird,Jay 12,20600
+2026-03-10,Indiana,Lagrange,WOAH Poultry,LaGrange 77,29100
+2026-03-11,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 79,8000
+2026-03-11,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 27,14700
+2026-03-11,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 78,7700
+2026-03-11,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 28,7000
+2026-03-11,New York,Queens,Live Bird Market,Queens 25,0
+2026-03-11,Nebraska,Valley,WOAH Non-Poultry,Valley 01,20
+2026-03-12,Pennsylvania,Lancaster,Commercial Broiler Production,Lancaster 70,34900
+2026-03-12,Michigan,Kent,Commercial Turkey Meat Bird,Kent 01,25700
+2026-03-12,New York,Kings,Live Bird Market,Kings 14,300
+2026-03-12,New York,Kings,Live Bird Market,Kings 15,400
+2026-03-12,New York,Kings,Live Bird Market,Kings 16,490
+2026-03-13,Maryland,Cecil,Commercial Table Egg Pullets,Cecil 05,354100
+2026-03-13,Michigan,Kent,Commercial Turkey Meat Bird,Kent 02,51700
+2026-03-16,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 29,7600
+2026-03-17,Indiana,Jay,Commercial Duck Breeder,Jay 13,3100
+2026-03-17,Indiana,Adams,Commercial Duck Breeder,Adams 04,2800
+2026-03-17,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 31,6900
+2026-03-17,Pennsylvania,Lancaster,Commercial Table Egg Layer,Lancaster 71,870000
+2026-03-17,Ohio,Portage,WOAH Non-Poultry,Portage 03,20
+2026-03-17,Indiana,Elkhart,WOAH Poultry,Elkhart 30,19600
+2026-03-19,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 32,14500
+2026-03-19,Washington,Skagit,WOAH Non-Poultry,Skagit 01,270
+2026-03-19,Indiana,Lagrange,WOAH Poultry,LaGrange 80,19300
+2026-03-20,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 33,13200
+2026-03-20,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 81,16000
+2026-03-20,Utah,Box Elder,WOAH Non-Poultry,Box Elder 01,10
+2026-03-20,West Virginia,Kanawha,WOAH Non-Poultry,Kanawha 02,220
+2026-03-20,Indiana,Elkhart,WOAH Poultry,Elkhart 34,25700
+2026-03-23,Indiana,Adams,Commercial Duck Breeder,Adams 05,3000
+2026-03-23,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 82,8600
+2026-03-23,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 35,7800
+2026-03-24,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 36,4800
+2026-03-24,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 83,9800
+2026-03-24,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 84,6300
+2026-03-25,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 37,4600
+2026-03-26,New Jersey,Hunterdon,WOAH Poultry,Hunterdon 01,150
+2026-03-27,Pennsylvania,Lancaster,Commercial Duck Meat Bird,Lancaster 72,18000
+2026-03-30,New York,Kings,Live Bird Market,Kings 17,400
+2026-03-31,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 85,5300
+2026-03-31,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 39,5900
+2026-03-31,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 38,8500
+2026-03-31,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 17,25700
+2026-03-31,New York,Bronx,Live Bird Market,Bronx 06,450
+2026-03-31,South Dakota,Turner,WOAH Non-Poultry,Turner 02,30
+2026-04-01,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 16,46400
+2026-04-01,Pennsylvania,Bucks,WOAH Poultry,Bucks 03,660
+2026-04-03,Indiana,Elkhart,Commercial Duck Breeder,Elkhart 40,4800
+2026-04-03,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 86,15300
+2026-04-03,Indiana,Elkhart,Commercial Table Egg Pullets,Elkhart 41,91200
+2026-04-08,South Dakota,Hutchinson,Commercial Turkey Meat Bird,Hutchinson 07,65800
+2026-04-08,North Dakota,Wells,WOAH Non-Poultry,Wells 01,30
+2026-04-08,Indiana,Lagrange,WOAH Poultry,LaGrange 87,19500
+2026-04-10,Arkansas,Clay,Commercial Broiler Production,Clay 02,191200
+2026-04-13,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 18,13800
+2026-04-14,South Dakota,Charles Mix,Commercial Turkey Meat Bird,Charles Mix 16,46300
+2026-04-17,Minnesota,Big Stone,Commercial Turkey Meat Bird,Big Stone 03,63000
+2026-04-17,Georgia,Pierce,WOAH Non-Poultry,Pierce 01,70
+2026-04-21,South Dakota,Edmunds,Commercial Turkey Breeder Hens,Edmunds 19,31600
+2026-04-21,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 07,25500
+2026-04-23,North Dakota,Dickey,WOAH Non-Poultry,Dickey 08,30
+2026-04-27,South Dakota,Meade,WOAH Non-Poultry,Meade 01,60
+2026-05-01,North Dakota,Dickey,WOAH Poultry,Dickey 09,110
+2026-05-06,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 88,5200
+2026-05-08,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 89,4600
+2026-05-08,Florida,Lee,WOAH Non-Poultry,Lee 01,10
+2026-05-11,Indiana,Lagrange,WOAH Poultry,LaGrange 90,19700
+2026-05-12,Minnesota,Becker,Commercial Breeder Operation,Becker 11,18700
+2026-05-12,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 42,29800
+2026-05-15,Minnesota,Becker,Commercial Breeder Operation,Becker 13,23000
+2026-05-15,Minnesota,Becker,Commercial Turkey Breeder Replacement Hens,Becker 12,19900
+2026-05-18,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 43,7300
+2026-05-18,Minnesota,Polk,WOAH Non-Poultry,Polk 02,5
+2026-05-18,Indiana,Lagrange,WOAH Poultry,LaGrange 91,2400
+2026-05-19,Indiana,Lagrange,Commercial Duck Breeder,LaGrange 92,4400
+2026-05-20,Minnesota,Becker,Commercial Breeder Operation,Becker 14,4100
+2026-05-20,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 93,7700
+2026-05-20,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 44,13600
+2026-05-22,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 45,11600
+2026-05-22,Pennsylvania,Susquehanna,WOAH Non-Poultry,Susquehanna 01,60
+2026-05-28,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 46,7500
+2026-05-28,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 95,5300
+2026-05-28,Indiana,Elkhart,WOAH Poultry,Elkhart 47,28300
+2026-05-28,Indiana,Elkhart,WOAH Poultry,Elkhart 48,28500
+2026-05-29,Indiana,Lagrange,Commercial Duck Meat Bird,LaGrange 96,6000
+2026-06-03,Indiana,Elkhart,Commercial Duck Meat Bird,Elkhart 49,3100
+2026-06-08,New Jersey,Passaic,Live Bird Market,Passaic 01,670
+2026-06-08,Indiana,Elkhart,WOAH Poultry,Elkhart 50,19200
+2026-06-10,Idaho,Canyon,WOAH Non-Poultry,Canyon 20,20
+2026-06-12,Rhode Island,Providence,Live Bird Market,Providence 01,450
+2026-06-18,Indiana,Lagrange,WOAH Non-Poultry,LaGrange 97,20
+2026-06-23,Idaho,Canyon,WOAH Poultry,Canyon 21,3000
+2026-06-26,Pennsylvania,Delaware,Live Bird Market,Delaware 01,80
+2026-07-06,Utah,Cache,Commercial Table Egg Layer,Cache 05,1216000
+2026-07-13,Utah,Cache,Commercial Table Egg Pullets,Cache 06,275100
+2026-08-12,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 22,74900
+2026-08-20,Idaho,Ada,WOAH Non-Poultry,Ada 12,10
+2026-08-20,Idaho,Canyon,WOAH Non-Poultry,Canyon 22,50
+2026-08-20,South Dakota,Brule,WOAH Poultry,Brule 06,2800
+2026-08-21,South Dakota,Edmunds,Commercial Breeder Operation,Edmunds 20,29700
+2026-08-27,South Dakota,Hamlin,Commercial Turkey Meat Bird,Hamlin 07,44400
+2026-08-28,Idaho,Ada,WOAH Non-Poultry,Ada 13,30
+2026-09-01,Minnesota,Wright,Commercial Turkey Meat Bird,Wright 02,29700
+2026-09-03,Idaho,Canyon,WOAH Non-Poultry,Canyon 23,100
+2026-09-03,Idaho,Gem,WOAH Non-Poultry,Gem 03,30
+2026-09-04,South Dakota,Edmunds,Commercial Breeder Operation,Edmunds 21,30200
+2026-09-04,North Dakota,Lamoure,Commercial Turkey Meat Bird,LaMoure 08,41600
+2026-09-09,South Dakota,Mcpherson,Commercial Turkey Meat Bird,McPherson 17,61300
+2026-09-09,South Dakota,Turner,Commercial Turkey Meat Bird,Turner 03,43800
+2026-09-10,Minnesota,Otter Tail,Commercial Breeder Operation,Otter Tail 16,18000
+2026-09-10,Minnesota,Becker,Commercial Turkey Meat Bird,Becker 15,44400
+2026-09-15,Minnesota,Big Stone,Commercial Turkey Meat Bird,Big Stone 04,55300
+2026-09-16,Minnesota,Kandiyohi,Commercial Turkey Meat Bird,Kandiyohi 20,61100
+2026-09-16,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 12,79100
+2026-09-18,Montana,Ravalli,WOAH Poultry,Ravalli 01,120
+2026-09-21,Minnesota,Otter Tail,WOAH Non-Poultry,Otter Tail 17,140
+2026-09-22,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 29,20200
+2026-09-22,Minnesota,Kandiyohi,WOAH Non-Poultry,Kandiyohi 21,1600
+2026-09-22,Minnesota,Benton,WOAH Poultry,Benton 03,140
+2026-09-23,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 31,31200
+2026-09-23,Iowa,Boone,WOAH Non-Poultry,Boone 01,140
+2026-09-28,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 32,77200
+2026-09-30,Indiana,Jay,Commercial Duck Meat Bird,Jay 14,24300
+2026-10-05,California,Sacramento,WOAH Non-Poultry,Sacramento 08,40
+2026-10-06,Minnesota,Stearns,Commercial Turkey Meat Bird,Stearns 33,34500
+2026-10-06,Idaho,Ada,WOAH Non-Poultry,Ada 14,140
+2026-10-06,Wisconsin,Racine,WOAH Non-Poultry,Racine 04,70
+2026-10-07,Kentucky,Jefferson,WOAH Non-Poultry,Jefferson 01,40
+2026-10-07,Minnesota,Jackson,WOAH Poultry,Jackson 01,80
+2026-10-09,Minnesota,Kandiyohi,Commercial Turkey Breeder Hens,Kandiyohi 22,25900
+2026-10-09,Puerto Rico,Lajas,WOAH Non-Poultry,Lajas 01,50
+2026-10-09,Washington,Kittitas,WOAH Poultry,Kittitas 02,40
+2026-10-14,Ohio,Lorain,WOAH Non-Poultry,Lorain 01,10
+2026-10-14,Puerto Rico,Cabo Rojo,WOAH Non-Poultry,Cabo Rojo 01,40
+2026-10-16,Utah,Weber,WOAH Non-Poultry,Weber 02,30
+2026-10-16,Utah,Weber,WOAH Non-Poultry,Weber 03,40
+2026-10-19,Illinois,Clinton,Commercial Table Egg Layer,Clinton 01,934600
+2026-10-20,Wisconsin,Barron,Commercial Turkey Meat Bird,Barron 13,41400
+2026-10-20,Kansas,Greeley,Commercial Upland Gamebird Producer,Greeley 01,29000
+2026-10-20,California,Solano,WOAH Non-Poultry,Solano 01,50
+2026-10-20,Montana,Carbon,WOAH Non-Poultry,Carbon 02,60
+2026-10-21,South Dakota,Hanson,Commercial Turkey Meat Bird,Hanson 08,20000
+2026-10-21,North Dakota,Dickey,Commercial Turkey Meat Bird,Dickey 10,60600
+2026-10-22,Minnesota,Roseau,Commercial Turkey Meat Bird,Roseau 02,57500
+2026-10-22,Nebraska,Cedar,WOAH Poultry,Cedar 01,650
+2026-10-23,Wisconsin,Barron,Commercial Turkey Breeder Hens,Barron 14,13500
+2026-10-23,California,Sacramento,WOAH Non-Poultry,Sacramento 09,160
+2026-10-23,Montana,Sweet Grass,WOAH Non-Poultry,Sweet Grass 02,20
+2026-10-27,Minnesota,Morrison,Commercial Turkey Meat Bird,Morrison 15,61000
+2026-10-27,Washington,Kittitas,WOAH Non-Poultry,Kittitas 03,40
+2026-10-27,Wyoming,Park,WOAH Non-Poultry,Park 05,50
+2026-10-28,California,Stanislaus,Commercial Table Egg Layer,Stanislaus 20,1309100
+2026-10-28,Arkansas,Baxter,WOAH Non-Poultry,Baxter 01,40
+2026-10-29,Iowa,Sac,Commercial Turkey Meat Bird,Sac 07,45000
+2026-10-29,California,Sacramento,WOAH Non-Poultry,Sacramento 10,30
+2026-10-30,Washington,Yakima,WOAH Non-Poultry,Yakima 07,10
+2026-11-02,California,Sacramento,WOAH Non-Poultry,Sacramento 11,160
+2026-11-03,California,San Benito,WOAH Non-Poultry,San Benito 02,20
+2026-11-04,Oregon,Clackamas,Commercial Table Egg Layer,Clackamas 04,94200
+2026-11-04,Washington,Pierce,Commercial Table Egg Pullets,Pierce 09,39600
+2026-11-04,South Dakota,Beadle,Commercial Turkey Meat Bird,Beadle 23,54100
+2026-11-05,Idaho,Gooding,WOAH Poultry,Gooding 04,7000
+2026-11-06,California,Placer,WOAH Poultry,Placer 04,100
+2026-11-06,Kansas,Greeley,WOAH Poultry,Greeley 02,8500
+2026-11-09,Ohio,Franklin,WOAH Non-Poultry,Franklin 03,9
+2026-11-10,Montana,Fergus,WOAH Non-Poultry,Fergus 04,20
+2026-11-12,Texas,Kaufman,WOAH Non-Poultry,Kaufman 02,60
+2026-11-12,Utah,Cache,WOAH Poultry,Cache 07,1400
+2026-11-13,Wisconsin,Rusk,WOAH Non-Poultry,Rusk 01,30
+2026-11-16,Maryland,Worcester,Commercial Broiler Production,Worcester 02,218400
+2026-11-17,Montana,Gallatin,WOAH Non-Poultry,Gallatin 04,40
+2026-11-17,Washington,Pierce,WOAH Non-Poultry,Pierce 10,60
+2026-11-18,California,Fresno,Commercial Broiler Breeder,Fresno 20,88900
+2026-11-18,Florida,Okeechobee,Commercial Table Egg Layer,Okeechobee 02,1825500
+2026-11-18,California,San Francisco,Live Bird Market,San Francisco 02,0
+2026-11-19,Oregon,Marion,WOAH Non-Poultry,Marion 03,40
+2026-11-20,Oregon,Clatsop,WOAH Non-Poultry,Clatsop 02,40
+2026-11-20,Texas,Collin,WOAH Non-Poultry,Collin 01,50
+2026-11-20,Washington,Pierce,WOAH Non-Poultry,Pierce 11,10
+2026-11-23,Delaware,Sussex,Commercial Broiler Production,Sussex 03,269900
+2026-11-24,California,Alameda,Live Bird Market,Alameda 01,0
+2026-11-24,California,Los Angeles,Live Bird Market,Los Angeles 02,60
+2026-11-24,California,Fresno,WOAH Poultry,Fresno 21,60
+2026-11-25,Wisconsin,Polk,Commercial Turkey Meat Bird,Polk 04,19200
+2026-11-25,Florida,Duval,WOAH Non-Poultry,Duval 04,490
+2026-11-25,Florida,Nassau,WOAH Non-Poultry,Nassau 01,20
+2026-11-30,Washington,Mason,WOAH Non-Poultry,Mason 02,0
+2026-11-30,Washington,Pierce,WOAH Non-Poultry,Pierce 12,0
+2026-12-02,Montana,Pondera,Commercial Table Egg Layer,Pondera 02,77000
+2026-12-03,California,Los Angeles,WOAH Non-Poultry,Los Angeles 03,40
+2026-12-03,Florida,Martin,WOAH Non-Poultry,Martin 03,50
