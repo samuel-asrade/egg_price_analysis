@@ -457,7 +457,7 @@ rows).
   describe patterns on one day. This analysis, hence, does not
   essentially show/identify causal effects.
 
-## Data sources and terms of use
+## Data sources
 
 | Source | Data used |
 |:---|:---|
@@ -466,7 +466,7 @@ rows).
 | [USDA FNS](https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0) | SNAP retailer locations |
 | [USDA APHIS](https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks) | Bird flu in hens and in [wild birds](https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/wild-birds) |
 | [USDA NASS](https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php) | Monthly egg production by state |
-| [BEA](https://apps.bea.gov/regional/zip/SARPP.zip) | Regional price parities by state |
+| [BEA](https://www.bea.gov/) | Regional price parities by state |
 
 Census, USDA and BEA data are U.S. government works in the public
 domain. The Kroger data come from the Kroger Developer API and remain
