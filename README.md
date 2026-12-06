@@ -14,7 +14,7 @@ its neighborhood, its nearby competitors, the state’s price level, and
 the state’s bird-flu record, and finally analyses the final dataset with
 descriptive tables, figures, and regressions. These are all done through
 the following three scripts: `01.R` collects the data, `02.R` cleans and
-links it, and `03.R` analyzes it.
+joins all the data, and `03.R` analyzes it.
 
 ![Map of the cheapest dozen eggs at each Kroger-family store in the
 lower 48 states](analysis/figures/fig7.png)
