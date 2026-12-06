@@ -37,11 +37,11 @@ lower 48 states](analysis/figures/fig7.png)
 
 1.  [Highlights](#highlights)
 2.  [Questions](#questions)
-3.  [Workflow at a glance](#workflow-at-a-glance)
-4.  [Step 1: Data acquisition](#step-1-data-acquisition)
-5.  [Step 2: Cleaning and joining](#step-2-cleaning-and-joining)
-6.  [Step 3: Analysis](#step-3-analysis)
-7.  [Results gallery](#results-gallery)
+3.  [Workflow](#workflow)
+4.  [Data acquisition](#data-acquisition)
+5.  [Cleaning and joining](#cleaning-and-joining)
+6.  [Analysis](#analysis)
+7.  [Figures](#figures)
 8.  [Repository structure](#repository-structure)
 9.  [How to reproduce](#how-to-reproduce)
 10. [Data dictionary](#data-dictionary)
@@ -116,13 +116,13 @@ These are descriptive patterns from a single day. See
 | Question | Where to look |
 |:---|:---|
 | How much do production method (conventional, cage-free, free-range, organic, pasture-raised) and brand change the price of a dozen eggs? | Table 1, Figures 1 and 4, Regression table 2 |
-| Do stores in lower-income neighborhoods charge different prices, carry different eggs or run out of stock more often? | Tables 2 and 3, Figure 2 |
-| Are egg prices lower where Walmart, Aldi, Target or warehouse clubs are nearby? | Figure 3, Regression table 1 |
-| Where is the cheapest dozen cheapest? | Figure 7 |
-| Do states hit harder by bird flu show higher prices or emptier shelves? | Table 4, Figure 5 |
-| How does Kroger set and show egg prices online? | Figure 6 (price endings), Regression table 3 (search position) |
+| Do stores in lower-income neighborhoods charge different prices, have different eggs, or run out of stock more often? | Tables 2 and 3, Figure 2 |
+| Are egg prices lower where Walmart, Aldi, Target or warehouse clubs (Sam’s and Costco) are nearby? | Figure 3, Regression table 1 |
+| IS there spatial variation for chepeast eggs, and where are they least expensive? | Figure 7 |
+| Do states hit harder by bird flu show higher prices? | Table 4, Figure 5 |
+| How does Kroger set prices? Do stores have certain preference regarding search position of eggs on the website? | Figure 6 (price endings), Regression table 3 (search position) |
 
-## Workflow at a glance
+## Workflow
 
 | Step | Script | Reads | Outputs |
 |:---|:---|:---|:---|
@@ -130,7 +130,7 @@ These are descriptive patterns from a single day. See
 | 2\. Cleaning and joining | `script/02.R` | `clean/`, `raw/` | `analysis/kroger_analysis.csv` |
 | 3\. Analysis | `script/03.R` | `analysis/kroger_analysis.csv`, `raw/shapes/states/` | `analysis/desc_tables/`, `analysis/figures/`, `analysis/reg_tables/` |
 
-## Step 1: Data acquisition
+## Data acquisition
 
 `script/01.R` collects eleven datasets. Each block saves the file as
 downloaded in `raw/` and, where the cleaning is light, a tidy copy in
@@ -198,7 +198,7 @@ acquisition](#step-1-data-acquisition)) are accessed through `selenider`
 on Google Chrome. If those sites change their pages, the CSS selectors
 in `01.R` will need updating.
 
-## Step 2: Cleaning and joining
+## Cleaning and joining
 
 `script/02.R` combines the single-source files into one analysis file,
 `analysis/kroger_analysis.csv`, with one row per store and product.
@@ -234,7 +234,7 @@ in `01.R` will need updating.
       the package carries an organic claim or the name says organic;
       **free-range**; **cage-free**; otherwise **conventional**.
 
-## Step 3: Analysis
+## Analysis
 
 `script/03.R` reads the analysis file and saves every table and figure.
 
@@ -285,7 +285,7 @@ of listed eggs out of stock and on sale.
 | [`_table2.png`](analysis/reg_tables/_table2.png) | Log price per dozen | Production type, shell color, egg size, eggs per carton, store brand, kosher and non-GMO claims | Chain, state | Clustered by product and state |
 | [`_table3.png`](analysis/reg_tables/_table3.png) | Log search position | Store brand, tract-income quartile, production type, log price per dozen, on sale, out of stock | Chain, state | Clustered by product and state |
 
-## Results gallery
+## Figures
 
 <table>
   <tr>

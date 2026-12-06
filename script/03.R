@@ -324,8 +324,8 @@ ggsave("analysis/figures/fig4.png", fig4, width = 10, height = 5.5, dpi = 300, b
 state_fig <- eggs |>
   filter(!is.na(price_dozen)) |>
   filter(n_distinct(state) >= 2, .by = upc) |>
-  mutate(rel_price = price_dozen / mean(price_dozen), .by = upc) |>
-  summarise(price = 100 * (mean(rel_price) - 1), stores = n_distinct(location_id),
+  mutate(rel_price = price_dozen / mean(price_dozen), .by = upc) |>  # relative price
+  summarise(price = 100 * (mean(rel_price) - 1), stores = n_distinct(location_id),  # average percentage difference of relative to overall mean price
             layers_lost = first(layers_lost_24m), wild = first(wild_detections_24m),
             lost_share = first(lost_share), egg_prod_24m = first(egg_prod_24m), .by = c(state, state_name)) |>
   mutate(flock = egg_prod_24m / (24 * 24.2), row = fct_reorder(str_c(state_name, " (", stores, ")"), price))
