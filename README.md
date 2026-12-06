@@ -12,7 +12,7 @@ This is an R pipeline that collects and cleans data on eggs from the
 websites of **1,137 Kroger-family stores**, then joins every store to
 its neighborhood, its nearby competitors, the state’s price level, and
 the state’s bird-flu record, and finally analyses the final dataset with
-descriptive tables, figures and regressions. These is all done through
+descriptive tables, figures, and regressions. These are all done through
 the following three scripts: `01.R` collects the data, `02.R` cleans and
 links it, and `03.R` analyzes it.
 
