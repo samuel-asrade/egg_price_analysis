@@ -111,7 +111,7 @@ the data, `02.R` cleans and links it, and `03.R` analyzes it.
 9. [How to reproduce](#how-to-reproduce)
 10. [Data dictionary](#data-dictionary)
 11. [Limitations](#limitations)
-12. [Data sources and terms of use](#data-sources-and-terms-of-use)
+12. [Data sources](#data-sources)
 13. [License](#license)
 14. [Disclaimer](#disclaimer)
 15. [Contact](#contact)
