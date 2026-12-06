@@ -8,12 +8,13 @@ data](https://img.shields.io/badge/Kroger%20snapshot-December%203,%202026-F47230
 [![License:
 MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-This is an R pipeline that collects egg products listed online at
-**1,137 Kroger-family stores**, links every store to its neighborhood,
-its nearby competitors, its state’s price level and its state’s bird-flu
-record, and turns the result into descriptive tables, figures and
-regressions. Three scripts do everything: `01.R` collects the data,
-`02.R` cleans and links it, and `03.R` analyzes it.
+This is an R pipeline that collects and cleans data on eggs from the
+websites of **1,137 Kroger-family stores**, then joins every store to
+its neighborhood, its nearby competitors, the state’s price level, and
+the state’s bird-flu record, and finally analyses the final dataset with
+descriptive tables, figures and regressions. These is all done through
+the following three scripts: `01.R` collects the data, `02.R` cleans and
+links it, and `03.R` analyzes it.
 
 ![Map of the cheapest dozen eggs at each Kroger-family store in the
 lower 48 states](analysis/figures/fig7.png)
@@ -467,10 +468,6 @@ rows).
 | [USDA APHIS](https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks) | Bird flu in hens and in [wild birds](https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/wild-birds) |
 | [USDA NASS](https://www.nass.usda.gov/Surveys/Guide_to_NASS_Surveys/Chickens_and_Eggs/index.php) | Monthly egg production by state |
 | [BEA](https://www.bea.gov/) | Regional price parities by state |
-
-Census, USDA and BEA data are U.S. government works in the public
-domain. The Kroger data come from the Kroger Developer API and remain
-subject to Kroger’s API terms of use.
 
 ## License
 
